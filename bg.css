@@ -2,10 +2,10 @@
 html .sky { background-image: none; background-size: auto; background-repeat: no-repeat; background-color: #070708; }
 html .sky::before, html .sky::after { content: none; background-image: none; background-size: auto; background-repeat: no-repeat; animation: none; }
 
-/* B. Liquid chrome: a dark silk of chrome light that flows very slowly.
-   bg.js draws the chrome ridges as sharp vector strokes on a transparent canvas
+/* B. Liquid chrome: a dark silk of chrome light, still (v4.0).
+   bg.js draws the chrome ridges once as sharp vector strokes on a transparent canvas
    at full screen density; the silk and wine pool below are CSS.
-   Without JS this static gradient shows; with reduced motion, a single frame. */
+   Without JS this static gradient shows. */
 html .sky {
   background-color: #060607;
   background-image:
@@ -15,8 +15,7 @@ html .sky {
     radial-gradient(circle max(62vw, 440px) at 8% 95%, rgba(122, 24, 40, .5) 0%, rgba(86, 21, 35, .28) 45%, transparent 100%),
     radial-gradient(130% 95% at 50% 35%, #0e0e10 0%, #070708 60%, #030304 100%);
 }
-html .sky canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.6s ease; }
-html .sky canvas.on { opacity: 1; }
+html .sky canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 html .sky::after {
   content: ""; position: absolute; inset: 0;
   background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(0, 0, 0, .55) 100%);
