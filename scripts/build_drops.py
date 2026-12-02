@@ -8,6 +8,7 @@ Writes, relative to the site root:
   drops/feed.xml      RSS 2.0 feed
   index.html          the region between <!-- drops:home:start/end --> markers
   sitemap.xml         <lastmod> of /drops/
+  every *.html + drops/feed.xml   product links listed in store-links.json (see below)
 
 Source (public, no login, no key)
   STORE/landing/embed is the page the public storefront at STORE loads in its
@@ -26,6 +27,14 @@ Launch date per product
   Dates shown on the site are calendar days in DATE_TZ.
 
 Only product names are published. Descriptions are never read into the output.
+
+Store links (store-links.json)
+  One place for where each product link points. "links" maps a Gumroad permalink
+  (the part after /l/) to a Jinxxy URL, or null to keep Gumroad. Every run rewrites
+  that product's links in all pages, the feed and the JSON-LD; setting a value back
+  to null sends them back to Gumroad. "_applied" is written by this script (what the
+  pages point to now) so a change or a revert can find the old URL; do not edit it.
+  To apply a change right away: python3 scripts/build_drops.py --offline
 
 Usage
   python3 scripts/build_drops.py              # fetch the public storefront + build
@@ -290,20 +299,6 @@ def render_page(drops):
             f'\n    <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")}</script>\n    ')
 
 
-AVATAR_RE = re.compile(r"(^|\s)avatar$", re.I)   # subtitle "VRChat Avatar", not "Avatar Accessory"
-WORLD_RE = re.compile(r"\bworld$", re.I)          # subtitle "... World"
-
-
-def render_stats(drops):
-    """Three counts for the home about section, computed from the listed drops."""
-    avatars = sum(1 for d in drops if AVATAR_RE.search(d.get("subtitle") or ""))
-    worlds = sum(1 for d in drops if WORLD_RE.search(d.get("subtitle") or ""))
-    since = f"{CUTOFF:%B %Y}"
-    items = [(len(drops), f"Drops since {since}"), (avatars, "Avatars"), (worlds, "Worlds")]
-    li = "".join(f'<li><span class="fact-num">{n}</span><span class="fact-label">{esc(label)}</span></li>' for n, label in items)
-    return f'\n      <ul class="about-facts" aria-label="On the record">{li}</ul>\n      '
-
-
 def render_feed(drops):
     def pub(d):
         return format_datetime(dt.datetime.strptime(d["published"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc), usegmt=True)
@@ -359,6 +354,46 @@ def update_sitemap(path, drops):
     new = re.sub(r"(<loc>https://davysh\.com/(?:drops/)?</loc>\s*<lastmod>)([^<]*)(</lastmod>)", bump, text)
     if new != text:
         path.write_text(new, encoding="utf-8")
+
+
+JINXXY_URL = re.compile(r"https://(?:[a-z]{2}\.)?jinxxy\.com/[A-Za-z0-9_/-]+")
+
+
+def swap_links(text, swaps):
+    """Replace each (old, new) URL in text; old must not continue as a longer permalink."""
+    for old, new in swaps:
+        text = re.sub(re.escape(old) + r"(?![\w-])", lambda m: new, text)
+    return text
+
+
+def apply_store_links(root):
+    """Point product links at the URL store-links.json gives them (Gumroad when null)."""
+    path = root / "store-links.json"
+    cfg = load_json(path, None)
+    if not cfg:
+        return
+    links, applied = cfg.get("links") or {}, cfg.get("_applied") or {}
+    for perma, url in links.items():
+        if url is not None and not JINXXY_URL.fullmatch(url):
+            raise RuntimeError(f"store-links.json: {perma}: not a Jinxxy URL: {url!r}")
+    swaps = []
+    for perma in sorted(set(links) | set(applied)):
+        target = links.get(perma) or f"{STORE}/l/{perma}"
+        for old in sorted({f"{STORE}/l/{perma}", applied.get(perma)} - {None, target}):
+            swaps.append((old, target))
+    files = [f for f in root.rglob("*.html") if ".git" not in f.parts] + [root / "drops" / "feed.xml"]
+    for f in files:
+        if not f.exists():
+            continue
+        text = f.read_text(encoding="utf-8")
+        new = swap_links(text, swaps)
+        if new != text:
+            f.write_text(new, encoding="utf-8")
+            log(f"  store links updated: {f.relative_to(root).as_posix()}")
+    now = {perma: url for perma, url in links.items() if url}
+    if now != applied:
+        cfg["_applied"] = now
+        path.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 # ---------------------------------------------------------------- main
@@ -459,13 +494,13 @@ def build(root, offline):
         data_path.write_text(text, encoding="utf-8")
 
     replace_block(root / "index.html", "home", render_home(drops))
-    replace_block(root / "index.html", "stats", render_stats(drops))
     replace_block(root / "drops" / "index.html", "page", render_page(drops))
     feed = root / "drops" / "feed.xml"
     ftext = render_feed(drops)
     if not feed.exists() or feed.read_text(encoding="utf-8") != ftext:
         feed.write_text(ftext, encoding="utf-8")
     update_sitemap(root / "sitemap.xml", drops)
+    apply_store_links(root)
     srcs = {}
     for d in drops:
         srcs[d["date_source"]] = srcs.get(d["date_source"], 0) + 1
