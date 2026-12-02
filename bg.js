@@ -5,16 +5,15 @@
    The black silk and the wine pool are plain CSS gradients underneath.
    Starts only after the page has loaded and the main thread is idle, so it
    never competes with the hero image.
-   ~20 fps, pauses when the tab is hidden; one still frame with reduced motion. */
+   v4.0: one still frame for everyone (redrawn only on resize). No animation. */
 function dvChrome() {
   var sky = document.querySelector('.sky');
   if (!sky || !window.requestAnimationFrame) return;
   var c = document.createElement('canvas'), g = c.getContext('2d');
   if (!g) return;
   sky.appendChild(c);
-  var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var MAX_PX = 3840 * 2160;                 /* never allocate more than a 4K frame */
-  var W = 0, H = 0, R = 1, t0 = performance.now(), last = 0, raf = 0;
+  var W = 0, H = 0, R = 1, t0 = performance.now();
 
   /* [axis, base, amp1, freq1, speed1, amp2, freq2, speed2, phase, strength]
      axis 0 = flows left-right, 1 = flows top-bottom (gives the woven caustic) */
@@ -88,30 +87,14 @@ function dvChrome() {
     g.globalCompositeOperation = 'source-over';
   }
 
-  /* if the device is struggling (many late rAF ticks), ease off to ~12 fps */
-  var step = 50, prev = 0, ticks = 0, late = 0;
-  function loop(t) {
-    raf = requestAnimationFrame(loop);
-    if (prev && ticks < 120) { ticks++; if (t - prev > 25) late++; if (ticks === 120 && late > 36) step = 83; }
-    prev = t;
-    if (t - last < step) return;               /* ~20 fps: the flow moves ~5 px/s, so this is still smooth */
-    last = t; frame(t);
-  }
   var rt = 0;
-  size(); frame(t0); c.className = 'on';
+  size(); frame(t0);
   addEventListener('resize', function () {
     clearTimeout(rt);
-    rt = setTimeout(function () { size(); frame(performance.now()); }, 120);
+    rt = setTimeout(function () { size(); frame(t0); }, 120);
   });
   if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) window.__dvChrome = {   /* local perf probe only */
      frame: frame, info: function () { return { cw: c.width, ch: c.height, dpr: R }; } };
-  if (still) return;
-  document.addEventListener('visibilitychange', function () {
-    cancelAnimationFrame(raf);
-    prev = 0;
-    if (!document.hidden) raf = requestAnimationFrame(loop);
-  });
-  raf = requestAnimationFrame(loop);
 }
 (function () {
   function idle() { (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(dvChrome, { timeout: 1500 }); }
