@@ -6,7 +6,14 @@
     <atom:link href="https://davysh.com/drops/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New VRChat avatars, worlds and gear from davysh, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:00:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:57:26 GMT</lastBuildDate>
+    <item>
+      <title>Bella — VRChat Avatar</title>
+      <link>https://davysh.gumroad.com/l/bella-vrchat-avatar</link>
+      <guid isPermaLink="false">gumroad:C4Bic6k3_gzzteuhF6pdIQ==</guid>
+      <pubDate>Wed, 16 Dec 2026 22:57:26 GMT</pubDate>
+      <media:thumbnail url="https://davysh.com/drops/img/bella-vrchat-avatar-48a4d583-720.webp"/>
+    </item>
     <item>
       <title>Levité — Luxury Nightclub World</title>
       <link>https://davysh.gumroad.com/l/Levite</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">gumroad:8-cFTCVJ7IOdEENAxGdRVw==</guid>
       <pubDate>Fri, 17 Jul 2026 22:51:46 GMT</pubDate>
       <media:thumbnail url="https://davysh.com/drops/img/caudanoir-64ffbbfc-720.webp"/>
-    </item>
-    <item>
-      <title>Shiryu — VRChat Avatar</title>
-      <link>https://davysh.gumroad.com/l/Shiryu</link>
-      <guid isPermaLink="false">gumroad:Ilk23S2PLM0rns4rgTVXaA==</guid>
-      <pubDate>Tue, 14 Jul 2026 19:26:22 GMT</pubDate>
-      <media:thumbnail url="https://davysh.com/drops/img/shiryu-096219c4-720.webp"/>
     </item>
   </channel>
 </rss>
