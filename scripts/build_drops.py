@@ -6,7 +6,8 @@ Writes, relative to the site root:
   drops/img/*.webp    local copies of each product thumbnail (360w and 720w)
   drops/index.html    the region between <!-- drops:page:start/end --> markers
   drops/feed.xml      RSS 2.0 feed
-  index.html          the region between <!-- drops:home:start/end --> markers
+  index.html          the region between <!-- drops:home:start/end --> markers,
+                      and the <!-- drops:lines:start/end --> one (catalogue by category)
   sitemap.xml         <lastmod> of /drops/
   every *.html + drops/feed.xml   product links listed in store-links.json (see below)
 
@@ -257,16 +258,63 @@ def card(d, where):
 def render_home(drops):
     items = "\n        ".join(card(d, "home") for d in drops[:HOME_COUNT])
     return f"""
-  <section class="drops-home" id="drops" aria-labelledby="drops-title">
-    <div class="sec-head">
-      <h2 id="drops-title" class="sec-title">Latest drops</h2>
-      <span class="divider" aria-hidden="true"></span>
-      <p class="sec-lede">The newest pieces on the shelf. Straight to the store.</p>
-    </div>
-    <ul class="drop-grid" aria-label="Latest drops">
+  <section class="sec" id="drops" aria-labelledby="drops-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-n" aria-hidden="true">03</span>
+        <div class="sec-txt"><h2 id="drops-title" class="sec-title split">Latest drops</h2><p class="sec-lede">The newest pieces on the shelf. Straight to the store.</p></div>
+      </div>
+      <ul class="drop-grid" aria-label="Latest drops">
         {items}
-    </ul>
-    <a class="btn btn-ghost drops-all" href="/drops/" data-goatcounter-click="click-drops-all-home">View all drops {ARROW}</a>
+      </ul>
+      <div class="ctas after"><a class="btn" href="/drops/" data-goatcounter-click="click-drops-all-home">View all drops {ARROW}</a></div>
+    </div>
+  </section>
+  """
+
+
+# First match wins; whatever matches none of them is a wearable.
+LINES = [("Avatars", r"^VRChat Avatar$"),
+         ("Worlds", r"World$|Lounge Pack"),
+         ("Footwear", r"Sneaker|Heels|Pairs"),
+         ("Eyewear & masks", r"Eyewear|Glasses|Visor|Mask|Frames|Shades"),
+         ("Crowns & jewelry", r"Crown|Diadem|Ring|Couronne|Watch|Choker|Pendant")]
+
+
+def line_of(d):
+    text = f'{d["title"]} | {d["subtitle"]}'
+    for name, pattern in LINES:
+        if re.search(pattern, d["subtitle"] if pattern[0] == "^" else text):
+            return name
+    return "Wearables & weapons"
+
+
+def render_lines(drops):
+    rows = []
+    for name in [n for n, _ in LINES] + ["Wearables & weapons"]:
+        items = [d for d in drops if line_of(d) == name and (d.get("image") or {}).get("src")]
+        if not items:
+            continue
+        lis = "".join(
+            f'<li><a class="line-item" href="{esc(d["url"])}" rel="noopener" data-goatcounter-click="click-product-{d["slug"]}-lines">'
+            f'<img src="{d["image"]["srcset"].split()[0] if d["image"].get("srcset") else d["image"]["src"]}" width="360" height="360" alt="" loading="lazy" decoding="async">'
+            f'<span>{esc(d["title"])}</span></a></li>' for d in items)
+        rows.append(f"""        <details class="line" name="lines">
+          <summary>{esc(name)}<span class="ct">{len(items)}</span></summary>
+          <ul>{lis}</ul>
+        </details>""")
+    body = "\n".join(rows)
+    return f"""
+  <section class="sec alt" id="lines" aria-labelledby="lines-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-n" aria-hidden="true">04</span>
+        <div class="sec-txt"><h2 id="lines-title" class="sec-title split">The lines</h2><p class="sec-lede">Every piece, by category. Open one.</p></div>
+      </div>
+      <div class="lines">
+{body}
+      </div>
+    </div>
   </section>
   """
 
@@ -494,6 +542,7 @@ def build(root, offline):
         data_path.write_text(text, encoding="utf-8")
 
     replace_block(root / "index.html", "home", render_home(drops))
+    replace_block(root / "index.html", "lines", render_lines(drops))
     replace_block(root / "drops" / "index.html", "page", render_page(drops))
     feed = root / "drops" / "feed.xml"
     ftext = render_feed(drops)

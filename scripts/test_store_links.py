@@ -1,11 +1,11 @@
-"""Self-check for apply_store_links: python3 scripts/test_store_links.py"""
+"""Self-check for apply_store_links and line_of: python3 scripts/test_store_links.py"""
 import json
 import sys
 import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_drops import apply_store_links  # noqa: E402
+from build_drops import apply_store_links, line_of  # noqa: E402
 
 G = "https://davysh.gumroad.com/l/"
 PAGE = f'<a href="{G}chromenoir">A</a><a href="{G}chromenoir2">B</a>{{"url":"{G}chromenoir"}}'
@@ -37,3 +37,13 @@ with tempfile.TemporaryDirectory() as d:
     except RuntimeError:
         pass
 print("store links: ok")
+
+
+def line(title, subtitle):
+    return line_of({"title": title, "subtitle": subtitle})
+
+
+assert line("Bella", "VRChat Avatar") == "Avatars"
+assert line("LEVITÉ", "Luxury Nightclub World") == "Worlds"
+assert line("Anything new", "Something unseen") == "Wearables & weapons"  # never dropped from the page
+print("lines: ok")
