@@ -25,12 +25,13 @@ with tempfile.TemporaryDirectory() as d:
     (root / "index.html").write_text(PAGE)
     j1, j2 = "https://jinxxy.com/Davysh/abc12", "https://jinxxy.com/Davysh/xyz9"
 
-    assert run(root, {"chromenoir": None}) == PAGE                          # null: nothing moves
+    shop, own = "https://davysh.com/shop/", "https://davysh.com/shop/chrome-noir-eyewear/"
     out = run(root, {"chromenoir": j1})
-    assert out.count(j1) == 2 and f"{G}chromenoir2" in out                # longer permalink untouched
+    assert out.count(j1) == 2 and f'"{shop}"' in out                      # longer permalink is not mixed up; unknown goes to the shop
+    assert run(root, {"chromenoir": own}).count(own) == 2                 # Jinxxy page changed for ours
     out = run(root, {"chromenoir": j2})
     assert j1 not in out and out.count(j2) == 2                           # change of Jinxxy URL
-    assert run(root, {"chromenoir": None}) == PAGE                          # back to Gumroad
+    assert "gumroad" not in run(root, {"chromenoir": None})               # nothing is ever sent to Gumroad
     try:
         run(root, {"chromenoir": 'https://jinxxy.com/x"><script>'})
         raise AssertionError("bad URL accepted")

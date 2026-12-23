@@ -262,7 +262,7 @@ def render_home(drops):
     <div class="wrap">
       <div class="sec-head">
         <span class="sec-n" aria-hidden="true">03</span>
-        <div class="sec-txt"><h2 id="drops-title" class="sec-title split">Latest drops</h2><p class="sec-lede">The newest pieces on the shelf. Straight to the store.</p></div>
+        <div class="sec-txt"><h2 id="drops-title" class="sec-title split">Latest drops</h2><p class="sec-lede">The newest pieces on the shelf. </p></div>
       </div>
       <ul class="drop-grid" aria-label="Latest drops">
         {items}
@@ -275,10 +275,10 @@ def render_home(drops):
 
 # First match wins; whatever matches none of them is a wearable.
 LINES = [("Avatars", r"^VRChat Avatar$"),
-         ("Worlds", r"World$|Lounge Pack"),
+         ("Worlds", r"World$|Lounge Pack|World Assets"),
          ("Footwear", r"Sneaker|Heels|Pairs"),
          ("Eyewear & masks", r"Eyewear|Glasses|Visor|Mask|Frames|Shades"),
-         ("Crowns & jewelry", r"Crown|Diadem|Ring|Couronne|Watch|Choker|Pendant")]
+         ("Crowns & jewelry", r"Crown|Diadem|Ring|Couronne|Watch|Choker|Pendant|Necklace")]
 
 
 def line_of(d):
@@ -404,7 +404,7 @@ def update_sitemap(path, drops):
         path.write_text(new, encoding="utf-8")
 
 
-JINXXY_URL = re.compile(r"https://(?:[a-z]{2}\.)?jinxxy\.com/[A-Za-z0-9_/-]+")
+LINK_OK = re.compile(r"https://(?:(?:[a-z]{2}\.)?jinxxy\.com|davysh\.com)/[A-Za-z0-9_/-]+")
 
 
 def swap_links(text, swaps):
@@ -415,18 +415,18 @@ def swap_links(text, swaps):
 
 
 def apply_store_links(root):
-    """Point product links at the URL store-links.json gives them (Gumroad when null)."""
+    """Point product links at the URL store-links.json gives them (the shop page when null or missing). None stays on Gumroad."""
     path = root / "store-links.json"
     cfg = load_json(path, None)
     if not cfg:
         return
     links, applied = cfg.get("links") or {}, cfg.get("_applied") or {}
     for perma, url in links.items():
-        if url is not None and not JINXXY_URL.fullmatch(url):
-            raise RuntimeError(f"store-links.json: {perma}: not a Jinxxy URL: {url!r}")
+        if url is not None and not LINK_OK.fullmatch(url):
+            raise RuntimeError(f"store-links.json: {perma}: not a Jinxxy or davysh.com URL: {url!r}")
     swaps = []
     for perma in sorted(set(links) | set(applied)):
-        target = links.get(perma) or f"{STORE}/l/{perma}"
+        target = links.get(perma) or f"{SITE}/shop/"
         for old in sorted({f"{STORE}/l/{perma}", applied.get(perma)} - {None, target}):
             swaps.append((old, target))
     files = [f for f in root.rglob("*.html") if ".git" not in f.parts] + [root / "drops" / "feed.xml"]
@@ -434,7 +434,7 @@ def apply_store_links(root):
         if not f.exists():
             continue
         text = f.read_text(encoding="utf-8")
-        new = swap_links(text, swaps)
+        new = re.sub(re.escape(STORE) + r"/l/[\w-]+", f"{SITE}/shop/", swap_links(text, swaps))
         if new != text:
             f.write_text(new, encoding="utf-8")
             log(f"  store links updated: {f.relative_to(root).as_posix()}")
