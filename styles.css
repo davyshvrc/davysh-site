@@ -388,14 +388,14 @@ s{color:var(--muted);text-decoration-thickness:1px}
 .mus{display:flex;align-items:center;gap:.6rem;min-height:2.75rem;padding:0 .4rem;border:0;background:none;color:var(--muted);cursor:pointer;font:600 .72rem/1 var(--text);text-transform:uppercase;letter-spacing:.14em}
 .mus:hover,.mus.on{color:var(--ink)}
 .bars{display:flex;align-items:flex-end;gap:2px;height:16px}
-.bars i{width:3px;height:100%;background:currentColor;transform:scaleY(.2);transform-origin:50% 100%;transition:transform .3s}
+.bars i{width:3px;height:100%;background:currentColor;transform:scaleY(.3);transform-origin:50% 100%;transition:transform .3s}
 .mus.on .bars i{transform:scaleY(.7)}
 .motion .mus.on .bars i{animation:eq 1s ease-in-out infinite alternate}
 .motion .mus.on .bars i:nth-child(2){animation-duration:.62s}
 .motion .mus.on .bars i:nth-child(3){animation-duration:.84s}
 .motion .mus.on .bars i:nth-child(4){animation-duration:.5s}
 @keyframes eq{from{transform:scaleY(.18)}to{transform:scaleY(1)}}
-.cart-btn{border:0;cursor:pointer;font-family:inherit}
+button.btn{border:0;cursor:pointer;font-family:inherit}
 .cart-n{min-width:1.3em;padding:.1em .35em;background:var(--bg);color:var(--ink);text-align:center;letter-spacing:0}
 .cart{width:min(27rem,100vw);max-width:none;height:100dvh;max-height:none;margin:0 0 0 auto;padding:0;border:0;border-left:3px solid var(--ink);background:var(--panel);color:var(--ink)}
 .cart::backdrop{background:rgba(3,3,4,.7)}
@@ -504,6 +504,8 @@ s{color:var(--muted);text-decoration-thickness:1px}
   .pd-media{display:flex;gap:.6rem;margin-inline:calc(50% - 50vw);padding-inline:1.1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:1.1rem;scrollbar-width:none}
   .pd-media .pd-shot{flex:0 0 84%;height:56svh;aspect-ratio:auto;scroll-snap-align:start}
   .pd-media .pd-shot img{height:100%;object-fit:cover}
+  .pd-media.mixed .pd-shot{height:auto}
+  .pd-media.mixed .pd-shot img{height:auto}
   .pd-bar{display:flex}
   .pd-page .foot{padding-bottom:6.4rem}
 }
