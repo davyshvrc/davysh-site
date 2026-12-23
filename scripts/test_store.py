@@ -15,6 +15,11 @@ for f in pages:
     assert "store.js" in t and "https://payhip.com;" in t.split("img-src", 1)[1][:120], f"{f}: no cart, or photos blocked"
     for u in re.findall(r'(?:href|src)="(?:https://davysh\.com)?(/[^"#?]*)', t):
         assert u == "/" or exists(u), f"{f}: dead link {u}"
+    for tag in ("span", "s", "div", "a", "p"):
+        assert len(re.findall(rf"<{tag}[ >]", t)) == t.count(f"</{tag}>"), f"{f}: unbalanced <{tag}>"
+    for pid, shown in re.findall(r'data-price="(\w+)">((?:<s>.*?</s>|[^<])*</span>)', t):
+        now = re.sub("<s>.*?</s>", "", shown)
+        assert ("$%g" % cat[pid]["price"] if cat[pid]["price"] else "Free") in now or "+" in now, f"{f}: {pid} shows {now}"
     m = re.search(r'data-buy="(\w+)"', t)
     if m:
         p = cat[m[1]]

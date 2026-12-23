@@ -317,7 +317,7 @@ def main():
     by_id = {p["id"]: p for p in cat}
     for f in ["index.html", "ghost/index.html", "scarlett-room/index.html"]:
         text = (ROOT / f).read_text(encoding="utf-8")
-        write(ROOT / f, re.sub(r'(data-price="(\w+)">).*?(</span>(?!</s>))', lambda m: m[1] + price_html(by_id[m[2]]) + m[3], text))
+        write(ROOT / f, re.sub(r'(data-price="(\w+)">)(?:<s>.*?</s>|[^<])*(</span>)(?:[^<]*</s>[^<]*</span>)*', lambda m: m[1] + price_html(by_id[m[2]]) + m[3], text))
 
     slim = {p["id"]: {k: v for k, v in {
         "n": p["name"], "k": p["kind"], "u": page_of(p), "i": (drops.get(p["gumroad"]) or {}).get("image", {}).get("srcset", "").split(" ")[0] or cdn(p["images"][0][0], 160),
