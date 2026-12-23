@@ -11022,7 +11022,7 @@
   "name": "Sneaker Collection",
   "kind": "7 Pairs Bundle",
   "gumroad": "elmkmp",
-  "price": 32,
+  "price": 35,
   "pwyw": false,
   "solo": true,
   "variants": [],
@@ -11073,8 +11073,7 @@
      ]
     ]
    ]
-  ],
-  "was": 35
+  ]
  },
  {
   "id": "KfoSU",
@@ -11082,7 +11081,7 @@
   "name": "Heels Collection",
   "kind": "5 Pairs Bundle",
   "gumroad": "cybajm",
-  "price": 22,
+  "price": 24,
   "pwyw": false,
   "solo": true,
   "variants": [],
@@ -11123,8 +11122,7 @@
      ]
     ]
    ]
-  ],
-  "was": 24
+  ]
  },
  {
   "id": "b5VKk",
@@ -11132,7 +11130,7 @@
   "name": "Eyewear Vault",
   "kind": "15 Frames Bundle",
   "gumroad": "vqpvw",
-  "price": 25,
+  "price": 28,
   "pwyw": false,
   "solo": true,
   "variants": [],
@@ -11188,7 +11186,6 @@
      ]
     ]
    ]
-  ],
-  "was": 28
+  ]
  }
 ]
