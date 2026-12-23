@@ -15,7 +15,7 @@ from build_drops import ARROW, LINES, SITE, esc, line_of, replace_block  # noqa:
 ROOT = Path(__file__).resolve().parent.parent
 CHECKOUT = "https://shop.davysh.com/buy?"
 OWN_PAGE = {"ghost": "/ghost/", "scarlett-room": "/scarlett-room/"}
-V = "6"
+V = "7"
 
 
 def cdn(name, w):
