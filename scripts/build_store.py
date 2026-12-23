@@ -160,10 +160,10 @@ def head(title, desc, path, image, ld):
 <meta property="og:image" content="{esc(image)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@Davysh_VRC">
-<link rel="icon" href="/brand/favicon.svg?v=32" type="image/svg+xml">
-<link rel="icon" href="/brand/favicon-32.png?v=32" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="/brand/favicon-180.png?v=32">
-<link rel="manifest" href="/site.webmanifest?v=32">
+<link rel="icon" href="/brand/favicon.svg?v=33" type="image/svg+xml">
+<link rel="icon" href="/brand/favicon-32.png?v=33" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/brand/favicon-180.png?v=33">
+<link rel="manifest" href="/site.webmanifest?v=33">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&amp;family=Big+Shoulders+Display:wght@900&amp;display=swap">
