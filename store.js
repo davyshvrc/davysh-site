@@ -1,4 +1,4 @@
-/* The cart. It lives in this browser; payment opens Payhip's checkout on shop.davysh.com. */
+/* The cart and the music. The cart lives in this browser; payment opens Payhip's checkout on shop.davysh.com. */
 (() => {
   const CHECKOUT = 'https://shop.davysh.com/buy?', KEY = 'dv-cart';
   const row = document.querySelector('.mast-row'), burger = row.querySelector('.nav-toggle');
@@ -103,7 +103,40 @@
     });
   }
 
-  burger.before(cartBtn);
+  /* ---- music: off until the visitor asks for it, then it follows them from page to page ---- */
+  const LEVEL = .55;
+  const song = el('audio', { src: '/media/obsidian-velvet.mp3', loop: true, preload: 'none' });
+  const mus = el('button', { className: 'mus', type: 'button', ariaLabel: 'Music' }, el('span', { className: 'bars', ariaHidden: 'true' }, el('i'), el('i'), el('i'), el('i')), el('span', { className: 'mus-t', textContent: 'Music' }));
+  mus.setAttribute('aria-pressed', 'false');
+  let fading;
+  const fade = (to, then) => {
+    clearInterval(fading);
+    fading = setInterval(() => {
+      const d = to - song.volume;
+      if (Math.abs(d) < .03) { song.volume = to; clearInterval(fading); then?.(); } else song.volume += Math.sign(d) * .03;
+    }, 40);
+  };
+  const lit = (on) => { mus.setAttribute('aria-pressed', on); mus.classList.toggle('on', on); };
+  const play = async () => {
+    const at = store.get('dv-music-at', sessionStorage) || 0;
+    if (song.paused) { song.volume = 0; if (at) song.currentTime = at; }
+    await song.play();
+    lit(true);
+    fade(LEVEL);
+  };
+  mus.addEventListener('click', () => {
+    const on = mus.getAttribute('aria-pressed') !== 'true';
+    store.set('dv-music', on, sessionStorage);
+    if (on) { count('music-on'); play().catch(() => lit(false)); } else { lit(false); fade(0, () => song.pause()); }
+  });
+  addEventListener('pagehide', () => { if (song.currentTime) store.set('dv-music-at', song.currentTime, sessionStorage); });
+  if (store.get('dv-music', sessionStorage)) {
+    play().catch(() => { /* the browser wants a touch first on this page */
+      addEventListener('pointerdown', (e) => { if (!mus.contains(e.target) && store.get('dv-music', sessionStorage)) play().catch(() => {}); }, { once: true });
+    });
+  }
+
+  burger.before(mus, cartBtn);
   badge();
   addEventListener('storage', (e) => { if (e.key === KEY) { cart = store.get(KEY) || {}; badge(); if (box.open && goods) draw(); } });
 })();
