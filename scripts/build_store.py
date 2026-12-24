@@ -183,7 +183,7 @@ def summary(p):
     for _, body in p["sections"]:
         for kind, text in body:
             text = re.sub("\x03[^\x04]*\x04|\x05", "", text)
-            if kind == "p" and len(text) > 24:
+            if kind == "p" and len(text) > 24 and not text.startswith("http"):
                 return text
     return f'{p["name"]}, {p["kind"]} for VRChat by davysh.'
 
