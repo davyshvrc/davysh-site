@@ -52,7 +52,7 @@
     if (!v.src) { v.src = v.dataset.src; v.addEventListener('playing', () => v.classList.add('on'), { once: true }); }
     v.play().catch(() => {}); /* autoplay refused: the still stays */
   }), { rootMargin: '15% 0px' });
-  if (!saver) $$('video[data-src]').forEach((v) => clips.observe(v));
+  if (!saver) $$('video[data-src]').forEach((v) => v.closest('.wv') || clips.observe(v)); /* the worlds run their own */
 
   /* titles split into words */
   const words = (el, wrap) => {
@@ -95,6 +95,38 @@
   const index = $$('.wv-index button');
   const drifts = $$('[data-drift]'), slides = $$('.slide-type p'), lit = $$('.lit'), steps = document.querySelector('.steps');
   let last = scrollY, queued = false;
+
+  /* worlds: the scroll picks the room, a spring turns the page, so a cut never stops halfway */
+  let at = 0, vel = 0, goal = 0, turning = 0, onScreen = null;
+  const soft = (n) => n * n * (3 - 2 * n);
+  const paint = () => {
+    const now = Math.round(at);
+    rooms.forEach((el, i) => {
+      const t = clamp(at - i + 1), next = clamp(at - i), text = i ? soft(clamp((t - .45) / .55)) : 1, gone = soft(clamp(next / .45));
+      const set = (k, v) => el.style.setProperty(k, v);
+      set('--l', (100 - 130 * t).toFixed(2) + '%');
+      set('--r', (130 - 130 * t).toFixed(2) + '%');
+      set('--y', ((1 - t) * 14 - next * 9).toFixed(2) + '%');
+      set('--shade', (next * .7).toFixed(3));
+      set('--o', (text * (1 - gone)).toFixed(3));
+      set('--ty', ((1 - text) * 3.5 - gone * 2.5).toFixed(2) + 'rem');
+      el.classList.toggle('now', i === now);
+      const v = el.querySelector('video');
+      if (!v || saver) return;
+      const live = onScreen && t > 0 && next < 1;
+      if (live && !v.src) { v.src = v.dataset.src; v.addEventListener('playing', () => v.classList.add('on'), { once: true }); }
+      if (live && v.paused) v.play().catch(() => {}); else if (!live && !v.paused) v.pause();
+    });
+    index.forEach((b, i) => (i === now ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')));
+  };
+  const turn = (time) => {
+    let dt = clamp((time - turning) / 1000, 0, .05);
+    turning = time;
+    for (; dt > 0; dt -= .008) { const h = Math.min(dt, .008); vel += (49 * (goal - at) - 14 * vel) * h; at += vel * h; }
+    if (Math.abs(goal - at) < .002 && Math.abs(vel) < .01) { at = goal; vel = 0; turning = 0; }
+    paint();
+    if (turning) requestAnimationFrame(turn);
+  };
   const progress = (r, from, to) => clamp((from - r.top) / (from - to || 1));
   const frame = () => {
     queued = false;
@@ -122,21 +154,10 @@
       [...steps.children].forEach((s) => s.classList.toggle('done', s.offsetTop < p * r.height && p > 0));
     }
     if (worlds) {
-      const r = worlds.getBoundingClientRect();
-      if (r.top < vh && r.bottom > 0) {
-        const at = clamp(-r.top / (r.height - vh)) * (rooms.length - 1);
-        rooms.forEach((el, i) => {
-          const t = clamp(at - i + 1), next = clamp(at - i);
-          el.style.setProperty('--l', 100 - 130 * t + '%');
-          el.style.setProperty('--r', 130 - 130 * t + '%');
-          el.style.setProperty('--z', 1.12 - .12 * t + next * .08);
-          el.style.setProperty('--b', 1 - next * .75);
-          el.style.setProperty('--x', ((1 - t) * 16 - next * 10).toFixed(2) + '%');
-        });
-        const now = Math.round(at);
-        rooms.forEach((el, i) => el.classList.toggle('now', i === now));
-        index.forEach((b, i) => (i === now ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')));
-      }
+      const r = worlds.getBoundingClientRect(), near = r.top < vh && r.bottom > 0;
+      goal = Math.round(clamp(-r.top / (r.height - vh)) * (rooms.length - 1));
+      if (near !== onScreen) { onScreen = near; if (!turning) at = goal; paint(); }
+      else if (near && goal !== at && !turning) { turning = performance.now(); requestAnimationFrame(turn); }
     }
   };
   const ask = () => { if (!queued) { queued = true; requestAnimationFrame(frame); } };
