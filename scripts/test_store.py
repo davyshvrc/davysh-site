@@ -27,4 +27,7 @@ for f in pages:
         assert f'/buy?link[]={p["id"]}&' in t, f"{f}: buy link of another product"
 for pid, g in goods.items():
     assert exists(g["u"]) and g["p"] == cat[pid]["price"] and all(v[1] == x["price"] for v, x in zip(g.get("v", {}).values(), cat[pid]["variants"])), pid
+doors = re.findall(r"From <strong>(\$[\d,]+)</strong>", (R / "index.html").read_text(encoding="utf-8"))
+rates = re.search(r"vatars from (\$[\d,]+), worlds from (\$[\d,]+)", (R / "commissions/index.html").read_text(encoding="utf-8"))
+assert doors == list(rates.groups()), f"home shows commissions from {doors}, /commissions/ from {rates.groups()}"
 print(f"store: ok ({len(pages)} pages, {len(goods)} products in the cart file)")
