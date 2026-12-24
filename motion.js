@@ -114,7 +114,7 @@
       const v = el.querySelector('video');
       if (!v || saver) return;
       const live = onScreen && t > 0 && next < 1;
-      if (live && !v.src) { v.src = v.dataset.src; v.addEventListener('playing', () => v.classList.add('on'), { once: true }); }
+      if (onScreen && Math.abs(at - i) <= 1 && !v.src) { v.preload = 'auto'; v.src = v.dataset.src; /* the next room is ready before its turn */ v.addEventListener('playing', () => v.classList.add('on'), { once: true }); }
       if (live && v.paused) v.play().catch(() => {}); else if (!live && !v.paused) v.pause();
     });
     index.forEach((b, i) => (i === now ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')));
