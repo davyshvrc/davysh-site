@@ -3,10 +3,12 @@
 /scarlett-room/, every price marked data-price="<Payhip id>", and the shop part of sitemap.xml.
 
 Payment happens on Payhip (shop.davysh.com). Payhip refuses automated reads, so catalog.json is the copy of its
-prices and options: change a price there first, then here."""
+prices and options: change a price there first, then here. sale.json holds the store sale; to preview it, pass a date:
+python scripts/build_store.py 2026-12-28T00:00+00:00 (then build again without a date)."""
 import json
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -21,6 +23,23 @@ V = "9"
 def cdn(name, w):
     # shortcut: photos come from Payhip's image server; copy them into the repo if it ever blocks other sites
     return f"https://payhip.com/cdn-cgi/image/format=auto,width={w}/https://pe56d.s3.amazonaws.com/{name}"
+
+
+def load_catalog(when=None):
+    """catalog.json, with the prices of sale.json while the sale runs. Returns (products, sale or None)."""
+    cat = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+    sale = json.loads((ROOT / "sale.json").read_text(encoding="utf-8"))
+    now = datetime.fromisoformat(when) if when else datetime.now(timezone.utc)
+    if not datetime.fromisoformat(sale["start"]) <= now < datetime.fromisoformat(sale["end"]):
+        return cat, None
+    for p in cat:
+        if p["pwyw"] or p.get("solo") or not p["price"]:
+            continue
+        off = sale["avatars" if line_of({"title": p["name"], "subtitle": p["kind"]}) == "Avatars" else "rest"]
+        p["sale"] = f'{off}% off {sale["until"]}'
+        for x in [p] + p["variants"]:
+            x["was"], x["price"] = x["price"], round(x["price"] * (100 - off) / 100, 2)
+    return cat, sale
 
 
 def page_of(p):
@@ -106,11 +125,12 @@ def buy(p):
         opts = (f'<label class="pw"><span class="label">Pay what you want, {money(p["price"])} or more</span>'
                 f'<span class="pw-in">$<input type="number" inputmode="decimal" min="{p["price"]:g}" step="1" value="{p["price"]:g}"></span></label>')
     was = f'<s class="was"><span class="sr-only">was </span>{money(p["was"])}</s>' if p.get("was") else ""
+    sale = f'<p class="label">{p["sale"]}</p>' if p.get("sale") else ""
     add = "" if p.get("solo") else '<button class="btn btn-ghost" type="button" data-add>Add to cart</button>'
     label = "Get it free" if p["pwyw"] and not p["price"] else "Buy now"
     return f"""
       <div class="pd-buy" data-buy="{pid}">
-        <p class="pd-price"><span class="pd-amount">{money(p["price"]) if p["price"] else "Free"}</span>{was}<span class="pd-cur">USD</span></p>
+        <p class="pd-price"><span class="pd-amount">{money(p["price"]) if p["price"] else "Free"}</span>{was}<span class="pd-cur">USD</span></p>{sale}
         {opts}
         <div class="pd-ctas"><a class="btn" data-now href="{esc(checkout_url(p))}" data-goatcounter-click="click-buy-{p["slug"]}">{label} {ARROW}</a>{add}</div>
         <p class="pd-pay">Card or PayPal. Secure checkout on shop.davysh.com. Instant download.</p>
@@ -240,7 +260,7 @@ def anchor(group):
     return re.sub(r"[^a-z]+", "-", group.lower()).strip("-")
 
 
-def shop_page(groups, drops):
+def shop_page(groups, drops, sale):
     n = sum(len(v) for v in groups.values())
     chips = "".join(f'<li><a href="#{anchor(g)}">{esc(g)}<span>{len(v)}</span></a></li>' for g, v in groups.items())
     blocks = "\n".join(f"""  <section class="sec shop-sec" id="{anchor(g)}" aria-labelledby="t-{anchor(g)}">
@@ -260,7 +280,7 @@ def shop_page(groups, drops):
 <main id="main">
   <div class="wrap shop-top">
     <h1 class="hero-title"><span class="ln"><span>The shop</span></span></h1>
-    <p class="sec-lede">{desc}</p>
+    <p class="sec-lede">{desc}</p>{f'<p class="sec-lede"><strong>{sale["headline"]}</strong> {sale["small"]}</p>' if sale else ""}
   </div>
   <nav class="chips" aria-label="Categories"><ul class="wrap">{chips}</ul></nav>
 {blocks}
@@ -277,7 +297,9 @@ def main():
     HEADER = re.search(r'<header class="mast">.*?</header>', home, re.S)[0]
     FOOTER = re.search(r'<footer class="foot">.*?</footer>', home, re.S)[0]
     hidden = json.loads((ROOT / "drops-exclude.json").read_text(encoding="utf-8"))["exclude"]
-    cat = [p for p in json.loads((ROOT / "catalog.json").read_text(encoding="utf-8")) if not {p["slug"].removesuffix("-legacy"), p["gumroad"]} & set(hidden)]
+    cat, sale = load_catalog(*sys.argv[1:2])
+    replace_block(ROOT / "index.html", "sale", f'<p class="hero-line"><strong>{sale["headline"]}</strong></p>' if sale else "")
+    cat = [p for p in cat if not {p["slug"].removesuffix("-legacy"), p["gumroad"]} & set(hidden)]
     drops = {d["url"].rsplit("/", 1)[1]: d for d in json.loads((ROOT / "drops.json").read_text(encoding="utf-8"))["drops"]}
     ids = [p["id"] for p in cat]
     assert len(ids) == len(set(ids)) and len({p["slug"] for p in cat}) == len(cat), "repeated id or slug in catalog.json"
@@ -297,7 +319,7 @@ def main():
         if old.parent.name not in keep:
             old.unlink()
             old.parent.rmdir()
-    write(out / "index.html", shop_page(groups, drops))
+    write(out / "index.html", shop_page(groups, drops, sale))
     for g, items in groups.items():
         for i, p in enumerate(items):
             block = {"buy": buy(p), "details": details(p), "bar": bar(p)}

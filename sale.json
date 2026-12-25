@@ -1,0 +1,10 @@
+{
+  "_about": "Store sale. build_store.py applies it between start and end (UTC) and the Drops workflow rebuilds on those dates. Must match the sale in Payhip > Marketing. Pay-what-you-want items and the bundles stay out.",
+  "start": "2026-12-26T05:00:00+00:00",
+  "end": "2027-01-05T05:00:00+00:00",
+  "avatars": 30,
+  "rest": 20,
+  "headline": "Winter sale: 30% off avatars, 20% off worlds and wearables. Ends January 4.",
+  "small": "Bundles and pay-what-you-want pieces keep their price.",
+  "until": "until January 4"
+}

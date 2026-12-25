@@ -9,6 +9,8 @@ name: Drops
 on:
   schedule:
     - cron: "17 11 * * *"   # daily, 11:17 UTC
+    - cron: "7,37 5 26 12 *"   # sale.json starts
+    - cron: "7,37 5 5 1 *"     # sale.json ends
   workflow_dispatch:
 
 permissions:
@@ -40,10 +42,13 @@ jobs:
       - name: Build drops (public storefront data only)
         run: python scripts/build_drops.py
 
+      - name: Build store (puts the sale of sale.json on and off)
+        run: python scripts/build_store.py
+
       - name: Commit if changed
         id: commit
         run: |
-          git add -A drops.json drops/ sitemap.xml store-links.json '*.html'
+          git add -A drops.json drops/ shop/ sitemap.xml store-links.json '*.html'
           if git diff --cached --quiet; then
             echo "No changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
