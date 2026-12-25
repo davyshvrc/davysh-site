@@ -34,7 +34,7 @@ for pid, g in goods.items():
     assert exists(g["u"]) and g["p"] == cat[pid]["price"] and all(v[1] == x["price"] for v, x in zip(g.get("v", {}).values(), cat[pid]["variants"])), pid
 for f in ("index.html", "shop/index.html"):
     assert ("Winter sale" in (R / f).read_text(encoding="utf-8")) == bool(sale), f"{f}: sale line does not match the date"
-before, during, after = (dict((p["slug"], p) for p in load_catalog(d)[0]) for d in ("2026-12-26T04:59+00:00", "2026-12-26T05:00+00:00", "2027-01-05T05:00+00:00"))
+before, during, after = (dict((p["slug"], p) for p in load_catalog(d)[0]) for d in ("2026-12-26T11:59+00:00", "2026-12-26T12:00+00:00", "2027-01-05T05:00+00:00"))
 assert before == after and before["ghost"]["price"] == 30 and during["ghost"]["price"] == 21 and during["ghost"]["was"] == 30
 assert [v["price"] for v in during["suite-nile"]["variants"]] == [14.4, 28.8]
 assert all(during[s] == before[s] for s in ("suite-noire", "sneaker-collection", "67-glasses")), "pay-what-you-want or bundle on sale"

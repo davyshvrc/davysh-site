@@ -125,12 +125,11 @@ def buy(p):
         opts = (f'<label class="pw"><span class="label">Pay what you want, {money(p["price"])} or more</span>'
                 f'<span class="pw-in">$<input type="number" inputmode="decimal" min="{p["price"]:g}" step="1" value="{p["price"]:g}"></span></label>')
     was = f'<s class="was"><span class="sr-only">was </span>{money(p["was"])}</s>' if p.get("was") else ""
-    sale = f'<p class="label">{p["sale"]}</p>' if p.get("sale") else ""
     add = "" if p.get("solo") else '<button class="btn btn-ghost" type="button" data-add>Add to cart</button>'
     label = "Get it free" if p["pwyw"] and not p["price"] else "Buy now"
     return f"""
       <div class="pd-buy" data-buy="{pid}">
-        <p class="pd-price"><span class="pd-amount">{money(p["price"]) if p["price"] else "Free"}</span>{was}<span class="pd-cur">USD</span></p>{sale}
+        <p class="pd-price"><span class="pd-amount">{money(p["price"]) if p["price"] else "Free"}</span>{was}<span class="pd-cur">USD{", " + p["sale"] if p.get("sale") else ""}</span></p>
         {opts}
         <div class="pd-ctas"><a class="btn" data-now href="{esc(checkout_url(p))}" data-goatcounter-click="click-buy-{p["slug"]}">{label} {ARROW}</a>{add}</div>
         <p class="pd-pay">Card or PayPal. Secure checkout on shop.davysh.com. Instant download.</p>
