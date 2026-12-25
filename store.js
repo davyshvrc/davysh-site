@@ -5,6 +5,7 @@
   const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
   const money = (n) => '$' + (Number.isInteger(n) ? n : n.toFixed(2));
   const count = (path) => window.goatcounter?.count?.({ path, event: true });
+  const buy = document.querySelector('[data-buy]');
   const store = {
     get(k, area = localStorage) { try { return JSON.parse(area.getItem(k)); } catch { return null; } },
     set(k, v, area = localStorage) { try { area.setItem(k, JSON.stringify(v)); } catch { /* storage blocked: lasts until the page closes */ } },
@@ -63,6 +64,10 @@
     if (!box.open) box.showModal();
     try {
       goods = goods || await (await fetch('/shop/products.json')).json();
+      for (const [id, s] of Object.entries((await sale)?.goods || {})) {
+        goods[id].p = s.p;
+        for (const v in s.v) goods[id].v[v][1] = s.v[v];
+      }
       draw();
     } catch { note.textContent = 'The cart could not load. Check your connection and open it again.'; foot.hidden = true; }
   };
@@ -72,16 +77,17 @@
   cartBtn.addEventListener('click', () => open());
 
   /* ---- product page ---- */
-  const buy = document.querySelector('[data-buy]');
+  let sync = () => {};
   if (buy) {
-    const id = buy.dataset.buy, amount = buy.querySelector('.pd-amount'), pw = buy.querySelector('.pw input'), was = buy.querySelector('.was');
+    const id = buy.dataset.buy, pw = buy.querySelector('.pw input');
     const add = buy.querySelector('[data-add]');
     const pick = () => {
       const v = buy.querySelector('.vr input:checked');
       if (pw) { const min = +pw.min, n = Math.max(min, Math.round((+pw.value || 0) * 100) / 100); return { w: n }; }
       return v ? { v: v.value } : {};
     };
-    const sync = () => {
+    sync = () => {
+      const amount = buy.querySelector('.pd-amount'), was = buy.querySelector('.was');
       const l = pick(), v = buy.querySelector('.vr input:checked');
       if (v) {
         const [old, now] = [v.closest('.vr').querySelector('s'), v.closest('.vr').querySelector('b')];
@@ -91,7 +97,7 @@
       if (pw) amount.textContent = l.w ? money(l.w) : 'Free';
       document.querySelectorAll('[data-now]').forEach((a) => { a.href = url({ [id]: l }); });
     };
-    buy.addEventListener('input', sync);
+    buy.addEventListener('input', () => sync());
     if (pw) pw.addEventListener('change', () => { pw.value = pick().w; });
     sync();
     if (add) add.addEventListener('click', () => {
@@ -102,6 +108,21 @@
       open(had && had.v !== cart[id].v ? 'Version changed.' : had ? 'Already in your cart.' : 'Added to your cart.');
     });
   }
+
+  /* ---- the dated sale: shop/sale.json brings its prices ready made; they go on between its two dates ---- */
+  const sale = fetch('/shop/sale.json').then((r) => r.json()).then((s) => {
+    if (Date.now() < Date.parse(s.start) || Date.now() >= Date.parse(s.end)) return null;
+    document.querySelectorAll('[data-price]').forEach((e) => { if (s.prices[e.dataset.price]) e.innerHTML = s.prices[e.dataset.price]; });
+    const b = buy && s.buy[buy.dataset.buy];
+    if (b) {
+      buy.querySelector('.pd-price').innerHTML = b.line;
+      buy.querySelectorAll('.vr').forEach((v) => { v.querySelector('b').innerHTML = b.v[v.querySelector('input').value]; });
+      sync();
+    }
+    const at = document.querySelector('.hero-line, .shop-top .sec-lede');
+    if (at) at.after(el('p', { className: at.className }, el('strong', { textContent: s.headline }), at.matches('.sec-lede') ? ` ${s.small}` : ''));
+    return s;
+  }).catch(() => null);
 
   /* ---- music: off until the visitor asks for it, then it follows them from page to page ---- */
   const LEVEL = .55;

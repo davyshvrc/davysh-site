@@ -1,15 +1,11 @@
-"""Self-check of the built store: python3 scripts/test_store.py [the date given to build_store.py]"""
+"""Self-check of the built store: python3 scripts/test_store.py"""
 import json
 import re
-import sys
+from datetime import datetime
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_store import load_catalog, money  # noqa: E402
-
 R = Path(__file__).resolve().parent.parent
-items, sale = load_catalog(*sys.argv[1:2])
-cat = {p["id"]: p for p in items}
+cat = {p["id"]: p for p in json.loads((R / "catalog.json").read_text(encoding="utf-8"))}
 goods = json.loads((R / "shop/products.json").read_text(encoding="utf-8"))
 pages = [p for p in R.rglob("*.html") if ".git" not in p.parts]
 exists = lambda u: (R / u.strip("/") / "index.html").exists() or (R / u.strip("/")).is_file()
@@ -24,20 +20,20 @@ for f in pages:
         assert len(re.findall(rf"<{tag}[ >]", t)) == t.count(f"</{tag}>"), f"{f}: unbalanced <{tag}>"
     for pid, shown in re.findall(r'data-price="(\w+)">((?:<s>.*?</s>|[^<])*</span>)', t):
         now = re.sub("<s>.*?</s>", "", shown)
-        assert (money(cat[pid]["price"]) if cat[pid]["price"] else "Free") in now or "+" in now, f"{f}: {pid} shows {now}"
+        assert ("$%g" % cat[pid]["price"] if cat[pid]["price"] else "Free") in now or "+" in now, f"{f}: {pid} shows {now}"
     m = re.search(r'data-buy="(\w+)"', t)
     if m:
         p = cat[m[1]]
-        assert f'<span class="pd-amount">{money(p["price"]) if p["price"] else "Free"}</span>' in t, f"{f}: price differs from catalog.json"
+        assert f'<span class="pd-amount">{"$%g" % p["price"] if p["price"] else "Free"}</span>' in t, f"{f}: price differs from catalog.json"
         assert f'/buy?link[]={p["id"]}&' in t, f"{f}: buy link of another product"
 for pid, g in goods.items():
     assert exists(g["u"]) and g["p"] == cat[pid]["price"] and all(v[1] == x["price"] for v, x in zip(g.get("v", {}).values(), cat[pid]["variants"])), pid
-for f in ("index.html", "shop/index.html"):
-    assert ("Winter sale" in (R / f).read_text(encoding="utf-8")) == bool(sale), f"{f}: sale line does not match the date"
-before, during, after = (dict((p["slug"], p) for p in load_catalog(d)[0]) for d in ("2026-12-26T11:59+00:00", "2026-12-26T12:00+00:00", "2027-01-05T05:00+00:00"))
-assert before == after and before["ghost"]["price"] == 30 and during["ghost"]["price"] == 21 and during["ghost"]["was"] == 30
-assert [v["price"] for v in during["suite-nile"]["variants"]] == [14.4, 28.8]
-assert all(during[s] == before[s] for s in ("suite-noire", "sneaker-collection", "67-glasses")), "pay-what-you-want or bundle on sale"
+sale = json.loads((R / "shop/sale.json").read_text(encoding="utf-8"))
+assert datetime.fromisoformat(sale["start"]) < datetime.fromisoformat(sale["end"])
+assert sale["goods"]["ntlEm"]["p"] == 21 and list(sale["goods"]["8Dcke"]["v"].values()) == [14.4, 28.8]
+assert "$30</s><" in sale["buy"]["ntlEm"]["line"] and "30% off" in sale["buy"]["ntlEm"]["line"] and "$14.40" in sale["prices"]["8Dcke"]
+assert {p for p in goods if goods[p]["p"] and "w" not in goods[p]} == set(sale["goods"]), "sale: a product is missing, or a pay-what-you-want one is in"
+assert all(0 < s["p"] < goods[p]["p"] and s["v"].keys() == goods[p].get("v", {}).keys() for p, s in sale["goods"].items())
 doors = re.findall(r"From <strong>(\$[\d,]+)</strong>", (R / "index.html").read_text(encoding="utf-8"))
 rates = re.search(r"vatars from (\$[\d,]+), worlds from (\$[\d,]+)", (R / "commissions/index.html").read_text(encoding="utf-8"))
 assert doors == list(rates.groups()), f"home shows commissions from {doors}, /commissions/ from {rates.groups()}"

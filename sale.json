@@ -1,5 +1,5 @@
 {
-  "_about": "Store sale. build_store.py applies it between start and end (UTC) and the Drops workflow rebuilds on those dates. Must match the two sales in Payhip > Marketing > Run Sale, which run from 12:00 UTC on December 26 (that account is set to GMT-12) and end after this one. Pay-what-you-want items and the bundles stay out.",
+  "_about": "Store sale. build_store.py turns it into shop/sale.json and store.js puts those prices on between start and end (UTC), by the visitor's clock. Must match the two sales in Payhip > Marketing > Run Sale, which run from 12:00 UTC on December 26 (that account is set to GMT-12) and end after this one. Pay-what-you-want items and the bundles stay out.",
   "start": "2026-12-26T12:00:00+00:00",
   "end": "2027-01-05T05:00:00+00:00",
   "avatars": 30,
