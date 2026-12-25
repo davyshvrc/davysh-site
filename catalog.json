@@ -7302,24 +7302,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59ke3qn9khdic1qfg1ek31dkr1f.png",
-    160,
-    147
-   ],
-   [
-    "o_1k59ke4lr1bjv53010nd1fch1n9o1k.png",
-    160,
-    160
-   ],
-   [
-    "o_1k5b78nqp1hbeiie186h1ge712e91a.png",
+    "o_1kanjl38n1uhdnu0po114f1tih1a.jpg",
     160,
     90
    ],
    [
-    "o_1k5b78q211qjq1li7sk3h25ufb1g.png",
+    "o_1kanjl9sd1b6618mu18ct1llmbm1g.jpg",
     160,
-    91
+    90
+   ],
+   [
+    "o_1kanjlgnr189hjq81n6m1q4219eo1m.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanjln4ihk21b45qkj17ug10051s.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanjltjco491h5m19t321ld822.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanjm467knf1kna1gf2acjrtq28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanjmant119p1aa5im3r2nn112e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -7328,98 +7343,49 @@
     [
      [
       "p",
-      "Beauty that refused to die."
+      "A black silver crown for VRChat, with thorns around the band and a black rose holding a red gem."
      ],
      [
       "p",
-      "LA COURONNE FANÉE — \"the withered crown\" — is a relic of a court that no longer exists. Forged in blackened silver,"
-     ],
-     [
-      "p",
-      "wrapped in living thorns, and crowned by a single rose frozen mid-bloom. At its heart, a blood-red gem that never"
-     ],
-     [
-      "p",
-      "stopped beating."
-     ],
-     [
-      "p",
-      "They say the last queen who wore it was buried in it. They say the roses still grow."
-     ],
-     [
-      "p",
-      "Made for the royalty of the after-dark: club queens, gothic muses, and anyone who rules a room without saying a word."
+      "This is version 2. Same crown, with a new mesh, new UVs and 4K textures. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "Features",
+    "What you get",
     [
      [
       "li",
-      "High-quality gothic crown accessory for VRChat avatars"
+      "FBX with one mesh and one material"
      ],
      [
       "li",
-      "Sculpted rose centerpiece with thorn latticework and intricate filigree detail"
-     ],
-     [
-      "li",
-      "Two mesh versions included: LowPoly (upload-optimized) and HighPoly (detail renders & screenshots)"
-     ],
-     [
-      "li",
-      "Game-ready topology, clean UV, avatar-optimized draw calls"
-     ],
-     [
-      "li",
-      "Poiyomi Toon compatible — fully set up, open shader optimizer not locked"
-     ],
-     [
-      "li",
-      "VRCFury integrated — drag the prefab onto your avatar and it attaches itself to your Head bone automatically."
-     ],
-     [
-      "li",
-      "In-game VRChat menu toggle included — show or hide the crown from your action menu"
+      "Five 4096 px textures: color, normal, metallic, ORM and emission"
      ]
     ]
    ],
    [
-    "Includes",
+    "Before you buy",
     [
      [
       "li",
-      ".unitypackage — prefab (VRCFury-ready), materials, textures, demo scene"
+      "Version 2 is FBX and textures. You make one material in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "FBX (LowPoly + HighPoly) + full texture set for custom shader setups"
+      "It has 120,716 triangles, which is a lot for one accessory. Check the total of your avatar first."
      ],
      [
       "li",
-      "Works with any humanoid VRChat avatar base"
-     ]
-    ]
-   ],
-   [
-    "Requirements",
-    [
-     [
-      "li",
-      "Unity 2022.3+"
+      "Put it on the head bone and scale it to your avatar."
      ],
      [
       "li",
-      "VRChat Avatars SDK"
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "\u0003https://poiyomi.com/\u0004https://poiyomi.com\u0005 (free)"
-     ],
-     [
-      "li",
-      "\u0003https://vrcfury.com/\u0004https://vrcfury.com\u0005 (free)"
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
@@ -7428,27 +7394,11 @@
     [
      [
       "li",
-      "Personal use"
+      "Personal and commercial use: public avatars, commissions and avatars you sell."
      ],
      [
       "li",
-      "Commercial use — avatars for sale, commissions"
-     ],
-     [
-      "li",
-      "Public avatars allowed"
-     ],
-     [
-      "p",
-      "✘ Do not resell or redistribute the asset as-is"
-     ],
-     [
-      "p",
-      "✘ Do not claim the original work as your own"
-     ],
-     [
-      "p",
-      "VELVET NOIR — for those who mourn beautifully."
+      "Do not resell or share the files, or claim them as your own."
      ]
     ]
    ]
@@ -10702,19 +10652,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k3anhep71bsa141kqd81tprj6615.png",
+    "o_1kanje2n2dftv2l176qthu1pm01a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3anhu1gu4o1f8b1bfe1oml1tdg1a.png",
+    "o_1kanjeso412oavvk1aauv7tdap1g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3anicq01m4kffmcih13hl152n1c.png",
+    "o_1kanjf28j19ac1b9i10shudf4tg1m.jpg",
     160,
-    160
+    90
+   ],
+   [
+    "o_1kanjf7i91e915au1s6t1lkuue1s.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanjfcqs1a481m80pi1q5e5lb22.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanjfi5h1i6913lmfc961a1lc728.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanjfodrkb0nfd12fsgoa1una2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -10723,39 +10693,66 @@
     [
      [
       "p",
-      "Three masks. One protocol. Zero compromises."
+      "Three cyberpunk oni masks for VRChat. Scout is bare chrome, Enforcer covers the whole face, Vanguard is black and white."
      ],
      [
       "p",
-      "The Oni-Tech Protocol Pack is a set of three original, from-scratch cyberpunk oni masks for VRChat avatars. Each mask is built around a different combat role — choose the one that fits your identity, or collect all three."
+      "This is version 2. Same three masks, with new meshes, new UVs and 4K textures. If you bought them before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "All three masks, each with its own FBX and one material"
      ],
      [
-      "p",
-      "— Scout Frame: Lightweight, open-profile design for speed and field of vision."
+      "li",
+      "Five 4096 px textures each: color, normal, metallic, ORM and emission"
      ],
      [
-      "p",
-      "— Enforcer Frame: Full-face coverage with an imposing, symmetrical silhouette."
+      "li",
+      "The glow is its own map, so you can change its color or turn it off"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make one material per mask in Unity, and the README lists what goes in each slot."
      ],
      [
-      "p",
-      "— Vanguard Frame: Extended horns and aggressive jawline for the fighters and berserkers."
+      "li",
+      "Each mask is one solid piece. The jaw does not move."
      ],
      [
-      "p",
-      "Includes: 3 unique FBX models · 4K PBR textures (polished chrome, brushed metal, crimson emission) · Pre-configured Unity Package · Personal + Commercial license options"
+      "li",
+      "Put it on the head bone and scale it to your avatar."
      ],
      [
-      "p",
-      "Compatible with: VRChat SDK3 (Avatar 3.0) · PC and Quest optimized · Works with Poiyomi Toon Shader"
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
-      "p",
-      "Personal license: use on your own public/private VRChat avatars."
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Use them on your own avatars, public or private, and on avatars you sell or make on commission."
      ],
      [
-      "p",
-      "Commercial license: use on avatars you sell or commission."
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
