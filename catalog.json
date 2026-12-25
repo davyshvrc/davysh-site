@@ -3703,149 +3703,110 @@
   ],
   "images": [
    [
-    "o_1k59rd1qkif36t7oc7g7s185g23.png",
+    "o_1kanc6urg1oo1hp3fna2rf14q31a.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59rd2mo7dcpaimb638416ve28.png",
+    "o_1kanc75261ahg1l931dnk1ubt14ge1g.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59rd39rkbu1v1f1scpl4bll32a.png",
+    "o_1kanc7bfuguqpjbsntfr91m4l1m.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59rd3smgnp102rlbdue81vo92c.png",
+    "o_1kanc7hr519cb1cvhfgqm3f1o6m1s.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59rd4ju1i5o1aba1ungm6iro12i.png",
+    "o_1kanc7oe9q7gnfe12ak1ruvhl722.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59rd56j1dlm1k2aom6k9vem92k.png",
+    "o_1kanc7v528lk1genilps261rvj28.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59rd63qo05b0vbml9821ump2q.png",
+    "o_1kanc85pb1qrtca21r2219d286p2e.jpg",
     160,
-    100
-   ],
-   [
-    "o_1k59rd6m3jfg1tu615du19jo1ue92s.png",
-    160,
-    100
+    90
    ]
   ],
   "sections": [
    [
-    "Four faces of the infernal court.",
+    "",
     [
      [
       "p",
-      "A collection of four demonic masks for VRChat avatars, each carved in dark chrome with glowing red veins running through the cracks. MALPHAS, CRIMSON ECLIPSE, BONE SOVEREIGN, and WYRMFIRE share a unified dark-metal Poiyomi Toon look, so any of them drop straight into the same avatar setup."
+      "Four demon masks for VRChat, in dark chrome with red veins that glow. Take one, or the whole set."
      ],
      [
       "p",
-      "Every mask ships pre-rigged to the Head bone with Modular Avatar and a ready-to-use menu toggle. Drag the prefab onto your avatar and it is already positioned, toggled, and lit — no manual bone parenting required."
+      "This is version 2. Same four masks, with new meshes, new UVs and 4K textures. If you bought them before, the update is free."
+     ],
+     [
+      "p",
+      "Malphas: Tall horns and long fangs."
+     ],
+     [
+      "p",
+      "Crimson Eclipse: The most veins, and spikes down both sides."
+     ],
+     [
+      "p",
+      "Bone Sovereign: Cracked bone plates over the chrome."
+     ],
+     [
+      "p",
+      "Wyrmfire: Low brow, side fins and tusks."
      ]
     ]
    ],
    [
-    "Choose your version",
+    "What you get",
     [
      [
       "li",
-      "MALPHAS — The Fanged Duke"
+      "One FBX and one material per mask"
      ],
      [
       "li",
-      "CRIMSON ECLIPSE — Crescent of Blood"
+      "Five 4096 px textures each: color, normal, metallic, ORM and emission"
      ],
      [
       "li",
-      "BONE SOVEREIGN — Crown of Ivory and Ash"
+      "The glow is its own map, so you can change its color or turn it off"
      ],
      [
       "li",
-      "WYRMFIRE — Ember of the Ancient Wyrm"
-     ],
-     [
-      "li",
-      "FULL COLLECTION — all four masks"
+      "The first version is still in your download: unitypackage with Modular Avatar prefab and menu toggle"
      ]
     ]
    ],
    [
-    "What you get (per mask)",
+    "Before you buy",
     [
      [
       "li",
-      "Mask mesh in FBX format."
+      "Version 2 is FBX and textures. You make one material per mask in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "Ready-to-place Unity prefab with a Modular Avatar Bone Proxy (Head) and a Modular Avatar menu toggle."
+      "Put it on the head bone and scale it to your avatar."
      ],
      [
       "li",
-      "Preconfigured Poiyomi Toon material: dark chrome with cubemap reflections and glowing red emission veins."
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "2K Base Color, Normal, Metallic, and Smoothness maps generated from the mask's own sculpted detail, plus a custom emission mask."
-     ],
-     [
-      "li",
-      "Self-contained Unity Package — no other Davysh packs required."
-     ],
-     [
-      "li",
-      "README, installation guide, and Davysh Studio commercial-use license."
-     ]
-    ]
-   ],
-   [
-    "Technical details",
-    [
-     [
-      "li",
-      "Malphas: ~4,900 triangles. Wyrmfire: ~5,100 triangles. Crimson Eclipse: ~10,000 triangles. Bone Sovereign: ~9,600 triangles."
-     ],
-     [
-      "li",
-      "One material slot / one UV set per mask."
-     ],
-     [
-      "li",
-      "Pre-rigged via Modular Avatar Bone Proxy (Head) — no manual bone parenting needed."
-     ],
-     [
-      "li",
-      "Modular Avatar menu toggle included per mask; no animator setup required."
-     ],
-     [
-      "li",
-      "Static emissive veins (not audio-reactive or animated in this version)."
-     ]
-    ]
-   ],
-   [
-    "Requirements",
-    [
-     [
-      "p",
-      "Prepared in Unity 2022.3.22f1 using Poiyomi Toon 9.3.64 and Modular Avatar 1.16.2. Install both packages before importing the supplied Unity Package."
-     ],
-     [
-      "p",
-      "A humanoid VRChat avatar with a Head bone. The supplied materials target PC VRChat; no Quest-specific material setup is included."
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
@@ -3853,21 +3814,12 @@
     "License",
     [
      [
-      "p",
-      "Commercial use on completed avatars is included. You may modify and use MASQUE NOIR on personal, public, commissioned, or commercial finished avatars. Redistribution, resale, gifting, or sharing of the source assets, textures, FBX, Unity Package, or standalone derivatives is prohibited. Credit Davysh in commercial avatar listings."
-     ]
-    ]
-   ],
-   [
-    "Please note",
-    [
-     [
-      "p",
-      "This is a digital 3D asset — not a physical product or a complete avatar. The studio lighting, smoke, embers, and typography in the preview images are presentation elements and are not included in the customer package. Appearance may vary with lighting and shader settings."
+      "li",
+      "Use them on finished avatars, including commissions and avatars you sell. Credit Davysh in commercial listings."
      ],
      [
-      "p",
-      "Masque noir — by Davysh."
+      "li",
+      "Do not resell, gift or share the files."
      ]
     ]
    ]
@@ -8827,29 +8779,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59jejee19grkfi1bb81t553c91f.png",
+    "o_1kanbr9td14afcjikkv173e1g4d1a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59jel8g5aea1arhs1lk0bef1k.png",
+    "o_1kanbrqp71vdq88djca13ff1fk61g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b7683b15sno7rmkitg13nu1a.png",
+    "o_1kanbsqea19ru1lvbj0n1p7q1osg1m.jpg",
     160,
-    63
+    90
    ],
    [
-    "o_1k5b76apmv0q7gm1in7fmng531g.png",
+    "o_1kanbt1k76f28mhcjj1vm1mcg1s.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k5b76d2cubr1hr01pl817im15p71m.png",
+    "o_1kanbt9c81257ku8cndl5bsjq22.jpg",
     160,
-    87
+    90
+   ],
+   [
+    "o_1kanbth2u1a8p1lqvt781qge12fj28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanbton71rr913bf1tp33jgp4l2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -8858,106 +8820,53 @@
     [
      [
       "p",
-      "Laughter that outlived the king."
+      "A jester hat for VRChat, split down the middle in red and black, with a silver bell on each tail."
      ],
      [
       "p",
-      "LE BOUFFON — \"the fool\" — is the last relic of a court where the joke was the only truth left. Split down the middle"
-     ],
-     [
-      "p",
-      "in blood red and midnight black, twin tails weighed down by two small silver bells that still ring for no one. He"
-     ],
-     [
-      "p",
-      "danced for a crown that no longer wears itself."
-     ],
-     [
-      "p",
-      "They say the fool was the last one laughing. They say the bells still answer when the wind moves right."
-     ],
-     [
-      "p",
-      "Made for the tricksters of the after-dark: club jesters, chaos muses, and anyone who tells the truth by pretending"
-     ],
-     [
-      "p",
-      "it's a joke."
+      "This is version 2. Same hat, with a new mesh, new UVs and 4K textures. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "Features",
+    "What you get",
     [
      [
       "li",
-      "Jester hat accessory for VRChat avatars — red & black harlequin split with silver bell tips"
+      "FBX with five bones in each tail and one in each bell"
      ],
      [
       "li",
-      "Twin tails with realistic physics — swing naturally, bounce with movement, and can be grabbed and posed by other"
-     ],
-     [
-      "p",
-      "players"
+      "Four 4096 px textures: color, normal, metallic and ORM"
      ],
      [
       "li",
-      "Smooth-motion physics preset — no jitter or \"snap\" when turning your head quickly"
-     ],
-     [
-      "li",
-      "Game-ready topology, clean UVs, avatar-optimized draw calls"
-     ],
-     [
-      "li",
-      "Poiyomi Toon compatible — fully set up, shader optimizer not locked"
-     ],
-     [
-      "li",
-      "VRCFury integrated — drag the prefab onto your avatar and it attaches itself to your Head bone automatically"
-     ],
-     [
-      "li",
-      "In-game VRChat menu toggle included — show or hide the hat from your action menu, state saved between worlds"
+      "The first version is still in your download: unitypackage with VRCFury prefab"
      ]
     ]
    ],
    [
-    "Includes",
+    "Before you buy",
     [
      [
       "li",
-      ".unitypackage — prefab (VRCFury-ready), material, texture, demo scene"
+      "Version 2 is FBX and textures. You make one material in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "FBX + full texture set for custom shader setups"
+      "The bones are there, but you add the PhysBones yourself. The README says where."
      ],
      [
       "li",
-      "Works with any humanoid VRChat avatar base"
-     ]
-    ]
-   ],
-   [
-    "Requirements",
-    [
-     [
-      "li",
-      "Unity 2022.3+"
+      "Put it on the head bone and scale it to your avatar."
      ],
      [
       "li",
-      "VRChat Avatars SDK"
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "\u0003https://poiyomi.com/\u0004https://poiyomi.com\u0005 (free)"
-     ],
-     [
-      "li",
-      "\u0003https://vrcfury.com/\u0004https://vrcfury.com\u0005 (free)"
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
@@ -8966,27 +8875,11 @@
     [
      [
       "li",
-      "Personal use"
+      "Personal and commercial use: public avatars, commissions and avatars you sell."
      ],
      [
       "li",
-      "Commercial use — avatars for sale, commissions"
-     ],
-     [
-      "li",
-      "Public avatars allowed"
-     ],
-     [
-      "p",
-      "✘ Do not resell or redistribute the asset as-is"
-     ],
-     [
-      "p",
-      "✘ Do not claim the original work as your own"
-     ],
-     [
-      "p",
-      "CARMINE & COAL — for those who laugh through the ruin."
+      "Do not resell or share the files, or claim them as your own."
      ]
     ]
    ]
