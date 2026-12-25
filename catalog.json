@@ -1476,34 +1476,34 @@
   ],
   "images": [
    [
-    "o_1k5a0hpvmi861had6mo1n5e1mgg1a.png",
+    "o_1kan2soo111bui5s1jnl9mpd7q1f.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k5a0hv6m1j2fm1mqftki1fmh1g.png",
+    "o_1kan2tc7d19qr61vg2s12db123f1l.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k5a0i0hl133osfa1pb11hch13i31m.png",
+    "o_1kan2tcgh1asi1r89ofhv421q7k1q.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k5a0i20i1d7b11dfn72186a9sk1s.png",
+    "o_1kan2vg9k14j6hp55c1iah1huh21.jpg",
     160,
-    88
+    90
    ],
    [
-    "o_1k5a0i4b36ls1o2kkfh9cq76822.png",
+    "o_1kan2vgffgic79r1pdc1rsh0d26.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k5a0i6og1b401ja21e1t17dm1r4i28.png",
+    "o_1kan2vgmicrhjus1uoh7j91nma28.jpg",
     160,
-    99
+    90
    ]
   ],
   "sections": [
@@ -1512,115 +1512,62 @@
     [
      [
       "p",
-      "\u0003https://youtu.be/0UArrrfAKaQ\u0004https://youtu.be/0UArrrfAKaQ\u0005"
-     ],
-     [
-      "li",
-      "INCLUDES — 15 ASSETS"
-     ],
-     [
-      "li",
-      "Sofa Vip"
-     ],
-     [
-      "li",
-      "Sofa Vip 2 — alternate silhouette, same palette"
-     ],
-     [
-      "li",
-      "Round Bar"
-     ],
-     [
-      "li",
-      "Bar"
-     ],
-     [
-      "li",
-      "Bar Stool"
-     ],
-     [
-      "li",
-      "Bar Stool 2 — alternate profile"
-     ],
-     [
-      "li",
-      "Coffee Table"
-     ],
-     [
-      "li",
-      "Coffee Table 2 — alternate shape"
-     ],
-     [
-      "li",
-      "Lamp"
-     ],
-     [
-      "li",
-      "Lamp Alt — alternate silhouette"
-     ],
-     [
-      "li",
-      "Ottoman"
-     ],
-     [
-      "li",
-      "Rug"
-     ],
-     [
-      "li",
-      "Rug 2 — circular mandala, deep red"
-     ],
-     [
-      "li",
-      "Wall Deco"
-     ],
-     [
-      "li",
-      "Wall Deco 2 — diamond grid panel, contrast"
-     ],
-     [
-      "li",
-      "Wall Deco 3 — triangle grid, open variant"
-     ],
-     [
-      "li",
-      "SPECS"
-     ],
-     [
-      "li",
-      "Format — FBX + Prefabs"
-     ],
-     [
-      "li",
-      "Triangles — ~107k total / ~7k avg per asset"
-     ],
-     [
-      "li",
-      "Textures — (Base, Normal)"
-     ],
-     [
-      "li",
-      "Shader ready — Mochies Shader setup"
-     ],
-     [
-      "li",
-      "NOTES"
-     ],
-     [
-      "li",
-      "No rigging — static props"
-     ],
-     [
-      "li",
-      "Prefabs included for drag-and-drop setup"
-     ],
-     [
-      "li",
-      "Tested in VRChat world"
+      "Furniture for a VIP lounge in VRChat: 16 pieces in red velvet, black lacquer, brass and marble."
      ],
      [
       "p",
-      "\u0003https://payhip.com/davysh\u0004payhip.com/davysh\u0005"
+      "This is version 2. Same furniture, with new meshes, new UVs and 4K textures. If you bought it before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "2 sofas, 2 bars, 2 bar stools, 2 coffee tables, 2 lamps, 2 rugs, 3 wall panels and an ottoman"
+     ],
+     [
+      "li",
+      "16 FBX files with 3 levels of detail each, about 77,000 triangles for the whole set"
+     ],
+     [
+      "li",
+      "Four texture sets at 4096 px, four materials for everything"
+     ],
+     [
+      "li",
+      "The first version is still in your download: unitypackage with prefabs and Mochie materials"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make the four materials in Unity, and the README lists what goes in each slot."
+     ],
+     [
+      "li",
+      "Works with Mochie or Unity Standard."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2. The room is not included."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Use it in your own VRChat worlds, public or private, and arrange it however you like."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -3600,29 +3547,34 @@
   ],
   "images": [
    [
-    "o_1k59qu7s41qo51hm41fho1l5h118j1p.jpg",
+    "o_1kan2so3eu7k10reaqt1e2uuq91p.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59qu8o41c7e13np1l5m17n120n1u.jpg",
+    "o_1kan2sp1bddv1eboek610apq861u.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b7akqb1k91hge1eht13oj7bg1a.png",
+    "o_1kan2tcdba021kua1qmv1cpj1ane25.jpg",
     160,
-    144
+    90
    ],
    [
-    "o_1k5b7an5fb5417jr1f701n1hunn1g.png",
+    "o_1kan2tcm11i4smso193ocp81npi2a.jpg",
     160,
-    154
+    90
    ],
    [
-    "o_1k5b7ape610221gdi1tkh1sjm16oq1m.png",
+    "o_1kan2tcsqrcr1bo0m5o1kdj1ui32c.jpg",
     160,
-    127
+    90
+   ],
+   [
+    "o_1kan2td3qql71jfs1tkf1rafrl32e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -3631,43 +3583,78 @@
     [
      [
       "p",
-      "Three handcrafted scythes. One for every kind of darkness."
+      "Three scythes for VRChat. Take the one that fits your avatar, or all three."
      ],
      [
       "p",
-      "🦴 BONEREAPER — Demon Scythe"
+      "This is version 2. Same scythes, with new meshes, new UVs and 4K textures. If you bought them before, the update is free."
      ],
      [
       "p",
-      "Bone, claw, and rune. Built from something that should've stayed dead."
+      "Bonereaper: Rusted blade, bone claws and a red eye."
      ],
      [
       "p",
-      "Organic structure with carved rune detailing and blood-red gemstone core."
+      "Crimsonveil: Dark steel, a red gem and a wooden handle wrapped in leather."
      ],
      [
       "p",
-      "🤖 VOIDCUT — Cyberpunk Scythe"
+      "Voidcut: Blue armor with cyan and pink light lines."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "One FBX and one material per scythe"
      ],
      [
-      "p",
-      "Chrome-black finish. Zero rust. Maximum lethality."
+      "li",
+      "Five 4096 px textures each: color, normal, metallic, ORM and emission"
      ],
      [
-      "p",
-      "Sleek mech joints, iridescent blade, precision-engineered for the digital underworld."
+      "li",
+      "The main parts on their own bones"
      ],
      [
-      "p",
-      "🧛 CRIMSONVEIL — Vampire Scythe"
+      "li",
+      "The first version is still in your download: unitypackages with Poiyomi prefabs"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make one material per scythe in Unity, and the README lists what goes in each slot."
      ],
      [
-      "p",
-      "Gothic elegance weaponized. Dark metal, blood gem, noble decay."
+      "li",
+      "They import about half a meter tall. Scale them to your avatar."
      ],
      [
-      "p",
-      "For the avatar that rules, not just haunts."
+      "li",
+      "No animations are included."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Use them on your own avatars, public or private. Recolors are fine."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -4395,19 +4382,34 @@
   "variants": [],
   "images": [
    [
-    "o_1k59qfile1334gd1sfp1u4r241k.png",
+    "o_1kan2snr010l46b41miaho31cs81f.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59qfjlc1o471nbj434c0t1i1i1q.png",
+    "o_1kan2soto6is2nbu4v1pt115nn1l.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b77nlm1vmet0u7f1lbk17hc1a.png",
+    "o_1kan2tca0c0smi4dhans2o4b1r.jpg",
     160,
-    63
+    90
+   ],
+   [
+    "o_1kan2tciv1r445j61qmb1i0a9v20.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kan2tcp4192h1k8fq947gb1i6j22.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kan2td0e12pr5ml6v1m239gl24.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -4416,79 +4418,70 @@
     [
      [
       "p",
-      "They see themselves in you."
+      "Aviators with a mirror lens that picks up the world you are standing in."
      ],
      [
       "p",
-      "Reflect Shades are a statement VRChat eyewear accessory built around one idea: a mirror-perfect reflective lens that catches the world around you. Whether you're in a neon-lit club world or an outdoor social hub, these shades turn your avatar into something that feels alive and responsive to its environment."
-     ],
+      "This is version 2. Same glasses, with a new mesh, new UVs and new textures. If you bought them before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
      [
-      "p",
-      "— What's included —"
+      "li",
+      "FBX with one bone per temple, so they can fold"
      ],
      [
       "li",
-      "FBX model — fits any humanoid SDK3 VRChat avatar"
+      "Three frames (matte black, chrome, gold) at 4096 px"
      ],
      [
       "li",
-      "Unity Package with reflection-probe-based Poiyomi material setup"
+      "Three lenses (mirror, tint, frost) at 1024 px"
      ],
      [
       "li",
-      "Mirror, tinted, and frosted lens variants (swap in one click)"
+      "The first version is still in your download: unitypackage and Blender 4.4 file"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make two materials in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "Frame color variants: matte black, chrome, gold"
+      "The mirror shows the reflection probe of the world, so it looks best in worlds that have them."
      ],
      [
       "li",
-      "PhysBones rigging — can be grabbed, adjusted, toggled via action menu"
+      "You need Unity 2022, the VRChat Avatars SDK and Poiyomi (free) or Unity Standard."
      ],
      [
       "li",
-      "Optimized poly count — PC + Quest compatible"
-     ],
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
      [
-      "p",
-      "— The lens shader —"
-     ],
-     [
-      "p",
-      "The reflective lens uses Poiyomi's environment-capture reflection — meaning the lenses actually reflect the VRChat world you're in, not a fake baked texture. In worlds with active reflection probes, the effect is stunning."
-     ],
-     [
-      "p",
-      "— Compatibility —"
+      "li",
+      "Use them on your own avatars, public or private."
      ],
      [
       "li",
-      "VRChat SDK3 (Avatar 3.0)"
+      "Avatars you sell or make on commission need a commercial license."
      ],
      [
       "li",
-      "PC + Quest compatible"
-     ],
-     [
-      "li",
-      "Unity 2022 · Poiyomi Toon Shader required (free — link in files)"
-     ],
-     [
-      "p",
-      "— License —"
-     ],
-     [
-      "p",
-      "Personal: use on your own public or private VRChat avatars."
-     ],
-     [
-      "p",
-      "Commercial: use on avatars sold or commissioned — commercial license required."
-     ],
-     [
-      "p",
-      "RENDER SCENE BY : Andy M Visuals\u0003https://payhip.com/davysh\u0004https://payhip.com/davysh\u0005"
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -9655,44 +9648,34 @@
   "variants": [],
   "images": [
    [
-    "o_1k59is5705t5j281pfp1f773i41f.png",
+    "o_1kan2qug1a951l0d1fl2fht35o1f.jpg",
     160,
-    115
+    90
    ],
    [
-    "o_1k59is61vcrstq11qo3100b2ac1l.png",
+    "o_1kan2soqjsbgk421v1j1nb9nja1l.jpg",
     160,
-    148
+    90
    ],
    [
-    "o_1k59is6qe1fbh58v1oki5d21d9r1r.png",
+    "o_1kan2tc361v6fkot1ps0l89ce31r.jpg",
     160,
-    108
+    90
    ],
    [
-    "o_1k59is7ic1ou71a5b1d510t4qf021.png",
+    "o_1kan2vg5t1v4fiqn135svnp6d321.jpg",
     160,
-    114
+    90
    ],
    [
-    "o_1k59is89bv0ai2usd81uli1hjt27.png",
+    "o_1kan2vgbmeih1h66o7uab4eta26.jpg",
     160,
-    127
+    90
    ],
    [
-    "o_1k59is91r1u710qjl9674i1kje2d.png",
+    "o_1kan2vgj4o801snp10vf1svs10en28.jpg",
     160,
-    160
-   ],
-   [
-    "o_1k5b6o3r112g54vrbbf25t16ct1a.png",
-    160,
-    115
-   ],
-   [
-    "o_1k5b6o6fv1n4ng7ja1eo0r1de01g.png",
-    160,
-    51
+    90
    ]
   ],
   "sections": [
@@ -9701,49 +9684,66 @@
     [
      [
       "p",
-      "A dark, ornate timepiece fusing gothic silverwork with alien technology. Featuring a glowing emerald core, intricate metalwork, and aggressive detailing."
+      "A heavy silver watch covered in crosses and fleur-de-lis, with cables running over the strap and a green core that glows."
+     ],
+     [
+      "p",
+      "This is version 2. Same watch, with a new mesh, new UVs and 4K textures. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "Features",
+    "What you get",
     [
      [
       "li",
-      "Modeled from scratch"
+      "FBX with 6 moving parts on their own bones: bezel, core, dial, wedges, crown and energy ring"
      ],
      [
       "li",
-      "4K PBR Textures — Color, Normal, ORM (Occlusion/Roughness/Metallic)"
+      "22 textures: metal at 4096 px, strap at 2048, core at 1024"
      ],
      [
       "li",
-      "3 Material Variants — 1 Poiyomi + 2 lilToon"
+      "Neutral glow maps, so the core can be any color"
      ],
      [
       "li",
-      "Ready to Use — Pre-configured Unity Package"
+      "The first version is still in your download: unitypackage with prefab, Poiyomi and lilToon materials"
      ]
     ]
    ],
    [
-    "Includes",
+    "Before you buy",
     [
      [
       "li",
-      "FBX Model"
+      "Version 2 is FBX and textures. You make the five materials in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "Textures (Color, NormalGL, ORM)"
+      "The parts are ready to animate, but no animations are included."
      ],
      [
       "li",
-      "Prefab + Unity Scene"
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "3 Materials Ready to Go"
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Use it on your own avatars, on commissions and on avatars you sell."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
