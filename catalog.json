@@ -8027,49 +8027,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59jgk1412sb1n7719p51931q321f.png",
+    "o_1kaq61i6arfg10k71mhd1ng61reu1a.jpg",
     160,
-    117
+    90
    ],
    [
-    "o_1k59jgksv12bh1uvbahl1k5d1o5v1k.png",
+    "o_1kaq61ljr1lk7jcqaesc415h51g.jpg",
     160,
-    199
+    90
    ],
    [
-    "o_1k59jgm3dji41rof10iol1ahi41r.png",
+    "o_1kaq61o231c59hfd1c9l123vk741m.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59jgmub6qd1t3c1a0q4m01nur20.png",
+    "o_1kaq61qgb162oghm1ru4tn75g41s.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59jgs66nfk43e1spi1s701rsq27.png",
+    "o_1kaq61suj1g5g66lve21ko7mpf22.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59jgt5g10rsu8p1pujqlveao2d.png",
+    "o_1kaq61vcr1mmr1g6iqocmfi17ck28.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59jgu1u1d2s7cf1bi1v1b58v2j.png",
+    "o_1kaq621r3qiverum7p1k61u772e.jpg",
     160,
-    160
-   ],
-   [
-    "o_1k59jgut91fqj1pl61a2r1ebgcsm2o.png",
-    160,
-    160
-   ],
-   [
-    "o_1k59jgvtf1k3hut1air1mkro162v.png",
-    160,
-    160
+    90
    ]
   ],
   "sections": [
@@ -8078,91 +8068,78 @@
     [
      [
       "p",
-      "A segmented metal spine that moves — six finishes, full PhysBone chain, dark luxury silhouette."
+      "A metal spine tail for VRChat, one meter long, with a hooked stinger and six finishes."
      ],
      [
       "p",
-      "Not a fluff tail. Cauda Noir is a hard-surface spinal extension — armored vertebrae, aggressive side barbs, and a predatory stinger curve — built as a full wearable silhouette (~1 m length) for gothic, chrome-noir, and high-fashion avatars."
-     ],
+      "This is version 2. I modeled the whole tail again from scratch: 37 separate vertebrae with armor plates, joints, fangs and side barbs. If you bought it before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
      [
-      "p",
-      "Previewed and packaged from the Unity project: skinned mesh, armature chain, PhysBones, and a full material set ready to swap."
-     ],
-     [
-      "p",
-      "What’s included"
+      "li",
+      "FBX with the tail, weighted to a chain of 13 bones"
      ],
      [
       "li",
-      "Prefab + FBX (CAUDA_NOIR NEW)"
+      "Six finishes at 4096 px: gold, dark gold, chrome, blue, green, and red and blue"
      ],
      [
       "li",
-      "Skinned mesh with 12-bone spine chain (Tail_Root → Tail_Main_01...10)"
+      "Normal, metallic and ORM at 4096 px, and a glow map for the red and blue finish"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "VRCPhysBone (Advanced) on the chain — soft spring motion, angle limits, collisions enabled"
+      "The Unity package with the prefab and the PhysBone from version 1 is not included. The README has PhysBone values to start with."
      ],
      [
       "li",
-      "6 materials"
+      "You parent the tail to the hips of your avatar."
      ],
      [
       "li",
-      "Chrome Tail — Poiyomi Toon"
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "Blue / Dark Gold / Gold / Green / Red-Blue — lilToon Multi"
+      "It is made for VRChat on PC, not for Quest."
      ],
      [
       "li",
-      "Full PBR-style texture set (base variants, AO, normal, displacement, ORM + support maps)"
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Personal, public and commercial avatar use."
      ],
      [
       "li",
-      "Scene preview setup"
-     ],
-     [
-      "p",
-      "Designed for"
+      "You can use it on your own avatars and on commissioned avatars you deliver."
      ],
      [
       "li",
-      "Gothic & alternative avatars"
+      "Do not resell or share the files."
      ],
      [
       "li",
-      "Cyberpunk / chrome-noir fits"
-     ],
-     [
-      "li",
-      "Photo, club, and full-body silhouette looks"
-     ],
-     [
-      "li",
-      "Creators who want a status piece, not a joke prop"
-     ],
-     [
-      "p",
-      "Requirements"
-     ],
-     [
-      "li",
-      "VRChat PC (high-detail mesh — not Quest-optimized)"
-     ],
-     [
-      "li",
-      "Unity + VRChat SDK3"
-     ],
-     [
-      "li",
-      "Poiyomi (Chrome mat) and/or lilToon (color mats)"
-     ],
-     [
-      "li",
-      "Manual install: parent / merge armature to your avatar’s hips/spine (PhysBone already on the chain)"
+      "Do not claim authorship of the mesh or the textures."
      ]
     ]
    ]
