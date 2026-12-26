@@ -8008,39 +8008,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59ju1pj6h320g1gml1i53lso1f.png",
+    "o_1kao9f1al1lu0k9kbmm9857oo1a.jpg",
     160,
     90
    ],
    [
-    "o_1k59ju2l51va3tfp1a211dng1n7b1k.png",
+    "o_1kao9f3ou1mt1cgd1og11g7j1s8m1g.jpg",
     160,
     90
    ],
    [
-    "o_1k59ju36q70q1c0r8kv8p01fpo1m.png",
+    "o_1kao9f677ba884bfcidrid931m.jpg",
     160,
     90
    ],
    [
-    "o_1k59ju3ofog01j6f82hr9h15c21o.png",
+    "o_1kao9f8lgm4lp5g9gv147t1ktj1s.jpg",
     160,
     90
    ],
    [
-    "o_1k59ju4a7ufr1o9t1ktq1orl1u461q.png",
+    "o_1kao9fb3pqk3139o29q1fmp1f1p22.jpg",
     160,
     90
    ],
    [
-    "o_1k59ju4rn10avj8cc9j1np21sbm1s.png",
+    "o_1kao9fdi18kh1rgj3q0flsaf628.jpg",
     160,
     90
    ],
    [
-    "o_1k59ju5d91vejkbv8em1rgm1dr21u.png",
+    "o_1kao9fg0a1sbfh3kb9n53m18hl2e.jpg",
     160,
-    160
+    90
    ]
   ],
   "sections": [
@@ -8049,19 +8049,66 @@
     [
      [
       "p",
-      "Step into the void with NULL RUNNER — futuristic VRChat sneakers featuring a bold sculpted silhouette, metallic"
+      "High-top sock sneakers for VRChat, with polished metal rails and a sole that is open under the arch."
      ],
      [
       "p",
-      "details and vivid violet accents. Designed for cyber, streetwear and sci-fi avatars."
+      "This is version 2. Same shoes, with a new mesh, new UVs and 4K textures. If you bought them before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "FBX with the left and the right shoe, weighted to foot and toe bones"
      ],
      [
-      "p",
-      "Includes: FBX mesh, textures, Poiyomi materials, prefab and Unity demo scene."
+      "li",
+      "Four 4096 px textures: color, normal, metallic and ORM"
      ],
      [
-      "p",
-      "Digital 3D asset for VRChat avatars. Avatar not included. Basic Unity and avatar setup knowledge is recommended."
+      "li",
+      "The metal has its own material slot, so you can change it apart from the rest"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
+     ],
+     [
+      "li",
+      "The Unity package, prefab and demo scene from version 1 are not included."
+     ],
+     [
+      "li",
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "For use on your VRChat avatars."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -8805,39 +8852,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59j2dqmtap191n13m31uh5131n1a.png",
+    "o_1kao9jafi1ejt96viq61u3818v11a.jpg",
     160,
     90
    ],
    [
-    "o_1k59j2f0l1u3t1c3sghqschd5g1f.png",
+    "o_1kao9jdt61uvh1u985ja1ljf1mne1g.jpg",
     160,
     90
    ],
    [
-    "o_1k59j2g4k179618d51qbunpa6bd1m.png",
+    "o_1kao9jhapalr96l1jhc1li81lnh1m.jpg",
     160,
     90
    ],
    [
-    "o_1k59j2h0015tt5n8lali4b15991r.png",
+    "o_1kao9jkoc19pp1uo51577qlm84m1s.jpg",
     160,
     90
    ],
    [
-    "o_1k59j2hilb53r16km51i2h2vp1t.png",
+    "o_1kao9jn6m11vm7554cd9n175322.jpg",
     160,
     90
    ],
    [
-    "o_1k59j2i5f17tep8n1vrt1r15rgl1v.png",
+    "o_1kao9jpkv10qr11r5ahkkn1i4h28.jpg",
     160,
     90
    ],
    [
-    "o_1k59j3jhaf6j1o8b1sjede6he22l.png",
+    "o_1kao9js3855k1r281o5k1q963dk2e.jpg",
     160,
-    160
+    90
    ]
   ],
   "sections": [
@@ -8846,165 +8893,66 @@
     [
      [
       "p",
-      "Tyrant's Thorn Diadem is a high-detail VRChat crown asset — a gilded circlet of living thorns and bone-like branches, built for dark fantasy, gothic, and tyrant-coded avatars."
+      "A gold crown for VRChat, made of thorn branches that grow out of an engraved band."
      ],
      [
       "p",
-      "This is not a soft fairy tiara. The silhouette is aggressive and regal: a closed gold band engraved with scale and leaf relief, rising into a thicket of sharp thorn tines, pierced latticework, and a central gem set like a third eye of the throne. Wear it and the room already knows who owns the lobby."
+      "This is version 2. Same crown, with a new mesh, new UVs and 4K textures. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "What's included",
+    "What you get",
     [
      [
       "li",
-      "Prefab + FBX — Diadem (ready scene setup)"
+      "FBX with the crown at 59,392 triangles and a lighter copy at 14,976"
      ],
      [
       "li",
-      "Skinned/static mesh: Tyrant's Thorn Diadem"
+      "A Head_Wide blendshape that opens the band about 10%"
      ],
      [
       "li",
-      "~20.5k triangles · ~20.2k vertices · single submesh (PC-friendly accessory)"
-     ],
-     [
-      "li",
-      "Full texture set (2K):"
-     ],
-     [
-      "li",
-      "BASE albedo (2048×2048)"
-     ],
-     [
-      "li",
-      "Normal map"
-     ],
-     [
-      "li",
-      "AO / Metal / Rough / Spec / ORM maps"
-     ],
-     [
-      "li",
-      "Poiyomi Toon material with metal matcap enabled for hard-surface gold sheen"
-     ],
-     [
-      "li",
-      "Clean UVs, normals, and tangents"
-     ],
-     [
-      "li",
-      "Unity package ready for import"
+      "One material with four 4096 px textures: color, normal, metallic and ORM"
      ]
     ]
    ],
    [
-    "Technical specs (from Unity review)",
+    "Before you buy",
     [
      [
-      "p",
-      "Platform: PC VRChat"
+      "li",
+      "Version 2 is FBX and textures. You make one material in Unity, and the README lists what goes in each slot."
      ],
      [
-      "p",
-      "Mesh: Static MeshFilter (no armature / no PhysBones required)"
+      "li",
+      "The Unity package, prefab and matcap from version 1 are not included."
      ],
      [
-      "p",
-      "Tris: ~20,518"
+      "li",
+      "Put it on the head bone, then move and scale it to your avatar."
      ],
      [
-      "p",
-      "Verts: ~20,155"
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
-      "p",
-      "Materials: 1 × Diadem (.poiyomi/Poiyomi Toon)"
-     ],
-     [
-      "p",
-      "Main textures: BASE 2K + Normal 2K + PBR maps"
-     ],
-     [
-      "p",
-      "Matcap: Enabled (metal reflective look)"
-     ],
-     [
-      "p",
-      "Setup: Parent / constraint to head bone"
-     ],
-     [
-      "p",
-      "Scale: Humanoid-head crown scale (~0.96 m world bounds width in packaged scene)"
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "Setup (quick)",
-    [
-     [
-      "p",
-      "1. Import the Tyrant's Thorn Diadem .unitypackage into Unity 2022.3 (VRChat SDK3)."
-     ],
-     [
-      "p",
-      "2. Open the included scene or drop the Diadem prefab into your avatar hierarchy."
-     ],
-     [
-      "p",
-      "3. Parent the diadem under the Head bone (or use VRCFury / Constraint for non-destructive attach)."
-     ],
-     [
-      "p",
-      "4. Adjust local position/rotation until the band sits on the brow — scale slightly per head shape."
-     ],
-     [
-      "p",
-      "5. Upload as usual. Material is already Poiyomi Toon; lock/optimize before upload if you use Thry optimizer."
-     ]
-    ]
-   ],
-   [
-    "Style notes",
+    "License",
     [
      [
       "li",
-      "Aesthetic: dark luxury · gold thorn · fantasy tyrant · gothic royalty"
+      "Personal use on your avatars."
      ],
      [
       "li",
-      "Pairs with: gold jewelry, black/crimson outfits, dragon / fae / royal avatars"
-     ],
-     [
-      "li",
-      "Looks best under strong key light (matcap reads as polished gold)"
-     ]
-    ]
-   ],
-   [
-    "Compatibility",
-    [
-     [
-      "li",
-      "VRChat SDK3 (PC)"
-     ],
-     [
-      "li",
-      "Poiyomi Toon (project must include Poiyomi)"
-     ]
-    ]
-   ],
-   [
-    "The throne remembers.",
-    [
-     [
-      "p",
-      "Heavy is the head. Dress it in thorns."
-     ],
-     [
-      "p",
-      "House davysh"
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -10002,44 +9950,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k3ao4j5mdbhcitkk31ekaeve1c.png",
+    "o_1kao9nnuv1klm5np17kfm1v12771a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3ao4j5m1gbl1a921aqf1io916351d.png",
+    "o_1kao9nqd7st1n36i3vb8g1k241g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3ao4j5m1vtdib5813192r1g0k1e.png",
+    "o_1kao9nsrh1m2kl9g1bfg4co1sdc1m.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3ao4j5mk1k19thkdp1g421ibr1f.png",
+    "o_1kao9nvabcn11spe1p2v1fem1v461s.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3ao4j5m1l72jrq1nf1edp11m11g.png",
+    "o_1kao9o2nuhoo68t1f3p13rtomc22.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3ao4j5mi4qrm0patm4jfn61h.png",
+    "o_1kao9o56811o1fhoni318v1du28.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3ao4j5m1m494au1rr31a0v7pk1i.png",
+    "o_1kao9o7ki1hvrsporrh4fvhmo2e.jpg",
     160,
-    160
-   ],
-   [
-    "o_1k3ao4j5miav1v5h1dj01un83dk1j.png",
-    160,
-    160
+    90
    ]
   ],
   "sections": [
@@ -10048,128 +9991,66 @@
     [
      [
       "p",
-      "Forged in Valyrian steel. Bound with runes of shadow-flame."
+      "A curved dagger for VRChat, with glowing runes on patterned steel, a brass hilt and red stones."
      ],
      [
       "p",
-      "A cursed dagger for your VRChat avatar's right hand."
-     ],
-     [
-      "p",
-      "Damascus-fold steel etched with runes that bleed violet fire. A brass hilt heavy with ember-rubies, wrapped in worn leather and coiled bronze. Not a weapon of duelists — a relic. The kind of blade that names itself."
-     ],
-     [
-      "p",
-      "Built for VRChat — drop the prefab on your avatar, auto-links to the Right Hand bone via VRCFury. Auto-scales to fit."
+      "This is version 2. Same dagger, with a new mesh, new UVs and 4K textures. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "What's inside",
+    "What you get",
     [
      [
       "li",
-      "Prefab with VRCFury (ArmatureLink + Toggle already set)"
+      "FBX with the dagger at 29,952 triangles and a lighter copy at 6,694"
      ],
      [
       "li",
-      "Poiyomi Toon material (albedo + normal + purple rune glow)"
+      "Two materials: 4096 px textures for the dagger and 1024 px for the stones"
      ],
      [
       "li",
-      "FBX model"
-     ],
-     [
-      "li",
-      "Textures (albedo, normal)"
-     ],
-     [
-      "li",
-      "Demo scene with cinematic skybox"
+      "A separate mask for the runes, so you choose the glow color in Poiyomi or lilToon"
      ]
     ]
    ],
    [
-    "Features",
+    "Before you buy",
     [
      [
       "li",
-      "Plug-and-play VRCFury setup — no rigging needed"
+      "Version 2 is FBX and textures. You make the two materials in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "Toggle \"Vaeltharys\" in your menu (saved, default ON)"
+      "The prefab, the menu toggle and the automatic hand setup from version 1 are not included."
      ],
      [
       "li",
-      "Auto-scales to any avatar"
+      "Put it on your hand bone and scale it down. It is 1.43 m long in the file."
      ],
      [
       "li",
-      "Right Hand bone link — works on 99% of humanoid avatars"
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "Emissive rune glow uses base color as mask (no extra map)"
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "Requirements",
+    "License",
     [
      [
       "li",
-      "Unity 2022.3.22f1 (VRChat SDK 3.x recommended)"
+      "Personal, public and commercial avatar use is OK."
      ],
      [
       "li",
-      "VRCFury (free, https://vrcfury.com)"
-     ],
-     [
-      "li",
-      "Poiyomi Toon shader (free)"
-     ],
-     [
-      "li",
-      "VRChat Avatar SDK"
-     ]
-    ]
-   ],
-   [
-    "Install",
-    [
-     [
-      "li",
-      "Import VRCFury + Poiyomi first."
-     ],
-     [
-      "li",
-      "2. Import the .unitypackage."
-     ],
-     [
-      "li",
-      "3. Drag \"Assets/Vaeltharys/Prefabs/Vaeltharys.prefab\" onto your avatar root."
-     ],
-     [
-      "li",
-      "4. Upload. Done."
-     ]
-    ]
-   ],
-   [
-    "Terms",
-    [
-     [
-      "li",
-      "Personal + public avatar use OK."
-     ],
-     [
-      "li",
-      "Do not redistribute, resell, or share the raw files."
-     ],
-     [
-      "li",
-      "No refunds on digital goods."
+      "Do not resell or share the raw files."
      ]
     ]
    ]
