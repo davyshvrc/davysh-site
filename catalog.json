@@ -1580,39 +1580,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k5a0bh2cl6hg0512hplgi11b81a.png",
+    "o_1kaq9h5rg1p4i1rp6cej8dn149e1a.jpg",
     160,
-    70
+    90
    ],
    [
-    "o_1k5a0bnjnk8f1a3qbe388da7m1g.png",
+    "o_1kaq9h9931vmf12huvoo10uqnff1g.jpg",
     160,
-    92
+    90
    ],
    [
-    "o_1k5a0bohg13gl14teg8mlol2f71m.png",
+    "o_1kaq9hbnckffua103a6kefgb1m.jpg",
     160,
-    104
+    90
    ],
    [
-    "o_1k5a0bpe116bs1gif7mq1ha1jhj1s.png",
+    "o_1kaq9he5lekl1egq11m11mmmlas1s.jpg",
     160,
-    92
+    90
    ],
    [
-    "o_1k5a0bqda16se1gs1v6v1lnta8u22.png",
+    "o_1kaq9hgju19i21pu215r0ahsesm22.jpg",
     160,
-    84
+    90
    ],
    [
-    "o_1k5a0breiido5o21ha9oo2ld628.png",
+    "o_1kaq9hj271f6j7cd1q851cqu1g1r28.jpg",
     160,
-    86
+    90
    ],
    [
-    "o_1k5a0bsfr69sm7516ku1al614nq2e.png",
+    "o_1kaq9hlgh1b0u1nph1lt3g38rfh2e.jpg",
     160,
-    93
+    90
    ]
   ],
   "sections": [
@@ -1621,27 +1621,74 @@
     [
      [
       "p",
-      "Light up your VRChat world for free."
+      "Six neon signs for your VRChat world: bar, dance floor, VIP lounge, bass drop, headphones and good vibes. Free, or leave a tip."
      ],
      [
       "p",
-      "The Nightlife Neon Pack is a free collection of high-quality neon signs, icons, and club logos for VRChat world creators. Designed from scratch — no stock assets, no re-packs."
+      "This is version 2. The same six signs, with new meshes, new UVs and 4K textures. If you got the pack before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "Four zips. The first three have two signs each, and the fourth has the ORM maps for other engines."
      ],
      [
-      "p",
-      "Includes: Neon bar signs, dance floor icons, lounge logos · High-res textures with pre-baked emission · Performance-optimized for public VRChat worlds · Pre-configured Unity Package (drag, drop, done)"
+      "li",
+      "Six signs, one FBX each, with three levels of detail"
      ],
      [
-      "p",
-      "Download for free or leave a tip — every bit of support helps fund future packs."
+      "li",
+      "4096 px textures for each sign: color, emission, normal, metallic and ORM"
      ],
      [
-      "p",
-      "Join the Discord for early access to new drops and exclusive community assets."
+      "li",
+      "A second color texture for each sign when it is switched off"
      ],
      [
-      "p",
-      "License: Free for public, private, and commercial VRChat worlds."
+      "li",
+      "A second UV channel, ready for lightmaps"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make the materials in Unity, and the README lists what goes in each slot."
+     ],
+     [
+      "li",
+      "The scene and the ready-made materials from version 1 are not included."
+     ],
+     [
+      "li",
+      "The halo around the light in the photos needs Bloom in your world."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3 and the VRChat Worlds SDK (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Free for public, private and commercial VRChat worlds."
+     ],
+     [
+      "li",
+      "Do not resell or share the pack as it is."
      ]
     ]
    ]
