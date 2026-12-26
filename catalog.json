@@ -5516,12 +5516,12 @@
     "Hair",
     [
      [
-      "p",
-      "- 7 styles by Delorblause: Middle Part, Middle Part B, Messy, Shaggy, Reign, Helios, Sombr"
+      "li",
+      "7 styles by Delorblause: Middle Part, Middle Part B, Messy, Shaggy, Reign, Helios, Sombr"
      ],
      [
-      "p",
-      "- 9 hair colors, or any hue and brightness on the color wheel"
+      "li",
+      "9 hair colors, or any hue and brightness on the color wheel"
      ]
     ]
    ],
@@ -5529,12 +5529,12 @@
     "Eyes",
     [
      [
-      "p",
-      "- 9 eye colors, or any hue on the wheel"
+      "li",
+      "9 eye colors, or any hue on the wheel"
      ],
      [
-      "p",
-      "- Glow slider from soft to blazing"
+      "li",
+      "Glow slider from soft to blazing"
      ]
     ]
    ],
@@ -5542,20 +5542,20 @@
     "Outfits and details",
     [
      [
-      "p",
-      "- 4 tops, 3 pants, 2 shoes; every piece mixes freely"
+      "li",
+      "4 tops, 3 pants, 2 shoes; every piece mixes freely"
      ],
      [
-      "p",
-      "- Headwear: cap, beanie, horns"
+      "li",
+      "Headwear: cap, beanie, horns"
      ],
      [
-      "p",
-      "- Fishnets, tail, tattoo"
+      "li",
+      "Fishnets, tail, tattoo"
      ],
      [
-      "p",
-      "- Jewelry and chains: harness, arm chains, watch, omen ring and more; each one its own toggle"
+      "li",
+      "Jewelry and chains: harness, arm chains, watch, omen ring and more; each one its own toggle"
      ]
     ]
    ],
@@ -5563,12 +5563,12 @@
     "Systems",
     [
      [
-      "p",
-      "- Face tracking (Unified Expressions shape keys)"
+      "li",
+      "Face tracking (Unified Expressions shape keys)"
      ],
      [
-      "p",
-      "- GoGo Loco, limb scaling and lighting sliders included"
+      "li",
+      "GoGo Loco, limb scaling and lighting sliders included"
      ]
     ]
    ],
@@ -5576,24 +5576,24 @@
     "Requirements",
     [
      [
-      "p",
-      "- PC VRChat only, not Quest compatible"
+      "li",
+      "PC VRChat only, not Quest compatible"
      ],
      [
-      "p",
-      "- Unity 2022.3.22f1 through the VRChat Creator Companion"
+      "li",
+      "Unity 2022.3.22f1 through the VRChat Creator Companion"
      ],
      [
-      "p",
-      "- VRChat Avatars SDK 3"
+      "li",
+      "VRChat Avatars SDK 3"
      ],
      [
-      "p",
-      "- Poiyomi Toon 9.3"
+      "li",
+      "Poiyomi Toon 9.3"
      ],
      [
-      "p",
-      "- VRCFury"
+      "li",
+      "VRCFury"
      ]
     ]
    ],
@@ -5610,36 +5610,36 @@
     "Credits",
     [
      [
-      "p",
-      "- Head: Akii"
+      "li",
+      "Head: Akii"
      ],
      [
-      "p",
-      "- Body base: Dolly Molly"
+      "li",
+      "Body base: Dolly Molly"
      ],
      [
-      "p",
-      "- Head edit: xtimidosv (do not reuse)"
+      "li",
+      "Head edit: xtimidosv (do not reuse)"
      ],
      [
-      "p",
-      "- Hair: Reign, Helios, Sombr, Middle Part, Middle Part B, Messy and Shaggy by Delorblause (Delor#8842) - https://payhip.com/Delor"
+      "li",
+      "Hair: Reign, Helios, Sombr, Middle Part, Middle Part B, Messy and Shaggy by Delorblause (Delor#8842) - https://payhip.com/Delor"
      ],
      [
-      "p",
-      "- Fishnets: Fishnet Set, Eboy Collection 005, by PillowArt"
+      "li",
+      "Fishnets: Fishnet Set, Eboy Collection 005, by PillowArt"
      ],
      [
-      "p",
-      "- Tail: Devil Tail v2, by BreadExpert"
+      "li",
+      "Tail: Devil Tail v2, by BreadExpert"
      ],
      [
-      "p",
-      "- Hand prop: Akii"
+      "li",
+      "Hand prop: Akii"
      ],
      [
-      "p",
-      "- GoGo Loco by franada, Avatar Limb Scaling by Nanochip, Lighting Sliders by UpInPixels"
+      "li",
+      "GoGo Loco by franada, Avatar Limb Scaling by Nanochip, Lighting Sliders by UpInPixels"
      ]
     ]
    ],
