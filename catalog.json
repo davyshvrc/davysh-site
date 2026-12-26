@@ -3126,39 +3126,39 @@
   ],
   "images": [
    [
-    "o_1k59scqud169k38j146ueeacnt1p.jpg",
+    "o_1kaocu2v14ptjeis061jou1bom1a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59scspc1msb7mfta81vlj1nn11v.jpg",
+    "o_1kaocu6cj1l69oabcdsp8ftgl1g.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k59sd03j1n0g1d411bn5f4q1mes25.jpg",
+    "o_1kaocu8qub6pj9n1cc21bn4gn31m.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k59sd3i26pd26n9ct19qmkf72b.jpg",
+    "o_1kaocub9812mpltc1l0ngeo1soi1s.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k5b7b886qr947e1est1os6ugm1a.png",
+    "o_1kaocudnj1iur1qa3dgc1oj8mn522.jpg",
     160,
-    113
+    90
    ],
    [
-    "o_1k5b7bahg1no213uv1rdhe741l8h1g.png",
+    "o_1kaocug5sb6akp1cf61a7b1ini28.jpg",
     160,
-    149
+    90
    ],
    [
-    "o_1k5b7bcm61c3v1q1ste417gf15pl1m.png",
+    "o_1kaocuik68hads31e8c1370q8k2e.jpg",
     160,
-    119
+    90
    ]
   ],
   "sections": [
@@ -3167,23 +3167,82 @@
     [
      [
       "p",
-      "Introducing the CHROME NOIR Eyewear Pack, featuring three unique frames designed for the dark and stylish avatar. Perfect for VRChat, these frames are compatible with lilToon and Poiyomi shaders."
-     ],
-     [
-      "li",
-      "WRAITHFORM: A sleek, shadowy design that enhances your avatar's mysterious allure."
-     ],
-     [
-      "li",
-      "RAZORBLADE: Edgy and sharp, this frame showcases a bold aesthetic that stands out."
-     ],
-     [
-      "li",
-      "VOIDLENS: Minimalistic yet captivating, perfect for those who appreciate subtle elegance."
+      "Three chrome frames for VRChat with tinted lenses. Take the one that fits your avatar, or all three."
      ],
      [
       "p",
-      "Transform your VRChat experience with these eyewear options!"
+      "This is version 2. Same three designs, with new meshes, new UVs and 4K textures. If you bought them before, the update is free."
+     ],
+     [
+      "p",
+      "Wraithform: Thin chrome thorns grown all around the lenses."
+     ],
+     [
+      "p",
+      "Razorblade: Sport frame with drips and barbs under the lenses. The temples fold."
+     ],
+     [
+      "p",
+      "Voidlens: Round riveted goggles with two bands that go over the head."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "One FBX per frame, with one material for the chrome and one for the lens"
+     ],
+     [
+      "li",
+      "Four 4096 px textures per frame: color, normal, metallic and ORM"
+     ],
+     [
+      "li",
+      "A neutral lens texture, so the tint comes from the material color. The README has the red and the purple of the photos"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make two materials per frame in Unity, and the README lists what goes in each slot."
+     ],
+     [
+      "li",
+      "The Unity packages from version 1 are not included."
+     ],
+     [
+      "li",
+      "Chrome reflects what is around it, so it looks best in worlds with reflection probes, or with a matcap."
+     ],
+     [
+      "li",
+      "Put them on the head bone and scale them to your avatar."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Use them on your own avatars, public or private. Recolors are fine."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -3358,149 +3417,127 @@
   ],
   "images": [
    [
-    "o_1k59r2523t0vai31pvt1u0t16qr1p.png",
+    "o_1kaod29ot1kpkpq5otr10uppg91a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59r25ujuro8vddf31j3i1n4g1u.png",
+    "o_1kaod2d6g67p1fq152jsk71otk1g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59r26jdg1k18ek1mvm4cuoee20.png",
+    "o_1kaod2fkq1ngn2asvh2s0v19601m.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59r277lunkr1kqgo1kuh1hdr22.png",
+    "o_1kaod2i35q4nfkijn514pr1v9a1s.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59r286uraj8451viugmh1rrs28.png",
+    "o_1kaod2khf1pmd5gf1tq637nb1d22.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59r28r31cv71flh3p01k141u5m2a.png",
+    "o_1kaod2mvp12gg3mm1sont2t171228.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b7d4apn9blr4f5112uffb1a.png",
+    "o_1kaod2qedc6abvr1r7h10hso362e.jpg",
     160,
-    61
-   ],
-   [
-    "o_1k5b7d637p2ipjp17ts1o881s2r1g.png",
-    160,
-    97
-   ],
-   [
-    "o_1k5b7d8a616o41dd6lql10r91dk31m.png",
-    160,
-    57
-   ],
-   [
-    "o_1k5b7d9up4hc1p7616u81qsu10631s.png",
-    160,
-    97
-   ],
-   [
-    "o_1k5b7dck4n7h1k622ql86vga22.png",
-    160,
-    97
-   ],
-   [
-    "o_1k5b7deps1a1p10s9s08t2s4ut28.png",
-    160,
-    54
+    90
    ]
   ],
   "sections": [
    [
-    "Three frames. One standard. Yours.",
+    "",
     [
      [
       "p",
-      "The Monaco Set is a curated collection of three original luxury eyewear styles for VRChat avatars — each one a different silhouette, one unified language of refinement. Named for the city where fashion and speed are inseparable, the Monaco Set is designed for players who treat their avatar like a wardrobe, not a skin."
+      "Three pairs of glasses for VRChat, with frames in gold or silver and three kinds of lens. Take one, or the full set."
+     ],
+     [
+      "p",
+      "This is version 2: new meshes, new UVs and 4K frame textures, based on the original three. If you bought them before, the update is free."
+     ],
+     [
+      "p",
+      "Monte Carlo: Thin metal rims with a ribbed bridge."
+     ],
+     [
+      "p",
+      "Cannes: Thick black frame with a leaf bud on each temple."
+     ],
+     [
+      "p",
+      "St. Tropez: Rimless lenses and red temples."
      ]
     ]
    ],
    [
-    "The three frames",
+    "What you get",
     [
      [
       "li",
-      "Round Monaco — Circular thin-wire frame. Academic, editorial, effortless."
+      "One FBX per pair, with one bone per temple, so they can fold"
      ],
      [
       "li",
-      "Slim Monaco — Narrow rectangular lens. Boardroom meets runway."
+      "Gold and silver frame textures at 4096 px"
      ],
      [
       "li",
-      "Oversized Monaco — Wide face-framing lens. Statement, fashion-forward, unmistakable."
+      "Three lenses per pair at 1024 px: clear, tinted and mirrored"
      ]
     ]
    ],
    [
-    "What's included",
+    "Before you buy",
     [
      [
       "li",
-      "3 FBX models (one per frame style)"
+      "Version 2 is FBX and textures. You make two materials per pair in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "Unity Package with pre-configured Poiyomi materials per frame"
+      "The Unity packages from version 1 are not included."
      ],
      [
       "li",
-      "Multiple lens tint and frame finish variants (clear, tinted, mirrored, gold, silver)"
+      "Two details changed from version 1: the ends of the Cannes temples and the buckle on the St. Tropez."
      ],
      [
       "li",
-      "PhysBones-ready bone structure — grabbable and interactive"
+      "Put them on the head bone and scale them to your avatar."
      ],
      [
       "li",
-      "Performance-optimized — Quest compatible on all three frames"
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "Compatibility",
+    "License",
     [
      [
       "li",
-      "VRChat SDK3 (Avatar 3.0) · PC + Quest"
+      "Personal: use them on your own avatars, public or private."
      ],
      [
       "li",
-      "Unity 2022 · Poiyomi Toon Shader"
+      "Commercial: use them on avatars you sell or make on commission."
      ],
      [
-      "p",
-      "License"
-     ],
-     [
-      "p",
-      "Personal: use across your own avatars."
-     ]
-    ]
-   ],
-   [
-    "Commercial: avatars you sell or commission.",
-    [
-     [
-      "p",
-      "RENDER SCENE BY : Andy M Visuals"
-     ],
-     [
-      "p",
-      "\u0003https://payhip.com/davysh\u0004https://payhip.com/davysh\u0005"
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -7586,56 +7623,52 @@
   "variants": [],
   "images": [
    [
-    "o_1k59l7rdf1154144d5f210e71s0d1f.png",
+    "o_1kaod0bti1akpvjllp81r2a1k7l1a.jpg",
     160,
     90
    ],
    [
-    "o_1k59l7s90iqdh5sdn8ipm10pn1k.png",
+    "o_1kaod0fb51vflvvmaib1vkjcfs1g.jpg",
     160,
     90
    ],
    [
-    "o_1k59l7t3v1oe11n2g3lr1e3f1b3a1q.png",
+    "o_1kaod0ionip91lo2471hh01kja1m.jpg",
     160,
     90
    ],
    [
-    "o_1k59l7tvdocnl3s9vu1daecl420.png",
+    "o_1kaod0l761dlt10fqehu1pnrc1k1s.jpg",
     160,
     90
    ],
    [
-    "o_1k59l7ugoehn14cbdm61afh66g22.png",
+    "o_1kaod0okp1ncg1i1919dl1f1218fa22.jpg",
     160,
     90
    ],
    [
-    "o_1k59l7v1s1j4cnvu1u7eogijko24.png",
+    "o_1kaod0r35nind3pdhk2e11tv28.jpg",
     160,
     90
    ],
    [
-    "o_1k59l7vt410sqboa389qgb1ff42a.png",
+    "o_1kaod0ugt1qum196j1ikv1mon1b6j2e.jpg",
     160,
-    160
+    90
    ]
   ],
   "sections": [
    [
-    "Venom, wrapped in velvet.",
+    "",
     [
      [
       "p",
-      "VIPERA NOIR is a sculpted black corset crowned by a coiling gold serpent. Glossy embossed panels, metallic piping, and vivid jeweled accents give it the same dark-luxury language as NAJA NOIR while making the silhouette strong enough to anchor a complete avatar look."
+      "A black corset for VRChat, embossed with flowers and edged in gold, with a gold snake wrapped around it."
      ],
      [
       "p",
-      "The package includes the unrigged FBX mesh, a configured Unity prefab, three unlocked Poiyomi Toon materials, complete 2K texture maps, and a compact Unity demo scene for inspection and presentation."
-     ],
-     [
-      "p",
-      "IMPORTANT: This is an unrigged clothing asset. Avatar-specific fitting, rigging, and weight painting are required. It is not a drag-and-drop wearable and does not include an avatar."
+      "This is version 2. Same corset, with a new mesh, new UVs, 4K textures and bones. If you bought it before, the update is free."
      ]
     ]
    ],
@@ -7644,73 +7677,44 @@
     [
      [
       "li",
-      "VIPERA NOIR corset and serpent meshes in FBX format."
+      "FBX with the corset and the snake as separate meshes, so you can turn the snake off"
      ],
      [
       "li",
-      "Unity Package with a configured prefab."
+      "Weighted to hips, spine, chest and breast bones"
      ],
      [
       "li",
-      "Compact Unity demo scene with camera, pedestal, and lighting."
+      "Four blendshapes for the size: bigger bust, smaller bust, slimmer waist and wider hips"
      ],
      [
       "li",
-      "Three unlocked Poiyomi Toon materials: Corset, Serpent Detail, and Serpent Gold."
-     ],
-     [
-      "li",
-      "2K Base Color, Normal, AO, Height, Roughness, Metallic, Specular, and ORM texture maps where applicable."
-     ],
-     [
-      "li",
-      "Supporting matcap, gradient, detail-normal, and reflection textures."
-     ],
-     [
-      "li",
-      "README, installation guide, and Davysh Studio commercial-use license."
+      "Two materials with four 4096 px textures each: color, normal, metallic and ORM"
      ]
     ]
    ],
    [
-    "Technical details",
+    "Before you buy",
     [
      [
       "li",
-      "16,492 vertices."
+      "It is not made for one specific avatar. You fit it to your own base in Blender, and the weights are a base to start from."
      ],
      [
       "li",
-      "18,370 triangles."
+      "Version 2 is FBX and textures. You make the two materials in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "Two meshes."
+      "The prefab, the ready-made materials and the demo scene from version 1 are not included."
      ],
      [
       "li",
-      "Four submeshes/material slots."
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "Three unique materials."
-     ],
-     [
-      "li",
-      "No armature, skinning, blendshapes, avatar toggles, or animations."
-     ]
-    ]
-   ],
-   [
-    "Requirements",
-    [
-     [
-      "p",
-      "Prepared in Unity 2022.3.22f1 using Poiyomi Toon 9.3.64. Install Poiyomi separately before importing the supplied Unity Package."
-     ],
-     [
-      "p",
-      "Knowledge of Blender and Unity is recommended. Avatar-specific fitting and rigging are required. The supplied materials target PC VRChat; no Quest-specific material setup is included."
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
@@ -7718,12 +7722,16 @@
     "License",
     [
      [
-      "p",
-      "Commercial use on completed avatars is included. You may modify and use VIPERA NOIR on personal, public, commissioned, or commercial finished avatars. Redistribution, resale, gifting, or sharing of the source asset, textures, FBX, Unity Package, or standalone derivatives is prohibited. Credit Davysh in commercial avatar listings."
+      "li",
+      "Commercial use on finished avatars is included: personal, public, commissioned or sold."
      ],
      [
-      "p",
-      "Vipera noir — by Davysh."
+      "li",
+      "Credit Davysh in commercial avatar listings."
+     ],
+     [
+      "li",
+      "Do not resell, gift or share the files."
      ]
     ]
    ]
