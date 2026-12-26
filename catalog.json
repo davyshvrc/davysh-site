@@ -6437,56 +6437,52 @@
   "variants": [],
   "images": [
    [
-    "o_1k59m28311abl1hepmgu1i8d1q4c1k.png",
+    "o_1kao6qll72m91efu1fis16vb13uf1a.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59m28u316p6gap1vc4gcnqek1p.png",
+    "o_1kao6qp3ge0c1c69iv1126elii1g.jpg",
     160,
-    109
+    90
    ],
    [
-    "o_1k59m29f6pp815gqf601tflqmr1r.png",
+    "o_1kao6qri2jpb19bl1fs81ej23i41m.jpg",
     160,
-    108
+    90
    ],
    [
-    "o_1k59m2a0p1fmciril04hluc8p1t.png",
+    "o_1kao6qu1c1rdq2n19cuik01dr1s.jpg",
     160,
-    109
+    90
    ],
    [
-    "o_1k59m2arvpvl1p8u1pcq17p21hfk27.png",
+    "o_1kao6r0fo1sn41e2a1e9b1ato2k222.jpg",
     160,
-    109
+    90
    ],
    [
-    "o_1k59m2bnip0g1kauq92qcev82d.png",
+    "o_1kao6r2u21f121g4o17n015u01o5a28.jpg",
     160,
-    109
+    90
    ],
    [
-    "o_1k59m2c8u22v11c84se13pv1tvh2f.png",
+    "o_1kao6r5e5j3lp4n189tqfs19um2e.jpg",
     160,
-    160
+    90
    ]
   ],
   "sections": [
    [
-    "Venom, sculpted in gold.",
+    "",
     [
      [
       "p",
-      "A pair of cobra-inspired platform heels made for avatars that command attention. NAJA NOIR combines textured black leather, coiling gold serpents, and vivid red eyes in a silhouette built for dark glamour and high-fashion VRChat looks."
+      "Black leather stilettos for VRChat, with a gold cobra coiled around each ankle and red stones for eyes."
      ],
      [
       "p",
-      "The package includes the paired FBX mesh, a ready-to-place Unity prefab, three preconfigured Poiyomi Toon materials, and complete 2K texture sets for creators who want a polished base for their own avatar fitting workflow."
-     ],
-     [
-      "p",
-      "IMPORTANT: This is an unrigged footwear asset. Avatar-specific fitting, rigging, and weight painting are required. It is not a drag-and-drop wearable and does not include an avatar."
+      "This is version 2. Same heels, with a new mesh, new UVs, 4K textures and bones. If you bought them before, the update is free."
      ]
     ]
    ],
@@ -6495,65 +6491,40 @@
     [
      [
       "li",
-      "NAJA NOIR paired heels mesh in FBX format."
+      "FBX with the left and the right heel, weighted to lower leg, foot and toe bones"
      ],
      [
       "li",
-      "Unity Package with a configured prefab."
+      "The same Key 1 blendshape as version 1. It moves the leather part about 1 cm, to help with the fit"
      ],
      [
       "li",
-      "Three Poiyomi Toon materials: Black Leather, Insole, and Gold Cobra."
-     ],
-     [
-      "li",
-      "2K Base Color, Normal, Metallic, Roughness, Ambient Occlusion, Height, and Scattering source maps."
-     ],
-     [
-      "li",
-      "Three Unity-ready packed MRAO maps."
-     ],
-     [
-      "li",
-      "README, installation guide, and Davysh Studio commercial-use license."
+      "Two materials with four 4096 px textures each: color, normal, metallic and ORM"
      ]
     ]
    ],
    [
-    "Technical details",
+    "Before you buy",
     [
      [
       "li",
-      "17,827 vertices."
+      "Version 2 is FBX and textures. You make the two materials in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "21,928 triangles."
+      "The prefab and the ready-made materials from version 1 are not included."
      ],
      [
       "li",
-      "Three submeshes and three material slots."
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
      ],
      [
       "li",
-      "One paired footwear mesh."
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "No armature, skinning, avatar toggles, or animations."
-     ]
-    ]
-   ],
-   [
-    "Requirements",
-    [
-     [
-      "p",
-      "Prepared in Unity 2022.3.22f1 using Poiyomi Toon 9.3.64. Install Poiyomi separately before importing the supplied Unity Package."
-     ],
-     [
-      "p",
-      "Knowledge of Blender and Unity is recommended. Avatar-specific fitting and rigging are required. The supplied materials target PC VRChat; no Quest-specific material setup is included."
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
@@ -6561,21 +6532,16 @@
     "License",
     [
      [
-      "p",
-      "Commercial use on completed avatars is included. You may modify and use NAJA NOIR on personal, public, commissioned, or commercial finished avatars. Redistribution, resale, gifting, or sharing of the source asset, textures, FBX, Unity Package, or standalone derivatives is prohibited. Credit Davysh in commercial avatar listings."
-     ]
-    ]
-   ],
-   [
-    "Please note",
-    [
-     [
-      "p",
-      "This is a digital 3D footwear asset—not a physical product, complete avatar, or ready-fitted outfit. The showroom, pedestal, skybox, lighting, and marketing effects shown in previews are presentation elements and are not included in the customer package. Appearance may vary with lighting and shader settings."
+      "li",
+      "Commercial use on finished avatars is included: personal, public, commissioned or sold."
      ],
      [
-      "p",
-      "NAJA noir — by Davysh."
+      "li",
+      "Credit Davysh in commercial avatar listings."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -7025,29 +6991,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59kbjo0a041t737051m8dp341p.jpg",
+    "o_1kao6lt6h1uesv0e1afu1i0n1j781a.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59kbkjh1b931rol16hb1huv1t9r1u.jpg",
+    "o_1kao6m0k31k419jl1mq5hi31a171g.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59kblenot9mh51ako1pib1bgv25.jpg",
+    "o_1kao6m32d1anl1a5ie91641j5i1m.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59kbm4jdjs1tnn1j811l631a8h2b.jpg",
+    "o_1kao6m6g0176a1o6611d05fo1tqs1s.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59kbmro12g51gg75o91af31gg42h.jpg",
+    "o_1kao6m8ua15jmjoe16fgt2gosb22.jpg",
     160,
-    160
+    90
+   ],
+   [
+    "o_1kao6mbckr336cped9vf66oa28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kao6meq88mutfe1ib31hkahmv2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -7056,79 +7032,70 @@
     [
      [
       "p",
-      "Command attention and walk with mythical grace."
+      "Platform wedges for VRChat, with gold dragons carved all around the base and red silk straps up to the ankle."
      ],
      [
       "p",
-      "Intricately sculpted gilded gold wedge, depicting majestic dragons in stunning detail."
-     ],
-     [
-      "p",
-      "Rich, crimson silk straps wrap elegantly around the foot, creating a look of pure power and luxury."
-     ],
-     [
-      "p",
-      "✨ This asset is available for free on my Discord! \u0003https://discord.gg/SQxCcmQSXt\u0004discord.gg/SQxCcmQSXt\u0005"
+      "This is version 2. Same heels, with a new mesh, new UVs and 4K textures. If you bought them before, the update is free."
      ]
     ]
    ],
    [
-    "What You'll Get",
+    "What you get",
     [
      [
       "li",
-      "Unity Package (Pre-configured)"
+      "FBX with the left and the right heel, weighted to foot and toe bones"
      ],
      [
       "li",
-      "FBX Model File"
+      "One material with four 4096 px textures: color, normal, metallic and ORM"
      ],
      [
       "li",
-      "4K PBR Textures"
-     ],
-     [
-      "li",
-      ".Blend File"
+      "A mask of the red parts, so you can change the color of the straps in Poiyomi or lilToon"
      ]
     ]
    ],
    [
-    "Terms of Service",
+    "Before you buy",
     [
      [
-      "p",
-      "Please read and agree to these terms before using my asset."
+      "li",
+      "Version 2 is FBX and textures. You make one material in Unity, and the README lists what goes in each slot."
+     ],
+     [
+      "li",
+      "The ready-made Unity package and the .blend file from version 1 are not included."
+     ],
+     [
+      "li",
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "What You CAN Do",
+    "License",
     [
      [
       "li",
-      "Use this on your private and public avatars."
+      "Use them on your private and public avatars. Credit Davysh in streams and videos."
      ],
      [
       "li",
-      "Edit the asset for personal use."
+      "Selling them on finished avatars needs the Commercial License."
      ],
      [
       "li",
-      "Use it in streams/videos (please credit me, \"Davysh\")."
-     ],
-     [
-      "li",
-      "If you purchased the Commercial License, you may sell this asset on finished avatars."
-     ]
-    ]
-   ],
-   [
-    "What You cannot Do",
-    [
-     [
-      "li",
-      "Do not claim this asset as your own creation."
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -9913,19 +9880,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k3am5nmr1i082pc1e6e1nol1vh17.jpg",
+    "o_1kao6hi3j11b46i1vmeuderd71a.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k3am5nmr186p12r01fcm191b1lv418.jpg",
+    "o_1kao6hkht2bqcv214481tk81j4t1g.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k3am5nmr1o541tquj4f8i71qsr19.jpg",
+    "o_1kao6hn0616jmagtet01bp618p41m.jpg",
     160,
-    96
+    90
+   ],
+   [
+    "o_1kao6hpefpqv184e1hajakf1bb61s.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kao6hrsp4mb1q75bp11e331aq922.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kao6hub2it313qq123r16oujn28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kao6i0pc4ook8u1rslsqruc42e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -9934,74 +9921,70 @@
     [
      [
       "p",
-      "A piece of gothic elegance, designed for those who find beauty in dark romance. The Nocturne Rose Pendant features a rose immortalized in polished silver, framed by intricate filigree and suspended from a soft velvet strap."
+      "A silver rose pendant for VRChat, on a black velvet strap with a dark stone in the clasp."
      ],
      [
       "p",
-      "Perfect for avatars seeking a touch of timeless, mysterious sophistication."
+      "This is version 2. Same pendant, with a new mesh, new UVs and 4K textures. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "Features",
+    "What you get",
     [
      [
       "li",
-      "100% Scratch-Made Model: A unique, professionally sculpted asset."
+      "FBX with the necklace at 41,976 triangles and a lighter copy at 10,800"
      ],
      [
       "li",
-      "4K PBR Textures: High-fidelity materials created in Substance Painter."
+      "Bones for the clasp and the pendant, so it can swing"
      ],
      [
       "li",
-      "VRChat Optimized"
-     ],
-     [
-      "li",
-      "Looks best with Poiyomi Shader."
-     ],
-     [
-      "li",
-      "User-Friendly: Pre-configured Unity package for drag-and-drop setup."
+      "Two materials with four 4096 px textures each: color, normal, metallic and ORM"
      ]
     ]
    ],
    [
-    "Package Includes",
+    "Before you buy",
     [
      [
       "li",
-      "Pre-configured Unity Package"
+      "Version 2 is FBX and textures. You make the two materials in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "FBX Model File"
+      "The ready-made Unity package from version 1 is not included."
      ],
      [
       "li",
-      "4K PBR Textures"
+      "You add the PhysBones yourself. The README says where, and which limits to start with."
+     ],
+     [
+      "li",
+      "Put it on the neck or chest bone and scale it to your avatar."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "Terms of Service",
+    "License",
     [
      [
-      "p",
-      "A Commercial License is included with your purchase."
+      "li",
+      "Commercial license included: personal, public and paid avatars."
      ],
      [
-      "p",
-      "Do not redistribute, resell the asset files, even if edited."
-     ],
-     [
-      "p",
-      "Permitted for use on public and paid VRChat avatars."
-     ],
-     [
-      "p",
-      "All sales are final. No refunds."
+      "li",
+      "Do not resell or share the files, even if you edit them."
      ]
     ]
    ]
