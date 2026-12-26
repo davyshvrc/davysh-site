@@ -2044,39 +2044,44 @@
   "variants": [],
   "images": [
    [
-    "o_1k59smeol10l41u4b6pn1nas1jmr1f.png",
+    "o_1kapnucis144n16vm1d7d1rqu1lmu1a.jpg",
     160,
-    160
+    284
    ],
    [
-    "o_1k59snnsrqr46jv1f951nbbhim1l.png",
+    "o_1kapnuf4310b8112b1ota19291aep1g.jpg",
     160,
-    160
+    284
    ],
    [
-    "o_1k59sr84ovs11hlr1rbate81uq21r.png",
+    "o_1kapnuhk2qmb5so18ns5edtma1m.jpg",
     160,
-    160
+    284
    ],
    [
-    "o_1k59srahsm7297d40v1dmv3ha21.png",
+    "o_1kapnuk4i126flqv6c59erves1s.jpg",
     160,
-    160
+    284
    ],
    [
-    "o_1k59srn8h187lu4dcqtsd61ghu27.png",
+    "o_1kapnumj9bic187csn91mcb87c22.jpg",
     160,
-    160
+    284
    ],
    [
-    "o_1k59sruee1pn528h1j4kqdh1n252d.png",
+    "o_1kapnup271ulrla71ipjph11siv28.jpg",
     160,
-    160
+    284
    ],
    [
-    "o_1k59ss0cq4vqu0p8ue1u0ifb22j.png",
+    "o_1kapnurhm1fk450p15r8vo81up62e.jpg",
     160,
-    160
+    284
+   ],
+   [
+    "o_1kapnuu19rvo1qi514cc3311dh92k.jpg",
+    160,
+    284
    ]
   ],
   "sections": [
@@ -2142,7 +2147,7 @@
      ],
      [
       "li",
-      "Sovereign — Crown, regal outfit, King energy"
+      "Sovereign — Black military jacket, red armband, gold crest"
      ]
     ]
    ],
@@ -2180,7 +2185,7 @@
     [
      [
       "p",
-      "Two styles of Fedora · Glasses · White Glove (with dissolve) · Microphone · Royal Crown · Socks"
+      "Two styles of Fedora · Glasses · White Glove (with dissolve) · Microphone · Socks"
      ]
     ]
    ],
@@ -5462,49 +5467,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59pp0c910lm1rb111qe1jlg1eku1f.png",
+    "o_1kapndsvgfnd7ggq7r8sq1fn51a.jpg",
     160,
     284
    ],
    [
-    "o_1k59pp1116721en2jfikbu14711k.png",
+    "o_1kapne1cc10ahkk11su7ianu611g.jpg",
     160,
     284
    ],
    [
-    "o_1k59pp1mb1i96uncpdqfns163r1r.png",
+    "o_1kapne5p8f071o721l81jruq41m.jpg",
     160,
     284
    ],
    [
-    "o_1k59pp2bbtk31k2hbpefhvpf21.png",
+    "o_1kapnea66lsl1gqc1ipm1k6q1fil1s.jpg",
     160,
     284
    ],
    [
-    "o_1k59pp30j11a412boakh10p7134927.png",
+    "o_1kapnedjp768e5k42q1cs6uas22.jpg",
     160,
     284
    ],
    [
-    "o_1k59pp3l9be51o7t1fv21lvf28b2d.png",
+    "o_1kapneh1c15gaa2o1i9am7h1sko28.jpg",
     160,
     284
    ],
    [
-    "o_1k59pp4a91e2k1tj61cbg1mej1den2j.png",
+    "o_1kapnekeursm5ka100u1p0p1ksi2e.jpg",
     160,
-    90
-   ],
-   [
-    "o_1k59pp4v414mru3o1op51piquka2p.png",
-    160,
-    90
-   ],
-   [
-    "o_1k59pp5jp137v174ke3s173t15ii2v.png",
-    160,
-    160
+    284
    ]
   ],
   "sections": [
@@ -5513,155 +5508,147 @@
     [
      [
       "p",
-      "Tonight's dress code was a suggestion."
+      "Update 3: seven hairstyles. Middle Part is Daemon's new default, and six more styles are one tap away in the menu, in any color. Every style fits under the cap, the beanie and the hood."
+     ]
+    ]
+   ],
+   [
+    "Hair",
+    [
+     [
+      "p",
+      "- 7 styles by Delorblause: Middle Part, Middle Part B, Messy, Shaggy, Reign, Helios, Sombr"
      ],
      [
       "p",
-      "DAEMON is a dark gothic eboy avatar for VRChat — fully rigged, pre-lit and full-body ready. 22 menu toggles: 3 hairstyles, 4 tops, 10 accessories, fishnets, horns, tail, lollipop and an auto-blink loop. Import, open, upload."
+      "- 9 hair colors, or any hue and brightness on the color wheel"
+     ]
+    ]
+   ],
+   [
+    "Eyes",
+    [
+     [
+      "p",
+      "- 9 eye colors, or any hue on the wheel"
      ],
      [
       "p",
-      "Wardrobe & Customization"
-     ],
+      "- Glow slider from soft to blazing"
+     ]
+    ]
+   ],
+   [
+    "Outfits and details",
+    [
      [
-      "li",
-      "Hair — 3 styles: Baku, Romance, Sask"
-     ],
-     [
-      "li",
-      "Tops — 4 options: Bomber Jacket, Camisa, Hoodie, Shirt"
-     ],
-     [
-      "li",
-      "Harness — layers over any of the four tops"
-     ],
-     [
-      "li",
-      "Accessories — 10 separate toggles: belt chain, bracelets, chest piece, harness lattice, omen ring, watch, arm cuff and more"
-     ],
-     [
-      "li",
-      "Fishnet top — sits directly over the tattoo skin"
-     ],
-     [
-      "li",
-      "Horns — on or off, off by default"
-     ],
-     [
-      "li",
-      "Tail — on or off"
-     ],
-     [
-      "li",
-      "Lollipop prop — toggleable"
-     ],
-     [
-      "li",
-      "Auto-blink loop — realistic blink runs on its own, with a toggle to stop it"
+      "p",
+      "- 4 tops, 3 pants, 2 shoes; every piece mixes freely"
      ],
      [
       "p",
-      "Technical"
-     ],
-     [
-      "li",
-      "PC VRChat only (SDK3) — not Quest compatible"
-     ],
-     [
-      "li",
-      "1.54 GB single .unitypackage, instant download"
-     ],
-     [
-      "li",
-      "22 expression menu toggles, organized"
-     ],
-     [
-      "li",
-      "Poiyomi Toon materials (lilToon on fur only)"
-     ],
-     [
-      "li",
-      "GogoLoco All full-body, wired non-destructively through VRCFury"
-     ],
-     [
-      "li",
-      "Daemon Scene included — pre-lit and colored, ready to preview and upload"
+      "- Headwear: cap, beanie, horns"
      ],
      [
       "p",
-      "Requirements (install before importing — all free)"
-     ],
-     [
-      "li",
-      "Unity 2022.3.22f1 via VRChat Creator Companion"
-     ],
-     [
-      "li",
-      "VRChat SDK3 — Avatars"
-     ],
-     [
-      "li",
-      "Poiyomi Toon Shader"
-     ],
-     [
-      "li",
-      "lilToon"
-     ],
-     [
-      "li",
-      "VRCFury + NDMF"
+      "- Fishnets, tail, tattoo"
      ],
      [
       "p",
-      "Setup — four steps"
+      "- Jewelry and chains: harness, arm chains, watch, omen ring and more; each one its own toggle"
+     ]
+    ]
+   ],
+   [
+    "Systems",
+    [
+     [
+      "p",
+      "- Face tracking (Unified Expressions shape keys)"
      ],
      [
       "p",
-      "1. Import the .unitypackage"
+      "- GoGo Loco, limb scaling and lighting sliders included"
+     ]
+    ]
+   ],
+   [
+    "Requirements",
+    [
+     [
+      "p",
+      "- PC VRChat only, not Quest compatible"
      ],
      [
       "p",
-      "2. Open Daemon Scene — already lit and set up"
+      "- Unity 2022.3.22f1 through the VRChat Creator Companion"
      ],
      [
       "p",
-      "3. Upload to VRChat as usual"
+      "- VRChat Avatars SDK 3"
      ],
      [
       "p",
-      "4. Switch hair, tops and accessories from the Expression Menu"
+      "- Poiyomi Toon 9.3"
      ],
      [
       "p",
-      "Credits — base assets"
-     ],
+      "- VRCFury"
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
      [
-      "li",
-      "Head: Akii"
-     ],
+      "p",
+      "One .unitypackage, 568 MB."
+     ]
+    ]
+   ],
+   [
+    "Credits",
+    [
      [
-      "li",
-      "Body base: Dolly Molly"
-     ],
-     [
-      "li",
-      "Head edit: xtimidosv (do not reuse)"
-     ],
-     [
-      "li",
-      "Fishnets: Fishnet Set — Eboy Collection 005, by PillowArt"
-     ],
-     [
-      "li",
-      "Tail: Devil Tail v2, by BreadExpert"
+      "p",
+      "- Head: Akii"
      ],
      [
       "p",
-      "Personal use on the buyer's own VRChat account. Do not redistribute or resell."
+      "- Body base: Dolly Molly"
      ],
      [
       "p",
-      "Setup support via Discord — stuck on something, ask and you get an answer."
+      "- Head edit: xtimidosv (do not reuse)"
+     ],
+     [
+      "p",
+      "- Hair: Reign, Helios, Sombr, Middle Part, Middle Part B, Messy and Shaggy by Delorblause (Delor#8842) - https://payhip.com/Delor"
+     ],
+     [
+      "p",
+      "- Fishnets: Fishnet Set, Eboy Collection 005, by PillowArt"
+     ],
+     [
+      "p",
+      "- Tail: Devil Tail v2, by BreadExpert"
+     ],
+     [
+      "p",
+      "- Hand prop: Akii"
+     ],
+     [
+      "p",
+      "- GoGo Loco by franada, Avatar Limb Scaling by Nanochip, Lighting Sliders by UpInPixels"
+     ]
+    ]
+   ],
+   [
+    "Terms",
+    [
+     [
+      "p",
+      "Personal use on your own VRChat account. Do not share, resell or extract the package or its parts. Stuck on setup? Ask on the Davysh Discord."
      ]
     ]
    ]
@@ -6309,29 +6296,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59ml8974en138214ko3iq1qdf1f.png",
+    "o_1kapoej535k12um17dl1941nqq1a.jpg",
     160,
-    89
+    284
    ],
    [
-    "o_1k59ml94b1dbcq8o9imljadhj1k.jpg",
+    "o_1kapoeljd1l071pov16hb19fn8vo1g.jpg",
     160,
-    90
+    284
    ],
    [
-    "o_1k59ml9lgb1u105k4m4aem1j531m.png",
+    "o_1kapoeo1n148oolb1q431safp01m.jpg",
     160,
-    160
+    284
    ],
    [
-    "o_1k5b79k2k1d1o173ndcn1evd14bq1a.png",
+    "o_1kapoeqg1hg957815srfrkqf21s.jpg",
     160,
-    160
+    284
    ],
    [
-    "o_1k5b79mqt1l4q1vi0so194vepp1g.png",
+    "o_1kapoesuau6j18ub165r1srqvra22.jpg",
     160,
-    160
+    284
+   ],
+   [
+    "o_1kapoevdh1iqr1d5g1o4f1n2r1rod28.jpg",
+    160,
+    284
+   ],
+   [
+    "o_1kapof1t61l95n4ij02n5s11g22e.jpg",
+    160,
+    284
    ]
   ],
   "sections": [
@@ -6341,6 +6338,35 @@
      [
       "p",
       "Pretty boy hero energy. Soft face, sharp style, and one bad decision away from saving the city."
+     ]
+    ]
+   ],
+   [
+    "What's new in v3",
+    [
+     [
+      "li",
+      "7 gesture expressions // Happy, Smirk, Wink, Shocked, Angry, Love, Tongue"
+     ],
+     [
+      "li",
+      "7 face presets from the menu // Unimpressed, Sad, Yum, Pout, Kiss, Fangs, Smug"
+     ],
+     [
+      "li",
+      "Spawn FX // the symbiote takes over when you load in, clothes come back on their own (replay it from the menu)"
+     ],
+     [
+      "li",
+      "Eyes brightness slider next to the eye hue"
+     ],
+     [
+      "li",
+      "Clothes refitted to the body, less clipping"
+     ],
+     [
+      "li",
+      "Cleaner, reorganized menu with icons"
      ]
     ]
    ],
@@ -6361,11 +6387,11 @@
      ],
      [
       "li",
-      "Face gestures"
+      "PhysBones on every hairstyle"
      ],
      [
       "li",
-      "PhysBones"
+      "GoGo Loco included"
      ],
      [
       "li",
@@ -6374,10 +6400,6 @@
      [
       "li",
       "Poiyomi Toon setup"
-     ],
-     [
-      "li",
-      "Organized toggle menu"
      ]
     ]
    ],
@@ -6390,23 +6412,23 @@
      ],
      [
       "li",
-      "Hair color / material options"
+      "Haircap and stubble toggles"
      ],
      [
       "li",
-      "Eyes radial"
+      "Eye hue and eyes brightness"
      ],
      [
       "li",
-      "4 outfit styles // Photojournalist, High School, Street, Emo"
+      "4 outfit styles // Photojournalist, High School, Street, Formal"
      ],
      [
       "li",
-      "Supersuit toggle"
+      "Every outfit piece on its own toggle"
      ],
      [
       "li",
-      "Red suit / black suit material swap"
+      "Supersuit // red or black, swapped in one tap"
      ],
      [
       "li",
@@ -6414,7 +6436,7 @@
      ],
      [
       "li",
-      "Tattoo options"
+      "4 tattoo styles"
      ]
     ]
    ],
@@ -6431,11 +6453,11 @@
      ],
      [
       "li",
-      "Street // Dark Denim Jacket, Graphic Tee, Dark Skinny Pants, Black Sneakers"
+      "Street // Dark Denim Jacket, Graphic Tee, Dark Skinny Pants, Black Sneakers, Camera"
      ],
      [
       "li",
-      "Emo // Black Blazer, Formal Shirt, Formal Pants, Oxford Shoes"
+      "Formal // Black Blazer, Formal Shirt, Formal Pants, Oxford Shoes"
      ]
     ]
    ],
@@ -6449,14 +6471,6 @@
      [
       "li",
       "Camera prop"
-     ],
-     [
-      "li",
-      "Outfit-based clothing toggles"
-     ],
-     [
-      "li",
-      "Body / extras menu"
      ]
     ]
    ],
@@ -6494,7 +6508,7 @@
      ],
      [
       "li",
-      "Poiyomi Toon"
+      "Poiyomi Toon 9.3"
      ],
      [
       "li",
