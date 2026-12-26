@@ -8416,54 +8416,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59jpbe41stoqjm32jj1f107b1f.png",
+    "o_1kaq1gq2n17aqm5h1ln1flqo01a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59jpc9532c68fuvt8ui19ok1k.png",
+    "o_1kaq1gsh3c2t1v32kv81enlvrk1g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59jpcqajg51qo5d0u1t9u16mj1m.jpg",
+    "o_1kaq1guvd1o4vfp6n161aer1ij91m.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59jpdbioll1unl1fs3pds1tmc1o.jpg",
+    "o_1kaq1h1dpffs1rii1mc81ojsdmj1s.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59jpdsmce91f7dr51v1qfus1q.jpg",
+    "o_1kaq1h3s6dqf5m51ejnhr7r922.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59jpedqblgvpp1qk61jmdfr21s.jpg",
+    "o_1kaq1h6am2mlmbisjc1qumd6s28.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59jpev515oq18dstvh1j5ffl21u.jpg",
+    "o_1kaq1h8pf1vqmjdf1h4f1glo1thb2e.jpg",
     160,
-    160
-   ],
-   [
-    "o_1k5b7a4ccd71h831356128j1o671a.png",
-    160,
-    126
-   ],
-   [
-    "o_1k5b7a6ds1jufs9n1u724c5s591g.png",
-    160,
-    172
-   ],
-   [
-    "o_1k5b7a8ma3g32e81v1upad1hee1m.png",
-    160,
-    111
+    90
    ]
   ],
   "sections": [
@@ -8472,82 +8457,74 @@
     [
      [
       "p",
-      "Unleash your wild side. The Tigris V-Kicks are here to make a statement."
+      "Chunky black sneakers for VRChat with gold tiger stripes and an amber heel."
      ],
      [
       "p",
-      "Inspired by the raw power and sleek lethality of a golden tiger, these custom-designed sneakers are the ultimate accessory for any avatar looking to stand out. The fierce, radiant gold stripes are set against a deep, metallic black frame, creating a look that's both luxurious and aggressive."
-     ],
-     [
-      "p",
-      "The chunky, sculpted sole features a liquid-chrome finish and a translucent amber heel."
+      "This is version 2. Same shoes, with a new mesh, new UVs, 4K textures and bones. If you bought them before, the update is free."
      ]
     ]
    ],
    [
-    "Features",
+    "What you get",
     [
      [
       "li",
-      "High-Quality Model: A professionally sculpted, high-detail sneaker designed from scratch."
+      "FBX with the left and the right shoe, weighted to foot and toe bones"
      ],
      [
       "li",
-      "4K PBR Textures: Ultra-detailed textures (Albedo, Metallic, Roughness, Normal Map, Emission) for a stunning, realistic look in VRChat."
+      "Four 4096 px textures: color, normal, metallic and ORM"
      ],
      [
       "li",
-      "Easy Setup: Comes as a pre-configured Unity Package."
+      "The amber heel has its own material slot, so you can make it transparent"
      ]
     ]
    ],
    [
-    "What You Get",
+    "Before you buy",
     [
      [
       "li",
-      "Unity Package with materials pre-configured"
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "FBX file of the shoes"
+      "The Unity package with ready-made materials from version 1 is not included."
      ],
      [
       "li",
-      "Texture Files"
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
      ],
      [
-      "p",
-      "Step up. Dominate. Get Tigris V-Kicks."
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "Terms of Service",
+    "License",
     [
      [
       "li",
-      "This asset is for Personal/Commercial Use."
+      "You can use them on public avatars."
      ],
      [
       "li",
-      "Do not redistribute, resell, or share this package, even if edited."
+      "You can stream and record with them. Credit Davysh when you do."
      ],
      [
       "li",
-      "You may use this asset on public avatars in VRChat."
+      "For commissions, both the client and the maker need their own copy."
      ],
      [
       "li",
-      "You may use this for streaming or creating video content, but please provide credit."
-     ],
-     [
-      "li",
-      "You may not use this asset for commercial purposes outside of the above."
-     ],
-     [
-      "li",
-      "For commissions, both parties must own the asset."
+      "Do not resell or share the files."
      ]
     ]
    ]
