@@ -1469,7 +1469,7 @@
    },
    {
     "id": "1792411455556",
-    "name": "Full Pack — 15 Assets",
+    "name": "Full Pack — 16 Assets",
     "price": 10,
     "was": 12
    }
@@ -1542,7 +1542,7 @@
     [
      [
       "li",
-      "Version 2 is FBX and textures. You make the four materials in Unity, and the README lists what goes in each slot."
+      "Version 2 is FBX and textures. You make the materials in Unity, one per texture set, and the README lists what goes in each slot."
      ],
      [
       "li",
@@ -2406,10 +2406,6 @@
      ],
      [
       "li",
-      "Protected coverage system"
-     ],
-     [
-      "li",
       "Blueprint-ready Unity scene"
      ],
      [
@@ -2472,19 +2468,15 @@
      ],
      [
       "li",
-      "Bottom coverage"
+      "Bottoms"
      ],
      [
       "li",
-      "Ornate Sun chest coverage"
+      "Ornate Sun top"
      ],
      [
       "li",
       "Heels"
-     ],
-     [
-      "p",
-      "Zafir’s protected clothing logic maintains appropriate coverage while allowing wardrobe customization."
      ]
     ]
    ],
@@ -2517,7 +2509,7 @@
      ],
      [
       "li",
-      "Dawn Aries Blade Fans"
+      "Golden Fans"
      ]
     ]
    ],
@@ -2538,7 +2530,7 @@
      ],
      [
       "p",
-      "The paired Aries Blade Fans can be equipped together through a single toggle."
+      "The paired golden fans can be equipped together through a single toggle."
      ]
     ]
    ],
@@ -2584,43 +2576,6 @@
      [
       "p",
       "Compatible fitted accessories and clothing pieces follow Zafir’s supported body adjustments."
-     ],
-     [
-      "p",
-      "Protected sfw release"
-     ]
-    ]
-   ],
-   [
-    "This edition is prepared for",
-    [
-     [
-      "li",
-      "Public events"
-     ],
-     [
-      "li",
-      "Content creation"
-     ],
-     [
-      "li",
-      "Promotional teams"
-     ],
-     [
-      "li",
-      "Avatar demonstrations"
-     ],
-     [
-      "li",
-      "Safe testing in VRChat"
-     ],
-     [
-      "p",
-      "Essential coverage cannot be removed through the Expressions Menu."
-     ],
-     [
-      "p",
-      "Adult systems and explicit content are not included in this release."
      ]
     ]
    ],
@@ -2629,7 +2584,7 @@
     [
      [
       "li",
-      "Zafir SFW Unity scene"
+      "Ready-to-upload Zafir Unity scene"
      ],
      [
       "li",
@@ -2649,7 +2604,7 @@
      ],
      [
       "li",
-      "Aries Blade Fans and required assets"
+      "Golden fans and required assets"
      ],
      [
       "li",
@@ -2698,7 +2653,7 @@
      ],
      [
       "p",
-      "Always use the included Zafir SFW release scene when uploading the avatar."
+      "Always upload Zafir from the included Unity scene."
      ],
      [
       "p",
@@ -4613,7 +4568,7 @@
      ],
      [
       "li",
-      "Avatars you sell or make on commission need a commercial license."
+      "Avatars you sell or make on commission need a commercial license. Write to davysh.studio@gmail.com first."
      ],
      [
       "li",
@@ -4758,7 +4713,7 @@
      ],
      [
       "li",
-      "Poiyomi 9.2"
+      "Poiyomi Toon 9.3"
      ],
      [
       "li",
@@ -5459,7 +5414,7 @@
      ],
      [
       "p",
-      "Includes DPS."
+      "Includes SPS."
      ],
      [
       "p",
@@ -5484,7 +5439,7 @@
      ],
      [
       "li",
-      "Poiyomi 9.2"
+      "Poiyomi Toon 9.3"
      ]
     ]
    ],
@@ -5929,7 +5884,7 @@
      ],
      [
       "li",
-      "Complete Avatar 3.0 Unity Package (ready to upload, no extra tools needed)"
+      "Complete Avatar 3.0 Unity Package (ready to upload)"
      ],
      [
       "li",
@@ -5965,7 +5920,7 @@
      ],
      [
       "li",
-      "Poiyomi Toon Shader included in project files"
+      "Install Poiyomi Toon 9.3 and VRCFury (both free) before you import it"
      ],
      [
       "li",
@@ -5981,7 +5936,7 @@
      ],
      [
       "p",
-      "Commercial use: commission resales require the commercial license tier."
+      "Commercial use: commission resales need a commercial license. Write to davysh.studio@gmail.com first."
      ],
      [
       "p",
@@ -7332,7 +7287,7 @@
      ],
      [
       "li",
-      "Selling them on finished avatars needs the Commercial License."
+      "Selling them on finished avatars needs a commercial license. Write to davysh.studio@gmail.com first."
      ],
      [
       "li",
@@ -10882,39 +10837,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59qhndr1jk8vs8167c106m1n0i1k.png",
-    160,
-    160
-   ],
-   [
-    "o_1k59ju1pj6h320g1gml1i53lso1f.png",
+    "o_1kanvv4c11t4515dck0idgb1bl21a.jpg",
     160,
     90
    ],
    [
-    "o_1k59j4523148njb212fu1tsocjd1a.png",
+    "o_1kaou3lm81o4up4qjk0ol5143g1a.jpg",
     160,
     90
    ],
    [
-    "o_1k59j6scncorg96csj2su1qtp1a.png",
+    "o_1kaosg0jep4r81hc0e1pe68gd1a.jpg",
     160,
     90
    ],
    [
-    "o_1k59j5o4282u5bs16vr1blk1qua1a.png",
+    "o_1kao9f1al1lu0k9kbmm9857oo1a.jpg",
     160,
-    106
+    90
    ],
    [
-    "o_1k59jnb2n1h0e1kep12t9mnn1d791f.jpg",
+    "o_1kaot89hl19brc4l1ang1kgl1o7v1a.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59jpbe41stoqjm32jj1f107b1f.png",
+    "o_1kaq1gq2n17aqm5h1ln1flqo01a.jpg",
     160,
-    160
+    90
+   ],
+   [
+    "o_1kaotpcqo1uu31cfl112e19h58hh1a.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -10924,6 +10879,49 @@
      [
       "p",
       "All seven pairs of sneakers in one download: Vanta-01, Seraphine-9, Null Runner, Chrome Phantom, Fleur Noir V-Trainers, Tigris V-Kicks and Nova Kicks."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "Version 2 of every pair: FBX, textures and a README for each one"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "You make the materials in Unity, and each README lists what goes in each slot. No Unity package or prefab is included."
+     ],
+     [
+      "li",
+      "The avatar is not included. You fit each one to your own avatar."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi (free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Each one keeps the terms written on its own page."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -10941,29 +10939,29 @@
   "variants": [],
   "images": [
    [
-    "o_1k59kbjo0a041t737051m8dp341p.jpg",
-    160,
-    96
-   ],
-   [
-    "o_1k59m28311abl1hepmgu1i8d1q4c1k.png",
-    160,
-    100
-   ],
-   [
-    "o_1k59qduafj50c5sfol1bt11kji1f.png",
+    "o_1kao01iqd1ir11ic11ge31tmg111i1a.jpg",
     160,
     90
    ],
    [
-    "o_1k59qq24242l1jttc9t14crdom1f.png",
+    "o_1kao6qll72m91efu1fis16vb13uf1a.jpg",
     160,
     90
    ],
    [
-    "o_1k59jkg5419i5ns3psr4mglvu1f.png",
+    "o_1kao6lt6h1uesv0e1afu1i0n1j781a.jpg",
     160,
-    160
+    90
+   ],
+   [
+    "o_1kaotisaj2om1fmnv7d3debht1a.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaossso68hkpps1ea5i7219cq1a.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -10973,6 +10971,49 @@
      [
       "p",
       "All five pairs of heels in one download: Naja Noir, Astreia, Dragon Heels, Touch of Nature (personal license) and Mary Jane Heels."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "Version 2 of every pair: FBX, textures and a README for each one"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "You make the materials in Unity, and each README lists what goes in each slot. No Unity package or prefab is included."
+     ],
+     [
+      "li",
+      "The avatar is not included. You fit each one to your own avatar."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi (free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Each one keeps the terms written on its own page."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -10990,44 +11031,44 @@
   "variants": [],
   "images": [
    [
-    "o_1k59r6nj6vk61sjk1mcm1nonckg1u.png",
+    "o_1kan73acu12e91497ksl1uf2i4j1a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59r2523t0vai31pvt1u0t16qr1p.png",
+    "o_1kan2snr010l46b41miaho31cs81f.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59kjcb6b3krk91fah1c8bn851p.png",
+    "o_1kanvps4k1c7f1m6afupo981v8i1a.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k59scqud169k38j146ueeacnt1p.jpg",
+    "o_1kao2i3r71n7a1d1dctr15r8en11a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59k6dqm16371kvic5ksmol071k.png",
+    "o_1kaouc7nk9jhm8ube01vdgfpm1a.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k59j18m21kch1d9v6hf1acb1evf1m.png",
+    "o_1kaod29ot1kpkpq5otr10uppg91a.jpg",
     160,
-    120
+    90
    ],
    [
-    "o_1k59k3tr9c1h3g1aco11ii1v081f.jpeg",
+    "o_1kaocu2v14ptjeis061jou1bom1a.jpg",
     160,
-    89
+    90
    ],
    [
-    "o_1k59qfile1334gd1sfp1u4r241k.png",
+    "o_1kaov5d0vrbugelcq9v27184s1a.jpg",
     160,
-    160
+    90
    ]
   ],
   "sections": [
@@ -11037,6 +11078,49 @@
      [
       "p",
       "Every frame in the store in one download: Reflect Shades, Phantom Visor, Chrome Eclipse Visor, Sovereign Shades, Baroque Shades, The Monaco Set, Chrome Noir Eyewear and Chrome Noir Eyewear Vol. 2."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "Version 2 of every pack: FBX, textures and a README for each one"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "You make the materials in Unity, and each README lists what goes in each slot. No Unity package or prefab is included."
+     ],
+     [
+      "li",
+      "The avatar is not included. You fit each one to your own avatar."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi (free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Each one keeps the terms written on its own page."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
