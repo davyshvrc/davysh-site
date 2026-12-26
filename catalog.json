@@ -3291,29 +3291,39 @@
   ],
   "images": [
    [
-    "o_1k59r6nj6vk61sjk1mcm1nonckg1u.png",
+    "o_1kaov5d0vrbugelcq9v27184s1a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b7c3pe7kpkbk19c6m6jq41a.png",
+    "o_1kaov5hdpgmnhl6g2t9cc1odu1g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b7c7741bb7tk9kh7fufbhm1g.png",
+    "o_1kaov5krcn4vttf1eq3aehjl1m.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b7c9j61tsjnflaj11j5t6r1m.png",
+    "o_1kaov5p88tej1k4m1qu534r9s11s.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b7cbsb10vlphctorv0gnpm1s.png",
+    "o_1kaov5tl21hs918cv1ug4fp119f522.jpg",
     160,
-    160
+    90
+   ],
+   [
+    "o_1kaov621t6dk1lfj15sa2ld1vmi28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaov6bb61gjf20iogqkk2dh42e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -3322,59 +3332,86 @@
     [
      [
       "p",
-      "Introducing CHROME NOIR Vol. 2 — four new frames forged for the dark elite."
+      "Four pairs of glasses for VRChat, each with its own frame. Take one, or the full pack."
      ],
      [
       "p",
-      "Bolder, richer, and more ornate than ever."
+      "This is version 2: new meshes, new UVs and 4K frame textures, based on the original four. If you bought them before, the update is free."
      ],
      [
       "p",
-      "Compatible with lilToon and Poiyomi shaders,"
+      "Nullframe: Rimless oval lenses in purple, with a small silver ornament on each hinge."
      ],
      [
       "p",
-      "VRChat-ready."
+      "Requiem: Heavy silver frame with a blue stone on each temple."
+     ],
+     [
+      "p",
+      "Séraphine: Round black frame with engraved gold on the bridge and the temples."
+     ],
+     [
+      "p",
+      "Vanta: Round gold frame with textured straps."
      ]
     ]
    ],
    [
-    "Nullframe",
+    "What you get",
     [
      [
-      "p",
-      "Power without weight."
-     ]
-    ]
-   ],
-   [
-    "Séraphine",
-    [
-     [
-      "p",
-      "Opulence, unfiltered."
-     ]
-    ]
-   ],
-   [
-    "Vanta",
-    [
-     [
-      "p",
-      "Dangerous and precise."
-     ]
-    ]
-   ],
-   [
-    "Requiem",
-    [
-     [
-      "p",
-      "The final word in dark luxury."
+      "li",
+      "One FBX per pair, with one bone per temple, so they can fold"
      ],
      [
-      "p",
-      "Elevate your avatar's identity with the darkest eyewear collection yet."
+      "li",
+      "Four 4096 px textures per frame: color, normal, metallic and ORM"
+     ],
+     [
+      "li",
+      "A second material for the lenses, with its own 1024 px textures"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make two materials per pair in Unity, and the README lists what goes in each slot."
+     ],
+     [
+      "li",
+      "The Unity packages from version 1 are not included."
+     ],
+     [
+      "li",
+      "The right temple of Requiem only folds halfway."
+     ],
+     [
+      "li",
+      "Put them on the head bone and scale them to your avatar."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Use them on your own avatars, public or private. Recolors are fine."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -3875,34 +3912,39 @@
   ],
   "images": [
    [
-    "o_1k59qq24242l1jttc9t14crdom1f.png",
+    "o_1kaotisaj2om1fmnv7d3debht1a.jpg",
     160,
     90
    ],
    [
-    "o_1k59qq2vv1lepr9srg317ck1il71k.png",
+    "o_1kaotj1mk10k2198i1e9f126d1s31g.jpg",
     160,
     90
    ],
    [
-    "o_1k59qq3kp172u10f04r92ia17a31m.png",
+    "o_1kaotj63d1m4n19p2bv51bp6ad61m.jpg",
     160,
-    284
+    90
    ],
    [
-    "o_1k59qq4hg1p6q1klpd1lgr1ovu1s.png",
+    "o_1kaotjag713691vn91gf817mh1icj1s.jpg",
     160,
-    284
+    90
    ],
    [
-    "o_1k59qq55mmob18mra2k1pmg1egu1u.png",
+    "o_1kaotjet218cm1vrt1spessc1gqe22.jpg",
     160,
-    284
+    90
    ],
    [
-    "o_1k59qq5q117joks21skqbuaq0k20.png",
+    "o_1kaotjj9q13uh1k07pb41nkmp0328.jpg",
     160,
-    284
+    90
+   ],
+   [
+    "o_1kaotjpl52c9pb1ihke3919eh2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -3911,65 +3953,82 @@
     [
      [
       "p",
-      "Step into elegance with the Touch of Nature Heels!"
+      "Pink strappy heels for VRChat with a white flower at the ankle and a vine wrapped around the heel."
      ],
      [
       "p",
-      "They are designed to bring the delicate beauty and grace of nature to your avatar's look. Featuring exquisite, winding straps in a soft, enchanting purple pink, these high heels are adorned with a beautiful white flower and vibrant green leaves wrapping around the ankle and heel."
-     ],
-     [
-      "p",
-      "Embrace the bloom with every step!"
+      "This is version 2. Same heels, with a new mesh, new UVs and 4K textures. Version 1 was 2K. If you bought them before, the update is free."
      ]
     ]
    ],
    [
-    "Features",
+    "What you get",
     [
      [
       "li",
-      "1 Material"
+      "FBX with the left and the right heel, on the same skeleton as version 1"
      ],
      [
       "li",
-      "1 Mesh"
+      "The flower and the big leaf of each heel have their own bone, so you can add physics to them"
      ],
      [
       "li",
-      "PBR Map included"
+      "Four 4096 px textures: color, normal, metallic and ORM"
      ],
      [
       "li",
-      "FBX File"
-     ],
-     [
-      "li",
-      "2k Texture Resolution"
+      "A mask for the sparkles on the petals and the leaves"
      ]
     ]
    ],
    [
-    "TOS (Terms of Service)",
+    "Before you buy",
     [
      [
       "li",
-      "Gifting is allowed, but requires the recipient's email, and they must agree to and follow these TOS."
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "Non-refundable! All sales are final."
+      "The Unity package from version 1 is not included."
      ],
      [
       "li",
-      "No Redistribution under any circumstance, like sharing with others who have not purchased it."
+      "The flower is more open than in version 1."
      ],
      [
       "li",
-      "Commercial license allows use on models you sell or for other commercial purposes, provided the model adheres to the TOS of its base and other assets."
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
      ],
      [
       "li",
-      "Assets (like the flower or straps) are NOT allowed to be separated from these heels and re-used or sold individually."
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "The Personal License covers your own avatars, public or private."
+     ],
+     [
+      "li",
+      "The Commercial License also covers models you sell."
+     ],
+     [
+      "li",
+      "Do not take the flower, the leaves or the straps apart to reuse or sell them."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -3987,24 +4046,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59qhndr1jk8vs8167c106m1n0i1k.png",
+    "o_1kaotpcqo1uu31cfl112e19h58hh1a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59qho9is5p1u52pccsai1m601p.png",
+    "o_1kaotph7m1nnf87k11pd9on1m581g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b789rt5sk1h7t19l311c159a1a.png",
+    "o_1kaotplkhdg11aju1mu0j9514jj1m.jpg",
     160,
-    57
+    90
    ],
    [
-    "o_1k5b78c391omts4f1us46h4mn61g.png",
+    "o_1kaotpq1dremndfu811hsc1m8p1s.jpg",
     160,
-    141
+    90
+   ],
+   [
+    "o_1kaotpteuqlloalh5p1j461r2b22.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaotq0sg1bl01lot411123k1ueq28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaotq4a112qvi5h18fg197f1r942e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -4012,49 +4086,75 @@
     "",
     [
      [
-      "li",
-      "Unity Package"
+      "p",
+      "Cream sneakers for VRChat with gold bands around the heel and a pearly blue and lilac sole."
      ],
      [
       "p",
-      "Organized scene!"
+      "This is version 2. Same shoes, with a new mesh, new UVs, 4K textures and bones. If you bought them before, the update is free."
      ]
     ]
    ],
    [
-    "Terms of Service",
+    "What you get",
     [
      [
       "li",
-      "This asset is for Personal/Commercial Use."
+      "FBX with the left and the right shoe, weighted to foot and toe bones"
      ],
      [
       "li",
-      "Do not redistribute, resell, or share this package, even if edited."
+      "Four 4096 px textures: color, normal, metallic and ORM"
      ],
      [
       "li",
-      "You may use this asset on public avatars in VRChat."
+      "The metal has its own material slot, so you can change it apart from the rest"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "You may use this for streaming or creating video content, but please provide credit."
+      "The prefab, the ready-made materials and the scene from version 1 are not included."
      ],
      [
       "li",
-      "You may not use this asset for commercial purposes outside of the above."
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
      ],
      [
       "li",
-      "For commissions, both parties must own the asset."
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "RENDER SCENE BY : Andy M Visuals"
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Personal use, public avatars included."
      ],
      [
       "li",
-      "\u0003https://payhip.com/davysh\u0004https://payhip.com/davysh\u0005"
+      "You can stream and record with them. Credit Davysh when you do."
+     ],
+     [
+      "li",
+      "For commissions, both the client and the maker need their own copy."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -4072,7 +4172,37 @@
   "variants": [],
   "images": [
    [
-    "o_1k59qduafj50c5sfol1bt11kji1f.png",
+    "o_1kaossso68hkpps1ea5i7219cq1a.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaost05nf9410b217f1122qpon1g.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaost2jv1ffj1sep45dsg496g1m.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaost61iqrc10kd8gq1oob1iqr1s.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaost8fqrgisbh65d11d1al922.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaostdru16nf12dp111o17741ijp28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaostk7d15su1f0b1ioj1rffkhg2e.jpg",
     160,
     90
    ]
@@ -4082,121 +4212,79 @@
     "",
     [
      [
-      "li",
-      "MARY JANE HEEL"
+      "p",
+      "Glitter platform heels for VRChat with clear straps and a black leaf on the side."
      ],
      [
       "p",
-      "Platform heel prop for VRChat. One color variant with full hue shift support — make it yours."
-     ],
-     [
-      "p",
-      "No rigging included. Ready to import and parent to your avatar's foot bones in Blender."
-     ],
-     [
-      "li",
-      "SPECS"
-     ],
-     [
-      "p",
-      "| Detail | Info |"
-     ],
-     [
-      "p",
-      "| Shader | Poiyomi (not included) |"
-     ],
-     [
-      "p",
-      "| Textures | PBR (Albedo, Normal, ORM)|"
-     ],
-     [
-      "p",
-      "| Rigging | Not included |"
-     ],
-     [
-      "p",
-      "| Hue Shift | ✓ Supported |"
-     ],
-     [
-      "p",
-      "| Unity Version | 2022.3.22f1+ |"
+      "This is version 2. Same heels, with a new mesh, new UVs, 4K textures and bones. If you bought them before, the update is free."
      ]
     ]
    ],
    [
-    "Sdk | vrc sdk3 |",
+    "What you get",
     [
      [
-      "p",
-      "| Format | .unitypackage |"
+      "li",
+      "FBX with the left and the right shoe, weighted to foot and toe bones"
      ],
      [
       "li",
-      "WHAT'S INCLUDED"
+      "Green and purple textures at 4096 px, plus a mask of the glitter so you can hue shift it to any color"
      ],
      [
-      "p",
-      "Mesh (.fbx)"
+      "li",
+      "Normal, metallic and ORM textures at 4096 px"
      ],
      [
-      "p",
-      "PBR texture set"
-     ],
-     [
-      "p",
-      "Pre-configured Poiyomi material"
+      "li",
+      "A second material for the clear straps, with its own 2048 px textures"
      ]
     ]
    ],
    [
-    "Unity prefab (unrigged)",
+    "Before you buy",
     [
      [
       "li",
-      "REQUIREMENTS"
+      "Version 2 is FBX and textures. You make the two materials in Unity, and the README lists what goes in each slot."
      ],
      [
-      "p",
-      "— Poiyomi Toon (free or Pro)"
+      "li",
+      "The prefab and the ready-made Poiyomi material from version 1 are not included."
+     ],
+     [
+      "li",
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
+     ],
+     [
+      "li",
+      "The clear straps need a transparent material."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "Vrc sdk3",
-    [
-     [
-      "p",
-      "— Basic knowledge of Blender for rigging/parenting"
-     ],
-     [
-      "li",
-      "TERMS OF USE"
-     ],
-     [
-      "p",
-      "For use on personal avatars and commercial"
-     ]
-    ]
-   ],
-   [
-    "May be used in VRChat public/private worlds",
+    "License",
     [
      [
       "li",
-      "Do not redistribute, resell, or include in asset packs"
-     ]
-    ]
-   ],
-   [
-    "Credit appreciated but not required",
-    [
-     [
-      "li",
-      "DAVYSH ♚"
+      "Personal and commercial use on avatars is included."
      ],
      [
-      "p",
-      "\u0003https://payhip.com/davysh\u0004payhip.com/davysh\u0005"
+      "li",
+      "You can use them in public and private worlds."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -7264,39 +7352,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59k6dqm16371kvic5ksmol071k.png",
-    160,
-    89
-   ],
-   [
-    "o_1k59k6elp11vbtq6ldp1o261qtp1p.png",
-    160,
-    83
-   ],
-   [
-    "o_1k59k6f7d39d1p6t18of1gg3bev1r.png",
-    160,
-    83
-   ],
-   [
-    "o_1k59k6foo1h8m120ssaq1ovc1q5n1t.jpg",
-    160,
-    160
-   ],
-   [
-    "o_1k5b7auluhatvmobhe73uti1a.png",
+    "o_1kaouc7nk9jhm8ube01vdgfpm1a.jpg",
     160,
     90
    ],
    [
-    "o_1k5b7b0r31b1qc51i5droc1fa31g.png",
+    "o_1kaouce2v31tll818bp9lv1dp11g.jpg",
     160,
-    131
+    90
    ],
    [
-    "o_1k5b7b30f41c1b031go3et179s1m.png",
+    "o_1kaouckeabgu5hh1pjr1uu8fsb1m.jpg",
     160,
-    102
+    90
+   ],
+   [
+    "o_1kaoucrou4vh1ml1d647rkb041s.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaoud2491j7u1f1i1b4k1fmsopt22.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaoud6h28ar1pekccplks12it28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaoudcscpg177b1rd1ec9fe2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -7305,67 +7393,74 @@
     [
      [
       "p",
-      "Royalty doesn't wear accessories. Royalty is the accessory."
+      "Big sculpted shades for VRChat with a crest over the bridge and a cross on each side. In gold or silver."
      ],
      [
       "p",
-      "Original pair of baroque-luxury VRChat glasses featuring a hand-engraved crown crest bridge, ornate floral scrollwork on the temples, and an aggressive butterfly-shield silhouette — a design where fine jewelry meets high-performance eyewear. Comes in two distinct material identities."
-     ],
+      "This is version 2. Same shades, with a new mesh, new UVs, 4K textures and temples that fold. If you bought them before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
      [
-      "p",
-      "— The two colorways —"
+      "li",
+      "FBX with one bone per temple, so they can fold"
      ],
      [
       "li",
-      "Gold — Warm amber lenses, polished gold frame with deep engraving contrast. Regal, trophy, hall-of-fame energy."
+      "Gold and silver frame textures at 4096 px"
      ],
      [
       "li",
-      "Plata (Silver) — Cold black lenses, brushed silver frame with gothic depth. Dark luxury, editorial, untouchable."
-     ],
+      "Four lens colors at 1024 px: amber, black, purple and red"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
      [
-      "p",
-      "— What's included —"
+      "li",
+      "Version 2 is FBX and textures. You make the two materials in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "FBX model — compatible with any humanoid SDK3 VRChat avatar"
+      "The Poiyomi materials and the Unity package from version 1 are not included."
      ],
      [
       "li",
-      "Unity Package with both Gold and Plata Poiyomi Toon material setups"
-     ],
-     [
-      "p",
-      "— The craft —"
-     ],
-     [
-      "p",
-      "The crest on the bridge and the floral engraving on the temples are sculpted geometry."
-     ],
-     [
-      "p",
-      "— Compatibility —"
+      "One detail changed from version 1: the emblem on the crest is now a fleur-de-lis."
      ],
      [
       "li",
-      "VRChat SDK3 (Avatar 3.0) · PC + Quest"
+      "Put them on the head bone and scale them to your avatar."
      ],
      [
       "li",
-      "Unity 2022 · Poiyomi Toon Shader (included in project)"
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
-      "p",
-      "— License —"
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Personal: use them on your own avatars, public or private."
      ],
      [
-      "p",
-      "Personal: use on your own VRChat avatars (public or private)."
+      "li",
+      "Commercial: use them on avatars you sell or make on commission."
      ],
      [
-      "p",
-      "Commercial: use on avatars you sell or commission"
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -8633,98 +8728,119 @@
   "variants": [],
   "images": [
    [
-    "o_1k59j5o4282u5bs16vr1blk1qua1a.png",
+    "o_1kaot89hl19brc4l1ang1kgl1o7v1a.jpg",
     160,
-    106
+    90
    ],
    [
-    "o_1k59j5ovfd021mbne55209olg1f.png",
+    "o_1kaot8gs933f1rkr166ddopug21g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b6ov5c2ap48e1m94i6u1kv11a.png",
+    "o_1kaot8o6sh4n17k11j3admt13o01m.jpg",
     160,
-    134
+    90
+   ],
+   [
+    "o_1kaot90gp1251jh9ji1oq31ngv1s.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaot97rj1b18l5p1onv1k1sns22.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaot9j3cq531abj1tkhi2ttmb28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaot9rda10qppluk91rk773u2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
    [
-    "Features",
+    "",
     [
      [
       "p",
-      "High-Quality Model: A detailed skinned sneaker model designed for stylized VRChat avatars."
+      "Black sneakers for VRChat with an iridescent foil toe and silver crosses at the heel."
      ],
      [
       "p",
-      "Poiyomi Materials: Pre-configured Poiyomi Toon material with chrome reflections and glossy surface detail."
-     ],
-     [
-      "p",
-      "PBR Texture Set: Includes Base Color, AO, Displacement, Normal, and Specular maps for a polished look."
-     ],
-     [
-      "p",
-      "Optimized Setup: Single skinned mesh renderer with 1 material slot for simple Unity setup."
-     ],
-     [
-      "p",
-      "Technical Specs: 29,000 vertices"
-     ],
-     [
-      "p",
-      "Easy Setup: Comes as a Unity Package with materials prepared for use."
+      "This is version 2. Same shoes, with a new mesh, new UVs, 4K textures and bones. If you bought them before, the update is free."
      ]
     ]
    ],
    [
-    "What You Get",
+    "What you get",
     [
      [
-      "p",
-      "Unity Package with materials pre-configured"
+      "li",
+      "FBX with the left and the right shoe, weighted to foot and toe bones"
      ],
      [
-      "p",
-      "FBX file of the shoes"
+      "li",
+      "Four 4096 px textures: color, normal, metallic and ORM"
      ],
      [
-      "p",
-      "Texture files"
-     ],
-     [
-      "p",
-      "Prefab ready for Unity / VRChat setup"
+      "li",
+      "The metal has its own material slot, so you can change it apart from the rest"
      ]
     ]
    ],
    [
-    "Terms of Service",
+    "Before you buy",
     [
      [
-      "p",
-      "This asset is for Personal/Commercial Use."
+      "li",
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
      ],
      [
-      "p",
-      "Do not redistribute, resell, or share this package, even if edited."
+      "li",
+      "The prefab and the ready-made Poiyomi material from version 1 are not included."
      ],
      [
-      "p",
-      "You may use this asset on public avatars in VRChat."
+      "li",
+      "The foil on the toe is smoother than in version 1."
      ],
      [
-      "p",
-      "You may use this for streaming or creating video content, but please provide credit."
+      "li",
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
      ],
      [
-      "p",
-      "You may not use this asset for commercial purposes outside of the above."
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
-      "p",
-      "For commissions, both parties must own the asset."
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Personal use, public avatars included."
+     ],
+     [
+      "li",
+      "You can stream and record with them. Credit Davysh when you do."
+     ],
+     [
+      "li",
+      "For commissions, both the client and the maker need their own copy."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -8978,39 +9094,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59j6scncorg96csj2su1qtp1a.png",
+    "o_1kaosg0jep4r81hc0e1pe68gd1a.jpg",
     160,
     90
    ],
    [
-    "o_1k59j6t9tbtl1u2jf3j1ruv8v91f.png",
+    "o_1kaosg5091ntb12e71i8a3f8u6a1g.jpg",
     160,
     90
    ],
    [
-    "o_1k59j6trk1qd7tjt1cpv1lt2ga51l.png",
+    "o_1kaosg9d35jb1orpea31std1jde1m.jpg",
     160,
     90
    ],
    [
-    "o_1k59j6ufc1nf51g6r1mqt1ll21fu21n.png",
+    "o_1kaosgep81cgp1g0g1k2u1ad911a01s.jpg",
     160,
     90
    ],
    [
-    "o_1k59j6vdq8e0p331tusd9s83e1t.png",
+    "o_1kaosgj62mmj101b1mtkfrlnpm22.jpg",
     160,
     90
    ],
    [
-    "o_1k59j6vvp182od2rl7tk5n1bu1v.png",
+    "o_1kaosgoi6187q1fcg1uv4igs1e2v28.jpg",
     160,
     90
    ],
    [
-    "o_1k59j70m7164g9i2d91b441rbv25.png",
+    "o_1kaosgutj1hp616271d4f1kmj1sp12e.jpg",
     160,
-    160
+    90
    ]
   ],
   "sections": [
@@ -9019,19 +9135,70 @@
     [
      [
       "p",
-      "Elevate your avatar with SERAPHINE-9 — celestial VRChat footwear combining an elegant sneaker silhouette with striking"
+      "Black lace-up high-tops for VRChat, with metal wings on both sides and a thick sculpted sole."
      ],
      [
       "p",
-      "wing-inspired details. Perfect for angelic, fantasy and high-fashion looks."
+      "This is version 2. Same shoes, with a new mesh, new UVs, 4K textures and bones. If you bought them before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "FBX with the left and the right shoe, weighted to foot and toe bones"
      ],
      [
-      "p",
-      "Includes: FBX mesh, textures, Poiyomi materials, prefab and Unity demo scene."
+      "li",
+      "Each wing has its own bone"
      ],
      [
-      "p",
-      "Digital 3D asset for VRChat avatars. Avatar not included. Basic Unity and avatar setup knowledge is recommended."
+      "li",
+      "Four 4096 px textures: color, normal, metallic and ORM"
+     ],
+     [
+      "li",
+      "The metal has its own material slot, so you can change it apart from the rest"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
+     ],
+     [
+      "li",
+      "The prefab, the ready-made materials and the demo scene from version 1 are not included."
+     ],
+     [
+      "li",
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "For use on your VRChat avatars."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -9049,39 +9216,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59j4523148njb212fu1tsocjd1a.png",
+    "o_1kaou3lm81o4up4qjk0ol5143g1a.jpg",
     160,
     90
    ],
    [
-    "o_1k59j45tq3t81dokqj9145c1k571f.png",
+    "o_1kaou3t0rt9veo4f8l1hlfj1p1g.jpg",
     160,
     90
    ],
    [
-    "o_1k59j46j23811fpt1rji6vnrbt1l.png",
+    "o_1kaou42cspvddqjl7v1kdn1n9h1m.jpg",
     160,
     90
    ],
    [
-    "o_1k59j47ctpvlp0t4f6g7u1djd1r.png",
+    "o_1kaou49nhsqkavu1m6c93rg7h1s.jpg",
     160,
     90
    ],
    [
-    "o_1k59j48461e11619bkt5rkgl21t.png",
+    "o_1kaou4f3j1o728si1jb2lc218n22.jpg",
     160,
     90
    ],
    [
-    "o_1k59j48m3ldi13m41gts17eshvg1v.png",
+    "o_1kaou4let1udn14gitsv1gip1nfn28.jpg",
     160,
     90
    ],
    [
-    "o_1k59j498t2genqb14bmj72gqn25.png",
+    "o_1kaou50mk3mfpd27bt1q927pg2e.jpg",
     160,
-    160
+    90
    ]
   ],
   "sections": [
@@ -9090,19 +9257,66 @@
     [
      [
       "p",
-      "Enter the darkness with VANTA-01 — sleek futuristic VRChat sneakers featuring a deep black finish, technical detailing"
+      "Chunky dark sneakers for VRChat with a split sole and a metal plate wrapped around the heel."
      ],
      [
       "p",
-      "and luminous heel accents. Built for techwear, cyberpunk and dark-styled avatars."
+      "This is version 2. Same shoes, with a new mesh, new UVs, 4K textures and bones. If you bought them before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "FBX with the left and the right shoe, weighted to foot and toe bones"
      ],
      [
-      "p",
-      "Includes: FBX mesh, textures, Poiyomi materials, prefab and Unity demo scene."
+      "li",
+      "Four 4096 px textures: color, normal, metallic and ORM"
      ],
      [
-      "p",
-      "Digital 3D asset for VRChat avatars. Avatar not included. Basic Unity and avatar setup knowledge is recommended."
+      "li",
+      "The metal has its own material slot, so you can change it apart from the rest"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
+     ],
+     [
+      "li",
+      "The prefab, the Poiyomi materials and the demo scene from version 1 are not included."
+     ],
+     [
+      "li",
+      "They are not made for one specific avatar. You fit them to your own base in Blender or Unity."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "For use on your VRChat avatars."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -9263,44 +9477,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59iq18g1ig1a4q1e01vli1hm81f.png",
+    "o_1kaoslkb5qfg1i0o26ufaa1t7o1a.jpg",
     160,
-    80
+    90
    ],
    [
-    "o_1k59iq9ve74t1921i531vlg12be1l.png",
+    "o_1kaosloo01oi2qr65av101ie111g.jpg",
     160,
-    153
+    90
    ],
    [
-    "o_1k59iqasn1f8rfvf1cm6pvd1tlp1r.png",
+    "o_1kaoslt4q1bfu1i7eac614grt1v1m.jpg",
     160,
-    129
+    90
    ],
    [
-    "o_1k59iqbqe18mjurb2q111e452321.png",
+    "o_1kaosm2gu1qid1a9r7ssafp19qo1s.jpg",
     160,
-    118
+    90
    ],
    [
-    "o_1k59iqcjfodukfc17qb11mlckg27.png",
+    "o_1kaosm6tpa8l1n9b1mqu1387vn722.jpg",
     160,
-    98
+    90
    ],
    [
-    "o_1k59iqdcu1u0p1a5j1g1c1ive13ak2d.png",
+    "o_1kaosmbaj1ido1r0v1hkq17alg5e28.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k5b6l56fjgus00ss9q2q18e11a.png",
+    "o_1kaosmgmn1aomranusjcp91tv62e.jpg",
     160,
-    105
-   ],
-   [
-    "o_1k5b6lrkqn80p5o1gmrkpn1uj51g.png",
-    160,
-    53
+    90
    ]
   ],
   "sections": [
@@ -9309,82 +9518,70 @@
     [
      [
       "p",
-      "A dark romantic vow cast in gunmetal and blood ruby."
+      "A dark silver ring for VRChat with a red heart-cut stone, a skull on each side and rows of small diamonds."
      ],
      [
       "p",
-      "A heart-cut crimson gemstone cradled by ornate dark silver filigree, encrusted with diamond details."
-     ],
-     [
-      "p",
-      "Love that doesn't die."
+      "This is version 2. Same ring, with a new mesh, new UVs and 4K textures. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "Features",
+    "What you get",
     [
      [
       "li",
-      "Modeled from scratch"
+      "FBX with the ring at 31,424 triangles and a lighter copy at 8,690"
      ],
      [
       "li",
-      "4K PBR Textures — Color, Normal, ORM"
+      "One blendshape for thicker fingers"
      ],
      [
       "li",
-      "Pre-configured Materials"
-     ],
-     [
-      "li",
-      "Optimized for VRChat"
-     ],
-     [
-      "li",
-      "Ready to Use — Drag & Drop Unity Package"
+      "Two materials: metal at 4096 px and stones at 2048 px, each with color, normal, metallic and ORM"
      ]
     ]
    ],
    [
-    "Includes",
+    "Before you buy",
     [
      [
       "li",
-      "FBX Model"
+      "Version 2 is FBX and textures. You make the two materials in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "Textures (Color, NormalGL, ORM)"
+      "The prefab, the ready-made materials and the scene from version 1 are not included."
      ],
      [
       "li",
-      "Prefab + Unity Scene"
+      "Put it on a finger bone and scale it to your avatar."
      ],
      [
       "li",
-      "Materials Ready to Go"
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "Terms of Use",
+    "License",
     [
      [
       "li",
-      "Do not redistribute, resell, or share the files from this package."
+      "You can use it on public avatars."
      ],
      [
       "li",
-      "You may use the ring on public VRChat avatars."
+      "For commissions, both the client and the maker need their own copy."
      ],
      [
       "li",
-      "For commissions, both parties must own a legitimate copy."
-     ],
-     [
-      "li",
-      "All sales are final."
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -9402,46 +9599,52 @@
   "variants": [],
   "images": [
    [
-    "o_1k59il6vqe7g1tgp1oee1imfond1f.png",
+    "o_1kaorluku1mia1gvg1l1ob4r1qpm1a.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59ild1v6hjmc618r69831kh91l.png",
+    "o_1kaorm50cvascfruod1n9n1epk1g.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59ile801fun7hd9tskrg2gc1q.png",
+    "o_1kaormbbp1mrs1fd41i3hmlseiv1m.jpg",
     160,
-    100
+    90
    ],
    [
-    "o_1k59ilfdvokeuhfk0jolt51520.png",
+    "o_1kaormimh1mtni6914iv1m7i4si1s.jpg",
     160,
-    120
+    90
    ],
    [
-    "o_1k59ilgk01lij1mbq2e21p9fi1e22.png",
+    "o_1kaormp251k42d1k3i1lcm1mjo22.jpg",
     160,
-    160
+    90
+   ],
+   [
+    "o_1kaorn2be1el712c8pog9lm7in28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaorn8mqvee16841tpv1g4819ci2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
    [
-    "Untamed luxury.",
+    "",
     [
      [
       "p",
-      "A cropped silhouette with a wild streak. FAUVE NOIR combines animal-print fabric, dark V-shaped contrast panels, long sleeves, and a front zipper detail—made for statement looks and after-dark styling."
+      "A cropped animal-print jacket for VRChat, with glossy black stripes that meet in a V at the zip."
      ],
      [
       "p",
-      "Supplied with an FBX mesh, a Unity prefab, six texture maps, and a preconfigured Poiyomi material for creators who want to build their own avatar outfit."
-     ],
-     [
-      "p",
-      "IMPORTANT: This is an unrigged clothing asset. Fitting, rigging, and weight painting are required before using it as deforming clothing on an avatar. This is not a drag-and-drop avatar outfit."
+      "This is version 2. Same jacket, with a new mesh, new UVs, 4K textures, bones and size blendshapes. If you bought it before, the update is free."
      ]
     ]
    ],
@@ -9450,86 +9653,65 @@
     [
      [
       "li",
-      "FAUVE NOIR jacket mesh in FBX format."
+      "FBX with the jacket at 39,922 triangles"
      ],
      [
       "li",
-      "Unity prefab with the material assigned."
+      "Weighted to hips, spine, chest, neck, shoulders and arms. Version 1 had no bones"
      ],
      [
       "li",
-      "One preconfigured Poiyomi Toon material."
+      "Three blendshapes for the size: bigger bust, smaller bust and slimmer waist"
      ],
      [
       "li",
-      "Six 1024 × 1024 texture maps: Base Color, Normal, Ambient Occlusion, ORM, Roughness, and Height."
+      "Four 4096 px textures: color, normal, metallic and ORM"
+     ],
+     [
+      "li",
+      "The metal of the zip has its own material slot"
      ]
     ]
    ],
    [
-    "Technical details",
+    "Before you buy",
     [
      [
       "li",
-      "44,722 triangles."
+      "It is not made for one specific avatar. You fit it to your own base in Blender, and the weights are a base to start from."
      ],
      [
       "li",
-      "40,266 vertices."
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "One jacket mesh."
+      "The prefab and the ready-made material from version 1 are not included."
      ],
      [
       "li",
-      "One material slot."
+      "The zip does not open. The mannequin in the photos is not included."
      ],
      [
       "li",
-      "No rig or skinning."
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
      ],
      [
       "li",
-      "No blendshapes."
-     ],
-     [
-      "li",
-      "No avatar toggles or animations."
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "Requirements",
+    "License",
     [
      [
-      "p",
-      "Prepared in Unity 2022.3.22f1 using Poiyomi Toon 9.3.64. Install Poiyomi separately before importing to reproduce the supplied material setup."
+      "li",
+      "For use on your VRChat avatars."
      ],
      [
-      "p",
-      "Knowledge of Blender and Unity is recommended. Avatar-specific fitting and rigging are required. No Quest-specific setup is included."
-     ]
-    ]
-   ],
-   [
-    "Please note",
-    [
-     [
-      "p",
-      "This is a digital 3D clothing asset—not a physical garment or a complete avatar."
-     ],
-     [
-      "p",
-      "The zipper is a visual detail; no opening or closing animation is included. Showroom lighting, rings, pedestal, and decorative embers shown in previews are presentation elements, not wearable effects attached to the jacket."
-     ],
-     [
-      "p",
-      "Appearance will vary depending on your lighting and shader settings."
-     ],
-     [
-      "p",
-      "Fauve noir — by Davysh."
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -10198,19 +10380,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k3ak93f51ms5p7e1s6312h8rg17.jpg",
+    "o_1kaoumgfdh30b53o3f13lu1grs1a.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k3ak93f513ns43e171p26e1l4q18.jpg",
+    "o_1kaoumnq219ojrv116q1147d1jb71g.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k3ak93f51dsb1thm194dru1u5c19.jpg",
+    "o_1kaoun31r1vnv1bsr1j691brc18ha1m.jpg",
     160,
-    96
+    90
+   ],
+   [
+    "o_1kaoune9mr2n1suc1lnjd7f10g11s.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaounlkd1fpbgelc9u1cd216eb22.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaounsv36qv1q531rk11hgaab28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kaouo68b1bf1tv1pj1185im472e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -10219,78 +10421,70 @@
     [
      [
       "p",
-      "A statement piece that intertwines life and mortality with defiant beauty. The Fatal Bloom Choker features a garland of metallic fuchsia roses and vibrant leaves sprouting from polished onyx skulls, all linked by a blackened chain."
+      "A choker for VRChat with metallic roses, green leaves and black skulls on a dark chain."
      ],
      [
       "p",
-      "Designed for rebels and avatars who aren't afraid to show their wild side and bloom against the odds."
+      "This is version 2. Same choker, with a new mesh, new UVs, 4K textures and bones. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "Features",
+    "What you get",
     [
      [
       "li",
-      "100% Scratch-Made Model: A bold, unique design sculpted for maximum visual impact."
+      "FBX with bones for the pendant and the loose end of the chain, so you can add physics to them"
      ],
      [
       "li",
-      "4K PBR Textures: Striking, high-quality materials with bright metallics that stand out in any light."
+      "Red and fuchsia textures at 4096 px, plus a mask of the roses so you can hue shift them"
      ],
      [
       "li",
-      "VRChat Optimized: Designed as a centerpiece asset without compromising performance."
-     ],
-     [
-      "li",
-      "User-Friendly: Pre-configured Unity package for a simple drag-and-drop setup."
+      "Normal, metallic and ORM textures at 4096 px"
      ]
     ]
    ],
    [
-    "Package Includes",
+    "Before you buy",
     [
      [
       "li",
-      "Pre-configured Unity Package"
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "FBX Model File"
+      "The Unity package from version 1 is not included."
      ],
      [
       "li",
-      "4K PBR Textures"
+      "Put it on the neck bone and scale it to your avatar. The stand in the photos is not included."
      ],
      [
       "li",
-      "Personal & Commercial Licenses"
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "Terms of Service",
+    "License",
     [
      [
-      "p",
-      "A Commercial License is required to sell this asset on completed models."
+      "li",
+      "Personal and commercial licenses are included. You can use it on public avatars and on finished models you sell."
      ],
      [
-      "p",
-      "Do not redistribute, resell, or share the asset files, even if edited."
+      "li",
+      "For commissions, both the client and the maker need their own copy."
      ],
      [
-      "p",
-      "Permitted for use on public VRChat avatars."
-     ],
-     [
-      "p",
-      "For commissions, both creator and client must own the asset."
-     ],
-     [
-      "p",
-      "All sales are final. No refunds."
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -10426,34 +10620,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k3aotmr41u7tmk24lq1u6k1dnc1a.png",
+    "o_1kaos6kq4gfml8q8h6gsd1lg81a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3aotmr4jbrhv11sckdsf2rn1b.png",
+    "o_1kaos6p6u6d4ur126e1a2b6c51g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3aotmr4qun6926j12l31461c.png",
+    "o_1kaos6tjo1ulkvuqte0vnplmm1m.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3aotmr4gh86fup0luj1j8t1d.png",
+    "o_1kaos73v6f3fhsh1o471nen1okf1s.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3aotmr41ebltb59sac7vlb1e.png",
+    "o_1kaos79bacse15on4obvansre22.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k3aotmr49u5jki1tp4cogrsm1f.png",
+    "o_1kaos7enejg3d4v3rc13fo1hpv28.jpg",
     160,
-    160
+    90
+   ],
+   [
+    "o_1kaos7k3i96qs2110nt8hn1mdm2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -10462,44 +10661,70 @@
     [
      [
       "p",
-      "AURELIS is an ethereal animated crown-wing accessory for VRChat, designed to give your avatar a celestial and regal presence."
+      "A crown of four feathered wings for VRChat, held by engraved gold arms. The two front wings open and close."
      ],
      [
       "p",
-      "The elegant feathered wings feature a graceful open-and-close animation, framed with delicate golden details and soft luminous tones. Perfect for fantasy avatars, celestial outfits, angels, royalty-inspired looks, and dramatic photo sessions."
+      "This is version 2. Same crown, with a new mesh, new UVs and 4K textures, and wings that turn on their hinges. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "Included",
+    "What you get",
     [
      [
       "li",
-      "Optimized Crown Wings mesh"
+      "FBX with the crown at 54,512 triangles and a lighter copy at 12,596"
      ],
      [
       "li",
-      "Animated open-and-close blendshape"
+      "One blendshape that opens the front wings, and an animation clip that opens and closes them"
      ],
      [
       "li",
-      "Ready-to-use prefab"
+      "A second FBX for Blender"
      ],
      [
       "li",
-      "Organized materials and textures"
+      "Two materials at 4096 px: color, normal, metallic and ORM. The feathers also have a glow map and a mask"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Version 2 is FBX, textures and one animation clip. You make the two materials in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "Demo scene with cinematic lighting and starfield background"
+      "The prefab, the ready-made materials and the demo scene from version 1 are not included, and there is no menu toggle."
      ],
      [
       "li",
-      "Unity package with installation documentation"
+      "Put it on the head bone, then move and scale it to your avatar. It is 1 m wide in the file, the same as version 1."
      ],
      [
-      "p",
-      "Created by Davysh Studio for VRChat creators."
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2. The stands are not included."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "For use on your VRChat avatars."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
