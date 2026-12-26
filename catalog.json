@@ -4177,24 +4177,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59qba2d15cai0l12841vdl8fe1f.png",
+    "o_1kans6ojt10ku4av19qj5cr1tek1a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59qbb38gjm1olf1phr130kt4p1l.png",
+    "o_1kans6v283pl12aj1mo61n7suri1g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59qbc17iim8dvl597mb16g31r.png",
+    "o_1kans75ln538169e1b7f1enr2kr1m.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59qbcqnajb1if72aj1sc51d5b21.png",
+    "o_1kans7c3g16br15qte7m10d51fo21s.jpg",
     160,
-    160
+    90
+   ],
+   [
+    "o_1kans7icv16c5imj1fgf1sd7183u22.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kans7oniq4dii51ordjtrrnq28.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kans7uuj1ksqjvb1bmt1tr51flq2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -4203,109 +4218,62 @@
     [
      [
       "p",
-      "Bloom that refused to fade."
+      "A black flower ring for VRChat, with a pale blue druzy stone in the middle."
      ],
      [
       "p",
-      "FIORE NERO — \"black flower\" in Italian."
-     ],
-     [
-      "p",
-      "A dark, ornate ring carved in obsidian petals, holding a raw druzy stone at its heart."
-     ],
-     [
-      "p",
-      "For the ones who wear romance like armor."
+      "This is version 2. Same ring, with a new mesh, new UVs and 4K textures. If you already have it, the update is free."
      ]
     ]
    ],
    [
-    "Free for discord members",
+    "What you get",
     [
      [
-      "p",
-      "Join the server → grab the code → wear it free."
+      "li",
+      "FBX with two versions of the ring: 15,902 triangles, and a light one with 5,052"
+     ],
+     [
+      "li",
+      "One material and four 4096 px textures: color, normal, metallic and ORM"
      ]
     ]
    ],
    [
-    "Join the chrome cartel",
+    "Before you download",
     [
      [
-      "p",
-      "👉 \u0003https://discord.com/invite/SQxCcmQSXt\u0004https://discord.com/invite/SQxCcmQSXt\u0005"
+      "li",
+      "It is free for Discord members. Join the Chrome Cartel (https://discord.com/invite/SQxCcmQSXt) and grab the code."
+     ],
+     [
+      "li",
+      "Version 2 is FBX and textures. You make one material in Unity, and the README lists what goes in each slot."
+     ],
+     [
+      "li",
+      "Put it on the finger bone you want and scale it to your avatar."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
    [
-    "What's inside",
+    "License",
     [
      [
       "li",
-      "Unity Prefab (drag & drop)"
+      "Personal and commercial use on your avatars."
      ],
      [
       "li",
-      "FBX model"
-     ],
-     [
-      "li",
-      "Poiyomi Toon material + Albedo texture"
-     ],
-     [
-      "li",
-      "Demo scene"
-     ]
-    ]
-   ],
-   [
-    "Features",
-    [
-     [
-      "li",
-      "One-click VRCFury Auto-Link — snaps to your right ring finger"
-     ],
-     [
-      "li",
-      "Toggle ON/OFF via Expression Menu (saved between worlds)"
-     ],
-     [
-      "li",
-      "Optimized single-mesh geometry — avatar-friendly"
-     ]
-    ]
-   ],
-   [
-    "Requirements",
-    [
-     [
-      "li",
-      "Unity 2022.3.22f1"
-     ],
-     [
-      "li",
-      "VRCFury (free)"
-     ],
-     [
-      "li",
-      "Poiyomi Toon Shader (free)"
-     ],
-     [
-      "li",
-      "VRChat SDK 3"
-     ]
-    ]
-   ],
-   [
-    "Terms",
-    [
-     [
-      "li",
-      "Personal use on your own avatar, commercial is also allowed."
-     ],
-     [
-      "li",
-      "No redistribution, no reselling, no sharing files"
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -6704,39 +6672,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k59mb2811qcm1sjjf3q1u0p10ne1f.png",
+    "o_1kantt3pv8211ul316ldvqviv21a.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59mb33c1kdoms0uqns0l2ut1k.png",
+    "o_1kantt9pmq6g6cse8s6t9t1g.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59mb3ujfk81bcs6id11bsh291r.png",
+    "o_1kanttfog16jj148qnvtr2jnan1m.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59mb4ni1i33s2ti8c1ijv1vap21.png",
+    "o_1kanttlnj6ge5ceb481gf68201s.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59mb5ht13q418epmak1m3v11jj27.png",
+    "o_1kanttro518f1j5u1d5v17um8od22.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59mb6d1171v1c276knk217ra2d.png",
+    "o_1kantu1p31p0a1soi1j9jcmo1o0s28.jpg",
     160,
-    160
+    90
    ],
    [
-    "o_1k59mb781gd81jf6jpcjlfl5d2j.png",
+    "o_1kantu84o16gh1a4n1dl44na6382e.jpg",
     160,
-    160
+    90
    ]
   ],
   "sections": [
@@ -6745,98 +6713,61 @@
     [
      [
       "p",
-      "A 7-piece dark-aesthetic outfit for VRChat, built for any male / eboy avatar base."
+      "A dark outfit for male VRChat avatars, in seven separate pieces: long leather coat, vest, trousers, fur collar, bracers, belt and boots."
      ],
      [
       "p",
-      "Drag into Unity, assign the included materials, done."
+      "This is version 2. Same outfit, with new meshes, new UVs, new weights and 4K textures. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "What's included",
+    "What you get",
     [
      [
-      "p",
-      "7 PIECES — 24,213 tris total"
+      "li",
+      "One FBX with the seven pieces, weighted to a humanoid armature"
      ],
      [
       "li",
-      "Coat 4,950 tris"
+      "Nine chains of bones in the coat tails"
      ],
      [
       "li",
-      "Trousers 4,544 tris"
+      "Two materials with four 4096 px textures each: color, normal, metallic and ORM"
      ],
      [
       "li",
-      "Boots 9,304 tris"
-     ],
-     [
-      "li",
-      "Undervest 1,928 tris"
-     ],
-     [
-      "li",
-      "Bracers 1,660 tris"
-     ],
-     [
-      "li",
-      "Fur Collar 1,215 tris"
-     ],
-     [
-      "li",
-      "Belt 612 tris"
-     ],
-     [
-      "p",
-      "TEXTURES — 4096×4096 per piece"
-     ],
-     [
-      "li",
-      "Base Color"
-     ],
-     [
-      "li",
-      "Normal Map"
-     ],
-     [
-      "li",
-      "Ambient Occlusion"
-     ],
-     [
-      "li",
-      "ORM (packed: AO / Roughness / Metallic)"
+      "Triangles: coat 19,524, vest 8,276, trousers 4,112, fur collar 13,952, bracers 11,336, belt 2,928, boots 20,048"
      ]
     ]
    ],
    [
-    "Materials",
+    "Before you buy",
     [
      [
-      "p",
-      "7 pre-configured Poiyomi Toon .mat files"
+      "li",
+      "Version 2 is FBX and textures. You make the two materials in Unity, and the README lists what goes in each slot."
      ],
      [
-      "p",
-      "All maps pre-assigned — open Unity and it's ready."
-     ]
-    ]
-   ],
-   [
-    "What's not included",
-    [
-     [
-      "p",
-      "✗ Avatar base"
+      "li",
+      "It is not made for one specific avatar. You fit the pieces to your own base in Blender or Unity."
      ],
      [
-      "p",
-      "✗ Animations / toggle system"
+      "li",
+      "It has more triangles than version 1: 80,176 against 24,213."
      ],
      [
-      "p",
-      "✗ Blender source files"
+      "li",
+      "No avatar, animations or toggles are included, and you add the PhysBones for the coat yourself."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2."
      ]
     ]
    ],
@@ -6845,19 +6776,11 @@
     [
      [
       "li",
-      "Personal use"
+      "Personal and commercial use, on any male or eboy base."
      ],
      [
       "li",
-      "Commercial use"
-     ],
-     [
-      "li",
-      "Any male / eboy avatar base"
-     ],
-     [
-      "p",
-      "✗ Redistribution or resale of the package"
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -10436,19 +10359,39 @@
   "variants": [],
   "images": [
    [
-    "o_1k3ak1jdv1kq51ri19do1v4k124g17.jpg",
+    "o_1kanrta9mrcp1qt91lo31hu1nl41a.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k3ak1jdv1kqr1flaj42ftogp718.jpg",
+    "o_1kanrth871vv11bpr1os4pkj3ah1g.jpg",
     160,
-    96
+    90
    ],
    [
-    "o_1k3ak1jdv12o45m5ef81a4mb7c19.jpg",
+    "o_1kanrtnps1ajo12k1jds2h8f1a1m.jpg",
     160,
-    96
+    90
+   ],
+   [
+    "o_1kanrtu491ad4194r1h4o19kkedc1s.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanru4a24e06rt1s32dncfsu22.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanruhf1sv4eonvv9hfiga728.jpg",
+    160,
+    90
+   ],
+   [
+    "o_1kanrunfq1cakr9l1vs8bgi17lk2e.jpg",
+    160,
+    90
    ]
   ],
   "sections": [
@@ -10457,74 +10400,70 @@
     [
      [
       "p",
-      "A fragment of pure power, forged for dominance. The Archfiend's Heart Choker features a cursed ruby heart caged in demonic-horned metal, with a band of heavy iron chains and raw obsidian spikes."
+      "A heavy chain choker for VRChat with a big red heart, two ridged horns and black crystals on both sides."
      ],
      [
       "p",
-      "Designed for avatars projecting implacable authority and forbidden elegance."
+      "This is version 2. Same choker, with a new mesh, new UVs and 4K textures. If you bought it before, the update is free."
      ]
     ]
    ],
    [
-    "Features",
+    "What you get",
     [
      [
       "li",
-      "100% Scratch-Made Model: A unique, professionally sculpted asset."
+      "FBX with bones for the pendant, the loose chains and the side crystals"
      ],
      [
       "li",
-      "4K PBR Textures: High-fidelity materials created in Substance Painter."
+      "The red stone has its own material slot, so you can give it a different shader"
      ],
      [
       "li",
-      "VRChat Optimized"
-     ],
-     [
-      "li",
-      "Looks best with Poiyomi Shader."
-     ],
-     [
-      "li",
-      "User-Friendly: Pre-configured Unity package for drag-and-drop setup."
+      "Five 4096 px textures: color, normal, metallic, ORM and emission"
      ]
     ]
    ],
    [
-    "Package Includes",
+    "Before you buy",
     [
      [
       "li",
-      "Pre-configured Unity Package"
+      "Version 2 is FBX and textures. You make the material in Unity, and the README lists what goes in each slot."
      ],
      [
       "li",
-      "FBX Model File"
+      "The bones are there, but you add the PhysBones yourself. The README says where."
      ],
      [
       "li",
-      "4K PBR Textures"
+      "Put it on the neck bone and scale it to your avatar."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3, the VRChat Avatars SDK and Poiyomi or lilToon (both free)."
+     ],
+     [
+      "li",
+      "The photos are Blender renders of version 2. The neck stand is not included."
      ]
     ]
    ],
    [
-    "Terms of Service",
+    "License",
     [
      [
-      "p",
-      "A Commercial License is included with your purchase."
+      "li",
+      "Commercial use is included: public avatars and avatars you sell."
      ],
      [
-      "p",
-      "Do not redistribute, resell the asset files, even if edited."
+      "li",
+      "Do not resell or share the files, even if you edit them."
      ],
      [
-      "p",
-      "Permitted for use on public and paid VRChat avatars."
-     ],
-     [
-      "p",
-      "All sales are final. No refunds."
+      "li",
+      "All sales are final."
      ]
     ]
    ]
