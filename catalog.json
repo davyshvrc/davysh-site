@@ -3068,27 +3068,82 @@
   ],
   "sections": [
    [
-    "A lone dragon walks between two worlds.",
+    "",
     [
      [
       "p",
-      "Ryder is a Yakuza-inspired VRChat avatar built for players who want presence. Draped in a tailored coat with dragon textures painted by hand, Ryder is a complete, upload-ready Avatar 3.0 package with full body tracking support."
+      "A yakuza for VRChat, with a flower-embroidered jacket, tinted glasses and a dragon tattoo across his back."
      ],
      [
       "p",
-      "Features: Custom facial expressions & hand gestures · PhysBones on coat, hair, and accessories · Full Body Tracking (FBT) ready · DPS (Raliv's) setup · Clothing & accessory toggles · Original backstory \"Dragon of Two Worlds\" included (EN + ES)"
+      "This is version 2: Poiyomi 9.3 materials, tidier menus and fixes. If you bought him before, the update is free."
      ],
      [
       "p",
-      "PC Edition — Unity Package + pre-configured \"RYDER PC\" Unity Project, ready to upload."
+      "PC: The PC package."
      ],
      [
       "p",
-      "PC + Quest Edition — Includes both PC and Quest Unity packages + both pre-configured projects."
+      "PC + Quest: The PC package and the Quest package."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "Unity package, ready to upload"
      ],
      [
-      "p",
-      "Compatible with: VRChat SDK3 · Poiyomi Toon Shader · VRCFury recommended"
+      "li",
+      "Facial expressions and hand gestures"
+     ],
+     [
+      "li",
+      "PhysBones on the clothes, hair and accessories"
+     ],
+     [
+      "li",
+      "Clothing and accessory toggles in the menu"
+     ],
+     [
+      "li",
+      "Works with full body tracking, and has SPS set up"
+     ],
+     [
+      "li",
+      "His story as a PDF, in English and Spanish"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "Install Poiyomi Toon 9.3 and VRCFury (both free) before you import the PC package."
+     ],
+     [
+      "li",
+      "Version 2 is the PC package. The Quest package is the original one."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3 and the VRChat Avatars SDK."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Personal use, on your own VRChat account. Credit Davysh if you share content with him."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
      ]
     ]
    ]
@@ -9477,7 +9532,76 @@
     90
    ]
   ],
-  "sections": [],
+  "sections": [
+   [
+    "",
+    [
+     [
+      "p",
+      "A gothic vampire for VRChat, with ice-blue hair, glowing red eyes and tattoos across the chest and arms."
+     ],
+     [
+      "p",
+      "This is version 2: Poiyomi 9.3 materials, tidier menus and fixes. If you bought him before, the update is free."
+     ]
+    ]
+   ],
+   [
+    "What you get",
+    [
+     [
+      "li",
+      "Unity package, ready to upload"
+     ],
+     [
+      "li",
+      "PhysBones on the hair and accessories"
+     ],
+     [
+      "li",
+      "Facial expressions and visemes"
+     ],
+     [
+      "li",
+      "Clothing and accessory toggles in the menu"
+     ],
+     [
+      "li",
+      "Works with full body tracking"
+     ]
+    ]
+   ],
+   [
+    "Before you buy",
+    [
+     [
+      "li",
+      "PC only."
+     ],
+     [
+      "li",
+      "Install Poiyomi Toon 9.3 and VRCFury (both free) before you import the package."
+     ],
+     [
+      "li",
+      "You need Unity 2022.3 and the VRChat Avatars SDK."
+     ]
+    ]
+   ],
+   [
+    "License",
+    [
+     [
+      "li",
+      "Personal use: upload him to your own VRChat account, public or private."
+     ],
+     [
+      "li",
+      "Do not resell or share the files."
+     ]
+    ]
+   ]
+  ],
   "was": 15
  },
  {
