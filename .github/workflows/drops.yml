@@ -40,10 +40,14 @@ jobs:
       - name: Build drops (public storefront data only)
         run: python scripts/build_drops.py
 
+      # The store pages use the drops thumbnails, and build_drops.py deletes the replaced ones.
+      - name: Rebuild store pages
+        run: python scripts/build_store.py
+
       - name: Commit if changed
         id: commit
         run: |
-          git add -A drops.json drops/ sitemap.xml store-links.json '*.html'
+          git add -A drops.json drops/ shop/ sitemap.xml store-links.json '*.html'
           if git diff --cached --quiet; then
             echo "No changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
