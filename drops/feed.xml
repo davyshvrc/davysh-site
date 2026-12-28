@@ -6,7 +6,14 @@
     <atom:link href="https://davysh.com/drops/feed.xml" rel="self" type="application/rss+xml"/>
     <description>New VRChat avatars, worlds and gear from davysh, newest first.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 22:57:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:12:30 GMT</lastBuildDate>
+    <item>
+      <title>Saint — VRChat Avatar</title>
+      <link>https://davysh.com/shop/</link>
+      <guid isPermaLink="false">gumroad:xrzJkztwkeLNuzefG-JgAg==</guid>
+      <pubDate>Mon, 28 Dec 2026 07:12:30 GMT</pubDate>
+      <media:thumbnail url="https://davysh.com/drops/img/saint-vrchat-avatar-cac94130-720.webp"/>
+    </item>
     <item>
       <title>Bella — VRChat Avatar</title>
       <link>https://davysh.com/shop/bella/</link>
@@ -209,13 +216,6 @@
       <guid isPermaLink="false">gumroad:C0CRd0yJ-ZZE0BpKMr5zbA==</guid>
       <pubDate>Sat, 18 Jul 2026 20:19:39 GMT</pubDate>
       <media:thumbnail url="https://davysh.com/drops/img/tyrant-307cca7f-720.webp"/>
-    </item>
-    <item>
-      <title>Cauda Noir — Armored Spine Tail for VRChat</title>
-      <link>https://davysh.com/shop/cauda-noir/</link>
-      <guid isPermaLink="false">gumroad:8-cFTCVJ7IOdEENAxGdRVw==</guid>
-      <pubDate>Fri, 17 Jul 2026 22:51:46 GMT</pubDate>
-      <media:thumbnail url="https://davysh.com/drops/img/caudanoir-dfb2f41b-720.webp"/>
     </item>
   </channel>
 </rss>
